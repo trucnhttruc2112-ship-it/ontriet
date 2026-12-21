@@ -1,0 +1,100 @@
+{
+  "triethoc": {
+    "name": "Triết học Mác – Lênin",
+    "pdfPages": 254,
+    "chapters": [
+      {
+        "id": 1,
+        "name": "Triết học và vai trò của triết học trong đời sống xã hội",
+        "pdfPage": 5
+      },
+      {
+        "id": 2,
+        "name": "Chủ nghĩa duy vật biện chứng",
+        "pdfPage": 60
+      },
+      {
+        "id": 3,
+        "name": "Chủ nghĩa duy vật lịch sử",
+        "pdfPage": 140
+      }
+    ]
+  },
+  "ktct": {
+    "name": "Kinh tế chính trị Mác – Lênin",
+    "pdfPages": 180,
+    "chapters": [
+      {
+        "id": 1,
+        "name": "Đối tượng, phương pháp nghiên cứu và chức năng của kinh tế chính trị Mác – Lênin",
+        "pdfPage": 5
+      },
+      {
+        "id": 2,
+        "name": "Hàng hóa, thị trường và vai trò của các chủ thể tham gia thị trường",
+        "pdfPage": 19
+      },
+      {
+        "id": 3,
+        "name": "Giá trị thặng dư trong nền kinh tế thị trường",
+        "pdfPage": 51
+      },
+      {
+        "id": 4,
+        "name": "Cạnh tranh và độc quyền trong nền kinh tế thị trường",
+        "pdfPage": 78
+      },
+      {
+        "id": 5,
+        "name": "Kinh tế thị trường định hướng xã hội chủ nghĩa và các quan hệ lợi ích kinh tế ở Việt Nam",
+        "pdfPage": 105
+      },
+      {
+        "id": 6,
+        "name": "Công nghiệp hóa, hiện đại hóa và hội nhập kinh tế quốc tế của Việt Nam",
+        "pdfPage": 138
+      }
+    ]
+  },
+  "cnxhkh": {
+    "name": "Chủ nghĩa xã hội khoa học",
+    "pdfPages": 143,
+    "chapters": [
+      {
+        "id": 1,
+        "name": "Nhập môn Chủ nghĩa xã hội khoa học",
+        "pdfPage": 6
+      },
+      {
+        "id": 2,
+        "name": "Sứ mệnh lịch sử của giai cấp công nhân",
+        "pdfPage": 27
+      },
+      {
+        "id": 3,
+        "name": "Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+        "pdfPage": 46
+      },
+      {
+        "id": 4,
+        "name": "Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa",
+        "pdfPage": 66
+      },
+      {
+        "id": 5,
+        "name": "Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội",
+        "pdfPage": 87
+      },
+      {
+        "id": 6,
+        "name": "Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội",
+        "pdfPage": 103
+      },
+      {
+        "id": 7,
+        "name": "Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội",
+        "pdfPage": 127
+      }
+    ]
+  }
+}
