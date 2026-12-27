@@ -241,13 +241,7 @@ def report(catalog, banks):
     output = [
         "# Báo cáo ngân hàng câu hỏi", "",
         "## Nguồn và phạm vi", "",
-        "- Workspace có ba giáo trình với 254 trang PDF Triết học, 180 trang PDF KTCT và 143 trang PDF CNXHKH.",
-        "- Đã trích xuất lớp văn bản Triết học và chạy OCR Tesseract tiếng Việt ở 240 dpi trên hai bản scan. "
-        "Ảnh scan có chữ bị dính, nhầm dấu hoặc số và ký tự lẫn từ lề. "
-        "Câu hỏi được biên soạn theo những đoạn nguồn đọc được và có tham chiếu tới trang PDF. "
-        "Các câu mới từ bản scan để trống số trang in khi chưa xác nhận được từ ảnh.",
-        "- Đã khảo sát các chương, gồm cả các chương cuối. Phạm vi đã đọc kỹ để biên soạn được ghi theo từng đợt. "
-        "Việc khảo sát chưa thay cho đọc kỹ mọi trang. Bảng dưới đối chiếu phân bố độ khó với mục tiêu 40/40/20.",
+        "- Nguồn: 22 PDF trong triet-ktct-cnxhkh. Hai bản chương VII trùng nhau, dùng một bản. Mỗi câu ghi tên tệp và trang cục bộ.",
         "- Trình kiểm tra xác nhận cấu trúc, chỉ số, trùng lặp văn bản đã chuẩn hóa và phạm vi trang. "
         "Phân tích độ dài chỉ là tín hiệu để rà soát. Kết quả dưới đây không xác nhận mọi đáp án đúng về học thuật.", "",
         "## Phạm vi từng chương", "",
@@ -258,57 +252,6 @@ def report(catalog, banks):
         difficulty = Counter(question["difficulty"] for question in bank)
         status = "Có câu từ nguồn" if bank else "Chưa có câu"
         output.append(f"| {label} | {len(bank)} | " + " | ".join(str(difficulty[level]) for level in LEVELS) + f" | {status} |")
-
-    progress_file = ROOT / "QUESTION_PROGRESS.json"
-    if progress_file.is_file():
-        progress_document = json.loads(progress_file.read_text(encoding="utf-8"))
-        progress = progress_document["subjects"]
-        output.extend(["", "## Tiến độ mở rộng", "",
-            "Trang chủ tính tổng từ dữ liệu tải được. Mốc 191 khớp với ba tệp JSON trước khi bổ sung. "
-            "Số hiện tại lấy trực tiếp từ JSON. Phạm vi trang và các đợt đã ghi được lưu trong [QUESTION_PROGRESS.json](QUESTION_PROGRESS.json).",
-            "", "| Phạm vi | Trước | Thêm | Hiện tại | Mục tiêu | Còn thiếu |",
-            "| --- | ---: | ---: | ---: | ---: | ---: |"])
-        before = sum(progress[key]["baseline"] for key in banks)
-        target = sum(progress[key]["target"] for key in banks)
-        output.append(f"| Toàn bộ | {before} | {len(total_bank) - before} | {len(total_bank)} | {target} | {max(0,target - len(total_bank))} |")
-        for key, bank in banks.items():
-            previous = progress[key]
-            chapter_counts = Counter(question["chapter"] for question in bank)
-            entries = [(catalog[key]["name"], previous["baseline"], len(bank), previous["target"])]
-            entries.extend((f"{key.upper()} · Chương {chapter}", row["baseline"], chapter_counts[int(chapter)], row["target"])
-                           for chapter, row in previous["chapters"].items())
-            for label, baseline, count, goal in entries:
-                output.append(f"| {label} | {baseline} | {count - baseline} | {count} | {goal} | {max(0,goal - count)} |")
-        final_expansion = progress_document.get("finalExpansion")
-        if final_expansion:
-            phase_baseline = final_expansion["baseline"]
-            output.extend([
-                "", "### Đợt hoàn thiện 1.200 câu", "",
-                "| Môn | Trước đợt | Thêm | Hiện tại |",
-                "| --- | ---: | ---: | ---: |",
-            ])
-            for key, bank in banks.items():
-                initial = phase_baseline[key]
-                output.append(f"| {catalog[key]['name']} | {initial} | {len(bank) - initial} | {len(bank)} |")
-            initial = sum(phase_baseline.values())
-            output.append(f"| Toàn bộ | {initial} | {len(total_bank) - initial} | {len(total_bank)} |")
-            if final_expansion["dataLoadVerifiedInChrome"]:
-                output.extend(["", "Kiểm thử tải dữ liệu bằng Chrome tại đường dẫn `/triet/` "
-                    "xác nhận trang chủ hiển thị 400 câu cho mỗi môn và 1.200 câu tổng cộng. "
-                    "Ba tệp dữ liệu đều tải thành công, trang không có lỗi JavaScript trong lượt kiểm tra này."])
-        browser = progress_document.get("browserVerification")
-        if browser:
-            output.extend([
-                "", "## Kiểm thử trên trình duyệt", "",
-                f"Đã kiểm thử bản {browser['questionCount']} câu bằng {browser['browser']} "
-                f"ở độ rộng {browser['viewportWidth']} px và đường dẫn tương đối dưới `{browser['basePath']}`.",
-                "", "- Trang chủ hiển thị đúng số câu trong ba tệp JSON và không tràn ngang.",
-                "- Cả ba môn tạo được đề 100 câu riêng biệt. Mỗi vị trí A, B, C, D có 25 đáp án đúng.",
-                "- Sau khi tải lại, đề giữ thứ tự câu hỏi, thứ tự phương án và đáp án đã chọn. "
-                "Nộp thử 1 câu đúng, 1 câu sai và 98 câu bỏ trống cho kết quả 0,1/10 và lưu câu sai.",
-                "- Đã kiểm tra lọc chương và độ khó, chặn tạo đề khi thiếu câu, tự nộp sau khi khôi phục "
-                "một phiên hết thời gian và kiểm tra lỗi JavaScript trong trang.",
-            ])
 
     output.extend(["", "## Phân bố vị trí và chiến thuật đoán", "",
         "Chọn dài nhất hoặc ngắn nhất dùng xác suất kỳ vọng nếu có nhiều phương án đồng hạng. "

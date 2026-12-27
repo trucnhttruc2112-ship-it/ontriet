@@ -24,16 +24,9 @@ Số câu khả dụng thay đổi theo môn, chương và độ khó. Nếu b�
 
 ## Ngân hàng câu hỏi
 
-| Môn | Số chương có câu hỏi | Số câu |
-| --- | ---: | ---: |
-| Triết học Mác – Lênin | 3 | 400 |
-| Kinh tế chính trị Mác – Lênin | 6 | 400 |
-| Chủ nghĩa xã hội khoa học | 7 | 400 |
-| **Tổng** | **16** | **1.200** |
+Mỗi môn có 150 câu, tổng cộng 450 câu thuộc 16 chương. Nguồn gồm 22 PDF trong triet-ktct-cnxhkh, trong đó hai bản chương VII trùng nhau. Mỗi môn hỗ trợ đề 100 câu khi chọn toàn bộ chương và độ khó hỗn hợp.
 
-`data/subjects.json` lưu tên môn, chương và vị trí bắt đầu chương trong PDF. Mỗi tệp môn lưu bốn phương án, chỉ số đáp án đúng bắt đầu từ 0, mức độ khó, giải thích, chủ đề và trang nguồn. `pdfPage` là vị trí trang tính từ 1 trong trình đọc PDF. `printedPage` là số in trên giáo trình và có thể là `null` nếu không xác định được.
-
-Ngân hàng hiện có câu theo mọi chương và đủ dữ liệu tạo đề 100 câu ở mỗi môn khi chọn tất cả chương và độ khó hỗn hợp. Mục tiêu là 1.200 câu, gồm 400 câu mỗi môn. Xem [báo cáo chất lượng](QUESTION_REPORT.md) và [phạm vi trang đã xử lý](QUESTION_PROGRESS.json). Văn bản OCR dùng để biên soạn nằm ngoài mã nguồn công khai.
+Mỗi câu dùng source.file và source.filePage để tra trang trong từng tệp. pdfPage tính theo thứ tự ghép các phần trong môn. Xem [báo cáo](QUESTION_REPORT.md) và [danh sách nguồn](QUESTION_PROGRESS.json).
 
 Sau khi biên tập ngân hàng, chạy trình kiểm tra bằng Python 3.
 
@@ -60,3 +53,7 @@ Script dùng thư viện chuẩn Python để kiểm tra cấu trúc, tìm các 
 6. Sau khi Pages triển khai xong, mở `https://USERNAME.github.io/triet/` với tên tài khoản GitHub của bạn.
 
 Website dùng đường dẫn tương đối và phục vụ trực tiếp từ nhánh. Python chỉ dùng để thử tại máy và kiểm tra dữ liệu. GitHub Pages phục vụ các tệp tĩnh mà không cần cài gói, quy trình build hay khóa API.
+| Triết học Mác – Lênin | 3 | 150 |
+| Kinh tế chính trị Mác – Lênin | 6 | 150 |
+| Chủ nghĩa xã hội khoa học | 7 | 150 |
+| **Tổng** | **16** | **450** |

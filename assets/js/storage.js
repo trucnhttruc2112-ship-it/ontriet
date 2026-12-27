@@ -1,4 +1,4 @@
-const prefix = 'triet:v1:';
+const prefix = 'triet:slides-v2:';
 const memory = new Map();
 let persistent = true;
 

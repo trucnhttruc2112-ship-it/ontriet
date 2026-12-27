@@ -347,7 +347,7 @@ function answerOptions(q, order, answer, graded, readonly) {
 function explain(q, answer) {
   const status = answer === undefined ? 'Chưa trả lời' : answer === q.correctAnswer ? 'Trả lời đúng' : 'Trả lời sai';
   const { pdfPage, printedPage } = q.source;
-  return `<div class="explanation" role="status"><p><strong>${status} · Đáp án đúng</strong> — ${h(q.options[q.correctAnswer])}</p><p>${h(q.explanation)}</p><p class="small muted">Chương ${q.chapter} · ${h(q.topic)} · Trang PDF ${pdfPage}${printedPage === null ? '' : ` · Trang in ${printedPage}`}</p></div>`;
+  return `<div class="explanation" role="status"><p><strong>${status} · Đáp án đúng</strong> — ${h(q.options[q.correctAnswer])}</p><p>${h(q.explanation)}</p><p class="small muted">Chương ${q.chapter} · ${h(q.topic)} · ${q.source.file ? h(q.source.file) + ' · Trang ' + q.source.filePage : 'Trang PDF ' + pdfPage}${printedPage === null ? '' : ` · Trang in ${printedPage}`}</p></div>`;
 }
 
 function reviewItem(q, index, order, answer, label = '') {
