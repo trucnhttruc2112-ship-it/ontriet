@@ -3,27 +3,27 @@
   "duplicate": "Chuong VII.pdf = Chuong VII (1).pdf",
   "subjects": {
     "triethoc": {
-      "current": 150,
-      "target": 150,
+      "current": 200,
+      "target": 200,
       "chapters": {
         "1": {
-          "current": 26,
+          "current": 29,
           "files": [
             "triet-ktct-cnxhkh\\TRIET - CHUONG 1.pdf"
           ],
-          "target": 26
+          "target": 29
         },
         "2": {
-          "current": 71,
+          "current": 101,
           "files": [
             "triet-ktct-cnxhkh\\TRIET - CHUONG 2_P1.pdf",
             "triet-ktct-cnxhkh\\TRIET - CHUONG 2_P2.pdf",
             "triet-ktct-cnxhkh\\TRIET - CHUONG 2_P3.pdf"
           ],
-          "target": 71
+          "target": 101
         },
         "3": {
-          "current": 53,
+          "current": 70,
           "files": [
             "triet-ktct-cnxhkh\\TRIET - CHUONG 3_P1.pdf",
             "triet-ktct-cnxhkh\\TRIET - CHUONG 3_P2.pdf",
@@ -31,110 +31,110 @@
             "triet-ktct-cnxhkh\\TRIET - CHUONG 3_P4.pdf",
             "triet-ktct-cnxhkh\\TRIET - CHUONG 3_P5.pdf"
           ],
-          "target": 53
+          "target": 70
         }
       }
     },
     "ktct": {
-      "current": 150,
-      "target": 150,
-      "chapters": {
-        "1": {
-          "current": 11,
-          "files": [
-            "triet-ktct-cnxhkh\\Chuong I.pdf"
-          ],
-          "target": 11
-        },
-        "2": {
-          "current": 41,
-          "files": [
-            "triet-ktct-cnxhkh\\Chuong II.pdf"
-          ],
-          "target": 41
-        },
-        "3": {
-          "current": 44,
-          "files": [
-            "triet-ktct-cnxhkh\\Chuong III.pdf"
-          ],
-          "target": 44
-        },
-        "4": {
-          "current": 16,
-          "files": [
-            "triet-ktct-cnxhkh\\Chuong IV.pdf"
-          ],
-          "target": 16
-        },
-        "5": {
-          "current": 13,
-          "files": [
-            "triet-ktct-cnxhkh\\Chuong V.pdf"
-          ],
-          "target": 13
-        },
-        "6": {
-          "current": 25,
-          "files": [
-            "triet-ktct-cnxhkh\\Chuong VI.pdf"
-          ],
-          "target": 25
-        }
-      }
-    },
-    "cnxhkh": {
-      "current": 150,
-      "target": 150,
+      "current": 200,
+      "target": 200,
       "chapters": {
         "1": {
           "current": 21,
           "files": [
-            "triet-ktct-cnxhkh\\Chuong I (1).pdf"
+            "triet-ktct-cnxhkh\\Chuong I.pdf"
           ],
           "target": 21
         },
         "2": {
+          "current": 49,
+          "files": [
+            "triet-ktct-cnxhkh\\Chuong II.pdf"
+          ],
+          "target": 49
+        },
+        "3": {
+          "current": 52,
+          "files": [
+            "triet-ktct-cnxhkh\\Chuong III.pdf"
+          ],
+          "target": 52
+        },
+        "4": {
           "current": 24,
           "files": [
-            "triet-ktct-cnxhkh\\Chuong II (1).pdf"
+            "triet-ktct-cnxhkh\\Chuong IV.pdf"
           ],
           "target": 24
         },
+        "5": {
+          "current": 21,
+          "files": [
+            "triet-ktct-cnxhkh\\Chuong V.pdf"
+          ],
+          "target": 21
+        },
+        "6": {
+          "current": 33,
+          "files": [
+            "triet-ktct-cnxhkh\\Chuong VI.pdf"
+          ],
+          "target": 33
+        }
+      }
+    },
+    "cnxhkh": {
+      "current": 200,
+      "target": 200,
+      "chapters": {
+        "1": {
+          "current": 29,
+          "files": [
+            "triet-ktct-cnxhkh\\Chuong I (1).pdf"
+          ],
+          "target": 29
+        },
+        "2": {
+          "current": 32,
+          "files": [
+            "triet-ktct-cnxhkh\\Chuong II (1).pdf"
+          ],
+          "target": 32
+        },
         "3": {
-          "current": 20,
+          "current": 25,
           "files": [
             "triet-ktct-cnxhkh\\Chuong III (1).pdf"
           ],
-          "target": 20
+          "target": 25
         },
         "4": {
-          "current": 19,
+          "current": 27,
           "files": [
             "triet-ktct-cnxhkh\\Chuong IV (1).pdf"
           ],
-          "target": 19
+          "target": 27
         },
         "5": {
-          "current": 20,
+          "current": 28,
           "files": [
             "triet-ktct-cnxhkh\\Chuong V (1).pdf"
           ],
-          "target": 20
+          "target": 28
         },
         "6": {
-          "current": 27,
+          "current": 36,
           "files": [
             "triet-ktct-cnxhkh\\Chuong VI (1).pdf"
           ],
-          "target": 27
+          "target": 36
         },
         "7": {
-          "current": 19,
+          "current": 23,
           "files": [
             "triet-ktct-cnxhkh\\Chuong VII (1).pdf"
           ],
-          "target": 19
+          "target": 23
         }
       }
     }

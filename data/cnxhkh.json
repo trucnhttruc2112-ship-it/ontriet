@@ -3298,5 +3298,1105 @@
       "file": "Chuong VII (1).pdf",
       "filePage": 9
     }
+  },
+  {
+    "id": "SL-cnxhkh-151",
+    "subject": "cnxhkh",
+    "chapter": 1,
+    "topic": "Đánh giá chủ nghĩa xã hội không tưởng",
+    "difficulty": "hard",
+    "question": "Khi mô tả cách tổ chức đời sống sau khi khắc phục bất công, các nhà không tưởng có đóng góp nào về dự báo?",
+    "options": [
+      "Phác thảo xã hội tương lai",
+      "Thức tỉnh người lao động",
+      "Giải thích chế độ làm thuê",
+      "Tìm ra lực lượng cải tạo xã hội"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Họ đã nêu nhiều luận điểm có giá trị về xã hội mới.",
+    "source": {
+      "pdfPage": 5,
+      "printedPage": null,
+      "file": "Chuong I (1).pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-cnxhkh-152",
+    "subject": "cnxhkh",
+    "chapter": 1,
+    "topic": "Đánh giá chủ nghĩa xã hội không tưởng",
+    "difficulty": "medium",
+    "question": "Tác động tích cực nào của tư tưởng không tưởng hướng trực tiếp đến ý thức đấu tranh của quần chúng?",
+    "options": [
+      "Giải thích chế độ làm thuê",
+      "Tìm ra lực lượng cải tạo xã hội",
+      "Phác thảo xã hội tương lai",
+      "Thức tỉnh người lao động"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Phê phán bất công giúp công nhân và người lao động nhận ra nhu cầu đấu tranh.",
+    "source": {
+      "pdfPage": 5,
+      "printedPage": null,
+      "file": "Chuong I (1).pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-cnxhkh-153",
+    "subject": "cnxhkh",
+    "chapter": 1,
+    "topic": "Đánh giá chủ nghĩa xã hội không tưởng",
+    "difficulty": "hard",
+    "question": "Khi mô tả cảnh khổ của công nhân mà chưa vạch rõ bản chất quan hệ tiền công, các nhà không tưởng còn thiếu điều gì?",
+    "options": [
+      "Tìm ra lực lượng cải tạo xã hội",
+      "Giải thích chế độ làm thuê",
+      "Thức tỉnh người lao động",
+      "Phác thảo xã hội tương lai"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Mô tả hiện tượng chưa giải thích bản chất lao động làm thuê.",
+    "source": {
+      "pdfPage": 6,
+      "printedPage": null,
+      "file": "Chuong I (1).pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-cnxhkh-154",
+    "subject": "cnxhkh",
+    "chapter": 1,
+    "topic": "Đánh giá chủ nghĩa xã hội không tưởng",
+    "difficulty": "hard",
+    "question": "Một đề án xã hội mới đã nêu lý tưởng nhưng chưa trả lời ai có khả năng thực hiện. Hạn chế nào bộc lộ?",
+    "options": [
+      "Phác thảo xã hội tương lai",
+      "Giải thích chế độ làm thuê",
+      "Thức tỉnh người lao động",
+      "Tìm ra lực lượng cải tạo xã hội"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Chưa xác định chủ thể xã hội sáng tạo chế độ mới là một hạn chế.",
+    "source": {
+      "pdfPage": 6,
+      "printedPage": null,
+      "file": "Chuong I (1).pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-cnxhkh-155",
+    "subject": "cnxhkh",
+    "chapter": 1,
+    "topic": "Phát triển lý luận",
+    "difficulty": "hard",
+    "question": "Khi gạt lớp vỏ duy tâm để giữ hạt nhân hợp lý về vận động và mâu thuẫn, Mác và Ăngghen kế thừa gì?",
+    "options": [
+      "Chủ nghĩa duy vật của Phoiơbắc",
+      "Kinh nghiệm Công xã Pari",
+      "Phép biện chứng của Hêghen",
+      "Sự phát triển không đều"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Hạt nhân hợp lý được rút ra từ phép biện chứng của Hêghen.",
+    "source": {
+      "pdfPage": 10,
+      "printedPage": null,
+      "file": "Chuong I (1).pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-cnxhkh-156",
+    "subject": "cnxhkh",
+    "chapter": 1,
+    "topic": "Phát triển lý luận",
+    "difficulty": "hard",
+    "question": "Nếu loại bỏ cách nhìn siêu hình nhưng tiếp thu lập trường duy vật từ triết học Đức, nguồn trực tiếp là gì?",
+    "options": [
+      "Kinh nghiệm Công xã Pari",
+      "Chủ nghĩa duy vật của Phoiơbắc",
+      "Sự phát triển không đều",
+      "Phép biện chứng của Hêghen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Hai ông lọc bỏ hạn chế siêu hình trong triết học Phoiơbắc.",
+    "source": {
+      "pdfPage": 10,
+      "printedPage": null,
+      "file": "Chuong I (1).pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-cnxhkh-157",
+    "subject": "cnxhkh",
+    "chapter": 1,
+    "topic": "Phát triển lý luận",
+    "difficulty": "easy",
+    "question": "Căn cứ thực tiễn nào giúp bổ sung tư tưởng về thay thế bộ máy nhà nước quan liêu bằng nhà nước của công nhân?",
+    "options": [
+      "Sự phát triển không đều",
+      "Phép biện chứng của Hêghen",
+      "Chủ nghĩa duy vật của Phoiơbắc",
+      "Kinh nghiệm Công xã Pari"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Công xã cung cấp một hình thái nhà nước thực tế của giai cấp công nhân.",
+    "source": {
+      "pdfPage": 16,
+      "printedPage": null,
+      "file": "Chuong I (1).pdf",
+      "filePage": 16
+    }
+  },
+  {
+    "id": "SL-cnxhkh-158",
+    "subject": "cnxhkh",
+    "chapter": 1,
+    "topic": "Phát triển lý luận",
+    "difficulty": "medium",
+    "question": "Phát hiện nào của Lênin trước Tháng Mười gắn với nhịp biến đổi khác nhau giữa các nước tư bản về kinh tế và chính trị?",
+    "options": [
+      "Phép biện chứng của Hêghen",
+      "Chủ nghĩa duy vật của Phoiơbắc",
+      "Sự phát triển không đều",
+      "Kinh nghiệm Công xã Pari"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Các nước phát triển với tốc độ và trình tự khác nhau trong thời kỳ đế quốc chủ nghĩa.",
+    "source": {
+      "pdfPage": 19,
+      "printedPage": null,
+      "file": "Chuong I (1).pdf",
+      "filePage": 19
+    }
+  },
+  {
+    "id": "SL-cnxhkh-159",
+    "subject": "cnxhkh",
+    "chapter": 2,
+    "topic": "Sứ mệnh và bước chuyển",
+    "difficulty": "easy",
+    "question": "Để có điều kiện tổ chức cải tạo toàn diện xã hội cũ, công nhân cần đạt tiền đề nào về quyền lực?",
+    "options": [
+      "Thích ứng công nghệ",
+      "Giải phóng con người",
+      "Giành quyền lực chính trị",
+      "Cải tạo quan hệ sở hữu"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nắm quyền cho phép tổ chức cải tạo và xây dựng xã hội.",
+    "source": {
+      "pdfPage": 29,
+      "printedPage": null,
+      "file": "Chuong II (1).pdf",
+      "filePage": 8
+    }
+  },
+  {
+    "id": "SL-cnxhkh-160",
+    "subject": "cnxhkh",
+    "chapter": 2,
+    "topic": "Sứ mệnh và bước chuyển",
+    "difficulty": "hard",
+    "question": "Nếu một cuộc cách mạng mới chuyển nhà máy từ nhóm chủ tư nhân này sang nhóm khác thì nhiệm vụ nào về tư liệu sản xuất còn bỏ ngỏ?",
+    "options": [
+      "Giành quyền lực chính trị",
+      "Giải phóng con người",
+      "Cải tạo quan hệ sở hữu",
+      "Thích ứng công nghệ"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Thay chủ tư nhân vẫn duy trì chế độ tư hữu về tư liệu sản xuất.",
+    "source": {
+      "pdfPage": 29,
+      "printedPage": null,
+      "file": "Chuong II (1).pdf",
+      "filePage": 8
+    }
+  },
+  {
+    "id": "SL-cnxhkh-161",
+    "subject": "cnxhkh",
+    "chapter": 2,
+    "topic": "Sứ mệnh và bước chuyển",
+    "difficulty": "easy",
+    "question": "Đâu là đích cao nhất khi phân biệt mục tiêu cuối cùng với tiền đề giành chính quyền?",
+    "options": [
+      "Cải tạo quan hệ sở hữu",
+      "Giải phóng con người",
+      "Thích ứng công nghệ",
+      "Giành quyền lực chính trị"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Việc giành quyền và cải tạo xã hội hướng đến giải phóng con người.",
+    "source": {
+      "pdfPage": 29,
+      "printedPage": null,
+      "file": "Chuong II (1).pdf",
+      "filePage": 8
+    }
+  },
+  {
+    "id": "SL-cnxhkh-162",
+    "subject": "cnxhkh",
+    "chapter": 2,
+    "topic": "Sứ mệnh và bước chuyển",
+    "difficulty": "hard",
+    "question": "Khi dây chuyền tự động thay đổi, người thợ nhanh chóng học cách lập trình lại máy. Năng lực nào được thể hiện?",
+    "options": [
+      "Thích ứng công nghệ",
+      "Giành quyền lực chính trị",
+      "Giải phóng con người",
+      "Cải tạo quan hệ sở hữu"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Người thợ đáp ứng nhanh biến đổi công nghệ trong sản xuất hiện đại.",
+    "source": {
+      "pdfPage": 34,
+      "printedPage": null,
+      "file": "Chuong II (1).pdf",
+      "filePage": 13
+    }
+  },
+  {
+    "id": "SL-cnxhkh-163",
+    "subject": "cnxhkh",
+    "chapter": 2,
+    "topic": "Công nhân trong sản xuất hiện đại",
+    "difficulty": "hard",
+    "question": "Một thợ máy chuyển từ thao tác tay sang phân tích dữ liệu cảm biến. Xu hướng nào rõ nhất về nội dung lao động?",
+    "options": [
+      "Mâu thuẫn lợi ích",
+      "Biến đổi cơ cấu",
+      "Xu hướng trí tuệ hóa",
+      "Tăng về số lượng"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Tri thức chiếm tỷ trọng cao hơn trong lao động công nghiệp.",
+    "source": {
+      "pdfPage": 34,
+      "printedPage": null,
+      "file": "Chuong II (1).pdf",
+      "filePage": 13
+    }
+  },
+  {
+    "id": "SL-cnxhkh-164",
+    "subject": "cnxhkh",
+    "chapter": 2,
+    "topic": "Công nhân trong sản xuất hiện đại",
+    "difficulty": "hard",
+    "question": "Nếu tỷ trọng các nhóm nghề giữ nguyên nhưng số công nhân ở mỗi nhóm đều tăng, biến đổi nào xác định được?",
+    "options": [
+      "Xu hướng trí tuệ hóa",
+      "Biến đổi cơ cấu",
+      "Mâu thuẫn lợi ích",
+      "Tăng về số lượng"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Tổng số người tăng trong khi tỷ lệ giữa các nhóm giữ nguyên.",
+    "source": {
+      "pdfPage": 34,
+      "printedPage": null,
+      "file": "Chuong II (1).pdf",
+      "filePage": 13
+    }
+  },
+  {
+    "id": "SL-cnxhkh-165",
+    "subject": "cnxhkh",
+    "chapter": 2,
+    "topic": "Công nhân trong sản xuất hiện đại",
+    "difficulty": "hard",
+    "question": "Khi tổng số công nhân ổn định nhưng tỷ trọng thợ cơ khí giảm và kỹ thuật viên tăng thì có thay đổi gì?",
+    "options": [
+      "Mâu thuẫn lợi ích",
+      "Xu hướng trí tuệ hóa",
+      "Biến đổi cơ cấu",
+      "Tăng về số lượng"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Tỷ trọng các nhóm nghề thay đổi phản ánh cơ cấu mới.",
+    "source": {
+      "pdfPage": 34,
+      "printedPage": null,
+      "file": "Chuong II (1).pdf",
+      "filePage": 13
+    }
+  },
+  {
+    "id": "SL-cnxhkh-166",
+    "subject": "cnxhkh",
+    "chapter": 2,
+    "topic": "Công nhân trong sản xuất hiện đại",
+    "difficulty": "medium",
+    "question": "Tranh chấp giữa giới chủ và công nhân về chia thành quả sản xuất lan rộng qua biên giới cho thấy điều gì?",
+    "options": [
+      "Mâu thuẫn lợi ích",
+      "Biến đổi cơ cấu",
+      "Xu hướng trí tuệ hóa",
+      "Tăng về số lượng"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Xung đột về lợi ích giữa hai giai cấp diễn ra cả ở phạm vi quốc tế.",
+    "source": {
+      "pdfPage": 35,
+      "printedPage": null,
+      "file": "Chuong II (1).pdf",
+      "filePage": 14
+    }
+  },
+  {
+    "id": "SL-cnxhkh-167",
+    "subject": "cnxhkh",
+    "chapter": 3,
+    "topic": "Các mặt của thời kỳ quá độ",
+    "difficulty": "easy",
+    "question": "Các thành phần dựa trên hình thức sở hữu đối lập vẫn cùng hoạt động. Đặc điểm này được xếp ở đâu?",
+    "options": [
+      "Trên lĩnh vực kinh tế",
+      "Trên lĩnh vực tư tưởng",
+      "Trên lĩnh vực xã hội",
+      "Trên lĩnh vực chính trị"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Nhiều thành phần kinh tế cùng tồn tại là nét của nền kinh tế quá độ.",
+    "source": {
+      "pdfPage": 50,
+      "printedPage": null,
+      "file": "Chuong III (1).pdf",
+      "filePage": 9
+    }
+  },
+  {
+    "id": "SL-cnxhkh-168",
+    "subject": "cnxhkh",
+    "chapter": 3,
+    "topic": "Các mặt của thời kỳ quá độ",
+    "difficulty": "medium",
+    "question": "Việc công nhân sử dụng quyền lực nhà nước để tổ chức xây dựng xã hội mới thuộc lĩnh vực nào?",
+    "options": [
+      "Trên lĩnh vực chính trị",
+      "Trên lĩnh vực xã hội",
+      "Trên lĩnh vực tư tưởng",
+      "Trên lĩnh vực kinh tế"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Nắm và sử dụng quyền lực nhà nước là vấn đề chính trị.",
+    "source": {
+      "pdfPage": 50,
+      "printedPage": null,
+      "file": "Chuong III (1).pdf",
+      "filePage": 9
+    }
+  },
+  {
+    "id": "SL-cnxhkh-169",
+    "subject": "cnxhkh",
+    "chapter": 3,
+    "topic": "Các mặt của thời kỳ quá độ",
+    "difficulty": "hard",
+    "question": "Sự hiện diện đồng thời của quan điểm tư sản và vô sản được khảo sát trực tiếp ở bình diện nào?",
+    "options": [
+      "Trên lĩnh vực kinh tế",
+      "Trên lĩnh vực chính trị",
+      "Trên lĩnh vực tư tưởng",
+      "Trên lĩnh vực xã hội"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Hai hệ tư tưởng còn cùng tồn tại trong thời kỳ quá độ.",
+    "source": {
+      "pdfPage": 51,
+      "printedPage": null,
+      "file": "Chuong III (1).pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-cnxhkh-170",
+    "subject": "cnxhkh",
+    "chapter": 3,
+    "topic": "Các mặt của thời kỳ quá độ",
+    "difficulty": "medium",
+    "question": "Các tầng lớp vừa phối hợp vừa đấu tranh với nhau được bài giảng xếp vào phương diện nào?",
+    "options": [
+      "Trên lĩnh vực chính trị",
+      "Trên lĩnh vực tư tưởng",
+      "Trên lĩnh vực xã hội",
+      "Trên lĩnh vực kinh tế"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Quan hệ giữa các giai cấp và tầng lớp phản ánh đặc điểm xã hội.",
+    "source": {
+      "pdfPage": 51,
+      "printedPage": null,
+      "file": "Chuong III (1).pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-cnxhkh-171",
+    "subject": "cnxhkh",
+    "chapter": 4,
+    "topic": "Nền dân chủ mới",
+    "difficulty": "hard",
+    "question": "Khi xét trình độ lực lượng sản xuất và việc ứng dụng khoa học hiện đại trong nền dân chủ mới, ta đang xét mặt nào?",
+    "options": [
+      "Nền tảng tư tưởng",
+      "Điều kiện chủ quan của người lao động",
+      "Mâu thuẫn khách quan của sản xuất",
+      "Cơ sở kinh tế"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Lực lượng sản xuất thuộc bình diện kinh tế.",
+    "source": {
+      "pdfPage": 62,
+      "printedPage": null,
+      "file": "Chuong IV (1).pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-cnxhkh-172",
+    "subject": "cnxhkh",
+    "chapter": 4,
+    "topic": "Nền dân chủ mới",
+    "difficulty": "medium",
+    "question": "Vai trò chủ đạo của hệ tư tưởng giai cấp công nhân cho biết điều gì về dân chủ xã hội chủ nghĩa?",
+    "options": [
+      "Cơ sở kinh tế",
+      "Nền tảng tư tưởng",
+      "Điều kiện chủ quan của người lao động",
+      "Mâu thuẫn khách quan của sản xuất"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Chủ nghĩa Mác – Lênin định hướng đời sống tư tưởng.",
+    "source": {
+      "pdfPage": 62,
+      "printedPage": null,
+      "file": "Chuong IV (1).pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-cnxhkh-173",
+    "subject": "cnxhkh",
+    "chapter": 4,
+    "topic": "Nền dân chủ mới",
+    "difficulty": "easy",
+    "question": "Khát vọng thoát bất công và tự do phát triển năng lực thuộc nhóm yếu tố nào khi xét nhu cầu về nhà nước mới?",
+    "options": [
+      "Nền tảng tư tưởng",
+      "Cơ sở kinh tế",
+      "Điều kiện chủ quan của người lao động",
+      "Mâu thuẫn khách quan của sản xuất"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Khát vọng này xuất phát từ bản thân nhân dân lao động.",
+    "source": {
+      "pdfPage": 63,
+      "printedPage": null,
+      "file": "Chuong IV (1).pdf",
+      "filePage": 7
+    }
+  },
+  {
+    "id": "SL-cnxhkh-174",
+    "subject": "cnxhkh",
+    "chapter": 4,
+    "topic": "Nền dân chủ mới",
+    "difficulty": "medium",
+    "question": "Sản xuất cần sự phối hợp của đông đảo lao động nhưng tư liệu vẫn thuộc tư nhân tư bản. Tình thế này phản ánh gì?",
+    "options": [
+      "Mâu thuẫn khách quan của sản xuất",
+      "Nền tảng tư tưởng",
+      "Cơ sở kinh tế",
+      "Điều kiện chủ quan của người lao động"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Tính xã hội hóa của lực lượng sản xuất xung đột với quan hệ tư hữu tư bản.",
+    "source": {
+      "pdfPage": 63,
+      "printedPage": null,
+      "file": "Chuong IV (1).pdf",
+      "filePage": 7
+    }
+  },
+  {
+    "id": "SL-cnxhkh-175",
+    "subject": "cnxhkh",
+    "chapter": 4,
+    "topic": "Phân tích nhà nước",
+    "difficulty": "easy",
+    "question": "Cùng là hoạt động nhà nước, việc trong nước và việc với nước ngoài khác nhau theo tiêu chí nào?",
+    "options": [
+      "Cơ sở kinh tế",
+      "Nền tảng văn hóa",
+      "Tính chất quyền lực",
+      "Phạm vi tác động"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Ranh giới đối nội và đối ngoại dựa vào phạm vi tác động của quyền lực.",
+    "source": {
+      "pdfPage": 66,
+      "printedPage": null,
+      "file": "Chuong IV (1).pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-cnxhkh-176",
+    "subject": "cnxhkh",
+    "chapter": 4,
+    "topic": "Phân tích nhà nước",
+    "difficulty": "hard",
+    "question": "Khi xếp hoạt động trấn áp vào chức năng giai cấp, tiêu chí đang dùng là gì?",
+    "options": [
+      "Cơ sở kinh tế",
+      "Nền tảng văn hóa",
+      "Phạm vi tác động",
+      "Tính chất quyền lực"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Chức năng giai cấp được phân định theo tính chất quyền lực nhà nước.",
+    "source": {
+      "pdfPage": 66,
+      "printedPage": null,
+      "file": "Chuong IV (1).pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-cnxhkh-177",
+    "subject": "cnxhkh",
+    "chapter": 4,
+    "topic": "Phân tích nhà nước",
+    "difficulty": "hard",
+    "question": "Nếu phân tích việc tiếp thu di sản tiến bộ của nhân loại trong xây dựng nhà nước mới thì đang xét mặt nào?",
+    "options": [
+      "Nền tảng văn hóa",
+      "Tính chất quyền lực",
+      "Phạm vi tác động",
+      "Cơ sở kinh tế"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Các giá trị văn hóa tiến bộ góp phần tạo nền tảng tinh thần.",
+    "source": {
+      "pdfPage": 65,
+      "printedPage": null,
+      "file": "Chuong IV (1).pdf",
+      "filePage": 9
+    }
+  },
+  {
+    "id": "SL-cnxhkh-178",
+    "subject": "cnxhkh",
+    "chapter": 4,
+    "topic": "Phân tích nhà nước",
+    "difficulty": "hard",
+    "question": "Khi lý giải bản chất nhà nước từ các quan hệ sản xuất xã hội chủ nghĩa, nhà nghiên cứu đi từ đâu?",
+    "options": [
+      "Nền tảng văn hóa",
+      "Cơ sở kinh tế",
+      "Phạm vi tác động",
+      "Tính chất quyền lực"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Bản chất kinh tế của nhà nước chịu quy định của cơ sở kinh tế tương ứng.",
+    "source": {
+      "pdfPage": 65,
+      "printedPage": null,
+      "file": "Chuong IV (1).pdf",
+      "filePage": 9
+    }
+  },
+  {
+    "id": "SL-cnxhkh-179",
+    "subject": "cnxhkh",
+    "chapter": 5,
+    "topic": "Liên minh trong thực tiễn",
+    "difficulty": "easy",
+    "question": "Trong các đầu mối phối hợp với Mặt trận, tổ chức nào trực tiếp gắn với người lao động tại xí nghiệp?",
+    "options": [
+      "Hội Nông dân Việt Nam",
+      "Tổ chức Công đoàn",
+      "Liên hiệp các Hội Khoa học và Kỹ thuật Việt Nam",
+      "Mặt trận Tổ quốc Việt Nam"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Công đoàn tập hợp và đại diện cho người lao động.",
+    "source": {
+      "pdfPage": 80,
+      "printedPage": null,
+      "file": "Chuong V (1).pdf",
+      "filePage": 12
+    }
+  },
+  {
+    "id": "SL-cnxhkh-180",
+    "subject": "cnxhkh",
+    "chapter": 5,
+    "topic": "Liên minh trong thực tiễn",
+    "difficulty": "hard",
+    "question": "Khi cần lấy ý kiến hội viên là những người canh tác ở nông thôn, Mặt trận phối hợp với hội nào theo bài giảng?",
+    "options": [
+      "Hội Nông dân Việt Nam",
+      "Liên hiệp các Hội Khoa học và Kỹ thuật Việt Nam",
+      "Mặt trận Tổ quốc Việt Nam",
+      "Tổ chức Công đoàn"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Hội Nông dân gắn với lực lượng nông dân trong liên minh.",
+    "source": {
+      "pdfPage": 80,
+      "printedPage": null,
+      "file": "Chuong V (1).pdf",
+      "filePage": 12
+    }
+  },
+  {
+    "id": "SL-cnxhkh-181",
+    "subject": "cnxhkh",
+    "chapter": 5,
+    "topic": "Liên minh trong thực tiễn",
+    "difficulty": "easy",
+    "question": "Cần tập hợp nhiều hội chuyên ngành kỹ thuật để đóng góp ý kiến. Đầu mối liên hiệp nào được nêu ở chương V?",
+    "options": [
+      "Hội Nông dân Việt Nam",
+      "Liên hiệp các Hội Khoa học và Kỹ thuật Việt Nam",
+      "Mặt trận Tổ quốc Việt Nam",
+      "Tổ chức Công đoàn"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Liên hiệp quy tụ các hội chuyên môn khoa học và kỹ thuật.",
+    "source": {
+      "pdfPage": 80,
+      "printedPage": null,
+      "file": "Chuong V (1).pdf",
+      "filePage": 12
+    }
+  },
+  {
+    "id": "SL-cnxhkh-182",
+    "subject": "cnxhkh",
+    "chapter": 5,
+    "topic": "Liên minh trong thực tiễn",
+    "difficulty": "medium",
+    "question": "Chủ thể nào được bài giảng giao vai trò giữ liên hệ với cả tổ chức của công nhân, nông dân và trí thức?",
+    "options": [
+      "Tổ chức Công đoàn",
+      "Liên hiệp các Hội Khoa học và Kỹ thuật Việt Nam",
+      "Mặt trận Tổ quốc Việt Nam",
+      "Hội Nông dân Việt Nam"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Mặt trận phối hợp với các tổ chức đại diện cho nhiều lực lượng.",
+    "source": {
+      "pdfPage": 80,
+      "printedPage": null,
+      "file": "Chuong V (1).pdf",
+      "filePage": 12
+    }
+  },
+  {
+    "id": "SL-cnxhkh-183",
+    "subject": "cnxhkh",
+    "chapter": 5,
+    "topic": "Nhận diện cơ cấu giai cấp",
+    "difficulty": "easy",
+    "question": "Hai nhóm khác nhau ở quyền nắm giữ tư liệu sản xuất. Dấu hiệu phân biệt nào được sử dụng?",
+    "options": [
+      "Quan hệ quản lý",
+      "Cơ cấu dân cư theo tuổi",
+      "Địa vị chính trị – xã hội",
+      "Quan hệ sở hữu"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Quyền đối với tư liệu sản xuất biểu thị quan hệ sở hữu.",
+    "source": {
+      "pdfPage": 70,
+      "printedPage": null,
+      "file": "Chuong V (1).pdf",
+      "filePage": 2
+    }
+  },
+  {
+    "id": "SL-cnxhkh-184",
+    "subject": "cnxhkh",
+    "chapter": 5,
+    "topic": "Nhận diện cơ cấu giai cấp",
+    "difficulty": "hard",
+    "question": "Một người điều hành quy trình, người kia thực hiện theo sự phân công. Sự khác biệt trực tiếp thuộc mặt nào?",
+    "options": [
+      "Quan hệ sở hữu",
+      "Quan hệ quản lý",
+      "Cơ cấu dân cư theo tuổi",
+      "Địa vị chính trị – xã hội"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Vị trí trong tổ chức lao động phản ánh quan hệ quản lý.",
+    "source": {
+      "pdfPage": 70,
+      "printedPage": null,
+      "file": "Chuong V (1).pdf",
+      "filePage": 2
+    }
+  },
+  {
+    "id": "SL-cnxhkh-185",
+    "subject": "cnxhkh",
+    "chapter": 5,
+    "topic": "Nhận diện cơ cấu giai cấp",
+    "difficulty": "hard",
+    "question": "Khi so sánh vị thế và ảnh hưởng của các tầng lớp trong đời sống chính trị, cần xét tiêu chí nào?",
+    "options": [
+      "Địa vị chính trị – xã hội",
+      "Cơ cấu dân cư theo tuổi",
+      "Quan hệ quản lý",
+      "Quan hệ sở hữu"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Vị thế chính trị và xã hội là một mối liên hệ trong cơ cấu giai cấp.",
+    "source": {
+      "pdfPage": 70,
+      "printedPage": null,
+      "file": "Chuong V (1).pdf",
+      "filePage": 2
+    }
+  },
+  {
+    "id": "SL-cnxhkh-186",
+    "subject": "cnxhkh",
+    "chapter": 5,
+    "topic": "Nhận diện cơ cấu giai cấp",
+    "difficulty": "hard",
+    "question": "Một báo cáo chia dân số thành nhóm dưới 15, từ 15 đến 64 và từ 65 trở lên. Báo cáo đang xét cơ cấu gì ngoài cơ cấu giai cấp?",
+    "options": [
+      "Địa vị chính trị – xã hội",
+      "Quan hệ sở hữu",
+      "Quan hệ quản lý",
+      "Cơ cấu dân cư theo tuổi"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Tiêu chí chia nhóm là tuổi thay vì các quan hệ giai cấp.",
+    "source": {
+      "pdfPage": 70,
+      "printedPage": null,
+      "file": "Chuong V (1).pdf",
+      "filePage": 2
+    }
+  },
+  {
+    "id": "SL-cnxhkh-187",
+    "subject": "cnxhkh",
+    "chapter": 6,
+    "topic": "Nhận diện tộc người",
+    "difficulty": "hard",
+    "question": "Một cộng đồng đổi tiếng dùng hằng ngày nhưng vẫn tự nhận thuộc tộc người cũ. Tiêu chí nào thể hiện qua sự tự nhận đó?",
+    "options": [
+      "Văn hóa phi vật thể",
+      "Ngôn ngữ giao tiếp",
+      "Văn hóa vật thể",
+      "Ý thức tự giác tộc người"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Ý thức về nguồn gốc và việc thuộc về cộng đồng biểu hiện sự tự giác tộc người.",
+    "source": {
+      "pdfPage": 83,
+      "printedPage": null,
+      "file": "Chuong VI (1).pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-cnxhkh-188",
+    "subject": "cnxhkh",
+    "chapter": 6,
+    "topic": "Nhận diện tộc người",
+    "difficulty": "hard",
+    "question": "Trong khảo sát tộc người, nhà ở và trang phục truyền thống được xếp vào nhóm nào?",
+    "options": [
+      "Văn hóa vật thể",
+      "Ngôn ngữ giao tiếp",
+      "Ý thức tự giác tộc người",
+      "Văn hóa phi vật thể"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Đây là các sản phẩm văn hóa có hình thái vật chất.",
+    "source": {
+      "pdfPage": 83,
+      "printedPage": null,
+      "file": "Chuong VI (1).pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-cnxhkh-189",
+    "subject": "cnxhkh",
+    "chapter": 6,
+    "topic": "Nhận diện tộc người",
+    "difficulty": "easy",
+    "question": "Nghi thức cưới hỏi và tập quán truyền miệng thuộc nhóm giá trị nào?",
+    "options": [
+      "Ngôn ngữ giao tiếp",
+      "Văn hóa phi vật thể",
+      "Ý thức tự giác tộc người",
+      "Văn hóa vật thể"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tập quán được trao truyền qua thực hành xã hội và thuộc văn hóa phi vật thể.",
+    "source": {
+      "pdfPage": 83,
+      "printedPage": null,
+      "file": "Chuong VI (1).pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-cnxhkh-190",
+    "subject": "cnxhkh",
+    "chapter": 6,
+    "topic": "Nhận diện tộc người",
+    "difficulty": "hard",
+    "question": "Khi ghi âm tiếng nói dùng trong sinh hoạt để đối chiếu giữa các cộng đồng, nhóm khảo sát trực tiếp tìm hiểu tiêu chí nào?",
+    "options": [
+      "Văn hóa phi vật thể",
+      "Ngôn ngữ giao tiếp",
+      "Ý thức tự giác tộc người",
+      "Văn hóa vật thể"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tiếng nói là phương tiện giao tiếp của cộng đồng.",
+    "source": {
+      "pdfPage": 83,
+      "printedPage": null,
+      "file": "Chuong VI (1).pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-cnxhkh-191",
+    "subject": "cnxhkh",
+    "chapter": 6,
+    "topic": "Tôn giáo và xã hội",
+    "difficulty": "easy",
+    "question": "Sự hiện diện của tôn giáo ở nhiều châu lục và trong đông đảo dân cư thể hiện thuộc tính nào?",
+    "options": [
+      "Tính quần chúng",
+      "Lợi dụng tôn giáo",
+      "Tự do không tín ngưỡng",
+      "Tính chính trị"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Mức độ phổ biến rộng trong dân cư thể hiện tính quần chúng.",
+    "source": {
+      "pdfPage": 96,
+      "printedPage": null,
+      "file": "Chuong VI (1).pdf",
+      "filePage": 16
+    }
+  },
+  {
+    "id": "SL-cnxhkh-192",
+    "subject": "cnxhkh",
+    "chapter": 6,
+    "topic": "Tôn giáo và xã hội",
+    "difficulty": "medium",
+    "question": "Theo bài giảng, thuộc tính nào của tôn giáo xuất hiện khi xã hội đã phân chia giai cấp có lợi ích đối kháng?",
+    "options": [
+      "Tính quần chúng",
+      "Tự do không tín ngưỡng",
+      "Lợi dụng tôn giáo",
+      "Tính chính trị"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Đối kháng lợi ích giai cấp làm xuất hiện mặt chính trị.",
+    "source": {
+      "pdfPage": 96,
+      "printedPage": null,
+      "file": "Chuong VI (1).pdf",
+      "filePage": 16
+    }
+  },
+  {
+    "id": "SL-cnxhkh-193",
+    "subject": "cnxhkh",
+    "chapter": 6,
+    "topic": "Tôn giáo và xã hội",
+    "difficulty": "hard",
+    "question": "Một người quyết định thôi theo đạo và được tôn trọng. Khía cạnh nào của quyền tự do được bảo đảm?",
+    "options": [
+      "Tự do không tín ngưỡng",
+      "Tính chính trị",
+      "Tính quần chúng",
+      "Lợi dụng tôn giáo"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Người dân có quyền lựa chọn không theo tôn giáo.",
+    "source": {
+      "pdfPage": 97,
+      "printedPage": null,
+      "file": "Chuong VI (1).pdf",
+      "filePage": 17
+    }
+  },
+  {
+    "id": "SL-cnxhkh-194",
+    "subject": "cnxhkh",
+    "chapter": 6,
+    "topic": "Tôn giáo và xã hội",
+    "difficulty": "hard",
+    "question": "Một nhóm mượn danh sinh hoạt đạo để kích động chia rẽ dân tộc vì mục tiêu chính trị. Hành vi nào cần phân biệt với đức tin?",
+    "options": [
+      "Tự do không tín ngưỡng",
+      "Tính quần chúng",
+      "Lợi dụng tôn giáo",
+      "Tính chính trị"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Mục đích kích động chia rẽ cho thấy việc dùng tôn giáo làm công cụ chính trị.",
+    "source": {
+      "pdfPage": 104,
+      "printedPage": null,
+      "file": "Chuong VI (1).pdf",
+      "filePage": 24
+    }
+  },
+  {
+    "id": "SL-cnxhkh-195",
+    "subject": "cnxhkh",
+    "chapter": 7,
+    "topic": "Biến đổi gia đình",
+    "difficulty": "easy",
+    "question": "Tại một khu phố, số người bình quân cùng sống trong một gia đình giảm từ sáu còn ba. Dữ liệu cho thấy gì?",
+    "options": [
+      "Tôn trọng đời tư",
+      "Tăng khoảng cách không gian",
+      "Thu hẹp quy mô hộ",
+      "Đề cao bình đẳng giới"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Số thành viên bình quân giảm phản ánh quy mô nhỏ hơn.",
+    "source": {
+      "pdfPage": 114,
+      "printedPage": null,
+      "file": "Chuong VII (1).pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-cnxhkh-196",
+    "subject": "cnxhkh",
+    "chapter": 7,
+    "topic": "Biến đổi gia đình",
+    "difficulty": "medium",
+    "question": "Cha mẹ sống ở quê, con làm việc xa và hiếm khi có thể về thăm. Hạn chế nào về điều kiện gặp gỡ bộc lộ?",
+    "options": [
+      "Đề cao bình đẳng giới",
+      "Tăng khoảng cách không gian",
+      "Thu hẹp quy mô hộ",
+      "Tôn trọng đời tư"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Nơi cư trú cách xa làm giảm tiếp xúc trực tiếp.",
+    "source": {
+      "pdfPage": 114,
+      "printedPage": null,
+      "file": "Chuong VII (1).pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-cnxhkh-197",
+    "subject": "cnxhkh",
+    "chapter": 7,
+    "topic": "Biến đổi gia đình",
+    "difficulty": "easy",
+    "question": "Con trưởng thành có không gian riêng và được gia đình tôn trọng thư từ cá nhân. Đây là biến đổi gì?",
+    "options": [
+      "Tăng khoảng cách không gian",
+      "Tôn trọng đời tư",
+      "Đề cao bình đẳng giới",
+      "Thu hẹp quy mô hộ"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Việc bảo vệ thông tin cá nhân phản ánh sự coi trọng cuộc sống riêng tư.",
+    "source": {
+      "pdfPage": 114,
+      "printedPage": null,
+      "file": "Chuong VII (1).pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-cnxhkh-198",
+    "subject": "cnxhkh",
+    "chapter": 7,
+    "topic": "Biến đổi gia đình",
+    "difficulty": "medium",
+    "question": "Vợ chồng có tiếng nói ngang nhau khi quyết định chi tiêu lớn. Xu hướng nào thể hiện trong quyền quyết định?",
+    "options": [
+      "Đề cao bình đẳng giới",
+      "Thu hẹp quy mô hộ",
+      "Tôn trọng đời tư",
+      "Tăng khoảng cách không gian"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Quyền tham gia ngang nhau biểu hiện bình đẳng nam nữ.",
+    "source": {
+      "pdfPage": 114,
+      "printedPage": null,
+      "file": "Chuong VII (1).pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-cnxhkh-199",
+    "subject": "cnxhkh",
+    "chapter": 3,
+    "topic": "Dấu vết xã hội cũ",
+    "difficulty": "medium",
+    "question": "Vì sao không thể lấy xã hội vừa thoát thai từ chủ nghĩa tư bản làm mẫu cho xã hội mới đã phát triển đầy đủ?",
+    "options": [
+      "Đã ổn định trên cơ sở riêng",
+      "Còn dấu vết của xã hội cũ",
+      "Còn ở trước bước chuyển quyền lực",
+      "Đã xóa khác biệt tầng lớp"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Xã hội vừa ra đời còn mang dấu vết cũ và chưa phát triển trên cơ sở của chính mình.",
+    "source": {
+      "pdfPage": 44,
+      "printedPage": null,
+      "file": "Chuong III (1).pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-cnxhkh-200",
+    "subject": "cnxhkh",
+    "chapter": 6,
+    "topic": "Trách nhiệm chính sách",
+    "difficulty": "hard",
+    "question": "Một tỉnh giao hết công tác dân tộc cho một ban chuyên trách. Điều chỉnh nào phù hợp với phạm vi trách nhiệm trong bài giảng?",
+    "options": [
+      "Chuyển về các hội địa phương",
+      "Giao cho ngành kế hoạch tỉnh",
+      "Giao riêng cho chính quyền xã",
+      "Huy động cả hệ thống chính trị"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Công tác dân tộc thuộc trách nhiệm chung của các cấp và các ngành trong hệ thống chính trị.",
+    "source": {
+      "pdfPage": 89,
+      "printedPage": null,
+      "file": "Chuong VI (1).pdf",
+      "filePage": 9
+    }
   }
 ]

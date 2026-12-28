@@ -24,7 +24,7 @@ Số câu khả dụng thay đổi theo môn, chương và độ khó. Nếu b�
 
 ## Ngân hàng câu hỏi
 
-Mỗi môn có 150 câu, tổng cộng 450 câu thuộc 16 chương. Nguồn gồm 22 PDF trong triet-ktct-cnxhkh, trong đó hai bản chương VII trùng nhau. Mỗi môn hỗ trợ đề 100 câu khi chọn toàn bộ chương và độ khó hỗn hợp.
+Mỗi môn có 200 câu, tổng cộng 600 câu thuộc 16 chương. Nguồn gồm 22 PDF trong triet-ktct-cnxhkh, trong đó hai bản chương VII trùng nhau. Mỗi môn hỗ trợ đề 100 câu khi chọn toàn bộ chương và độ khó hỗn hợp.
 
 Mỗi câu dùng source.file và source.filePage để tra trang trong từng tệp. pdfPage tính theo thứ tự ghép các phần trong môn. Xem [báo cáo](QUESTION_REPORT.md) và [danh sách nguồn](QUESTION_PROGRESS.json).
 
@@ -53,7 +53,7 @@ Script dùng thư viện chuẩn Python để kiểm tra cấu trúc, tìm các 
 6. Sau khi Pages triển khai xong, mở `https://USERNAME.github.io/triet/` với tên tài khoản GitHub của bạn.
 
 Website dùng đường dẫn tương đối và phục vụ trực tiếp từ nhánh. Python chỉ dùng để thử tại máy và kiểm tra dữ liệu. GitHub Pages phục vụ các tệp tĩnh mà không cần cài gói, quy trình build hay khóa API.
-| Triết học Mác – Lênin | 3 | 150 |
-| Kinh tế chính trị Mác – Lênin | 6 | 150 |
-| Chủ nghĩa xã hội khoa học | 7 | 150 |
-| **Tổng** | **16** | **450** |
+| Triết học Mác – Lênin | 3 | 200 |
+| Kinh tế chính trị Mác – Lênin | 6 | 200 |
+| Chủ nghĩa xã hội khoa học | 7 | 200 |
+| **Tổng** | **16** | **600** |

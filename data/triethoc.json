@@ -3298,5 +3298,1105 @@
       "file": "TRIET - CHUONG 3_P5.pdf",
       "filePage": 27
     }
+  },
+  {
+    "id": "SL-triethoc-151",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Khoa học và triết học",
+    "difficulty": "easy",
+    "question": "Tên ai gắn với phát hiện điện tử trong bảng thành tựu năm 1897?",
+    "options": [
+      "Thomson",
+      "Einstein",
+      "Kaufmann",
+      "Đêmôcrít"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Bảng thời gian đặt phát hiện của Thomson sau hiện tượng phóng xạ.",
+    "source": {
+      "pdfPage": 26,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P1.pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-triethoc-152",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Khoa học và triết học",
+    "difficulty": "medium",
+    "question": "Ai được bảng thời gian gắn với thí nghiệm về vận tốc điện tử và khối lượng năm 1901?",
+    "options": [
+      "Đêmôcrít",
+      "Kaufmann",
+      "Thomson",
+      "Einstein"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Slide ghi nhận công trình của Kaufmann theo cách trình bày lịch sử.",
+    "source": {
+      "pdfPage": 26,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P1.pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-triethoc-153",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Khoa học và triết học",
+    "difficulty": "easy",
+    "question": "Nhà khoa học nào được ghi cùng hai mốc 1905 và 1916 trên slide?",
+    "options": [
+      "Thomson",
+      "Kaufmann",
+      "Đêmôcrít",
+      "Einstein"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Hai mốc gắn với thuyết tương đối hẹp và rộng của Einstein.",
+    "source": {
+      "pdfPage": 26,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P1.pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-triethoc-154",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Khoa học và triết học",
+    "difficulty": "medium",
+    "question": "Quan niệm hạt cực nhỏ vĩnh viễn không phân chia được trong triết học cổ đại được trang này gán cho ai?",
+    "options": [
+      "Thomson",
+      "Đêmôcrít",
+      "Einstein",
+      "Kaufmann"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Đêmôcrít nêu quan niệm nguyên tử không thể phân chia vào thời cổ đại.",
+    "source": {
+      "pdfPage": 25,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P1.pdf",
+      "filePage": 4
+    }
+  },
+  {
+    "id": "SL-triethoc-155",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Phản ánh và phương pháp",
+    "difficulty": "hard",
+    "question": "Khi lập kế hoạch, một nhóm đo nguồn lực sẵn có trước khi quyết định chỉ tiêu. Họ tuân thủ nguyên tắc nào về xuất phát điểm?",
+    "options": [
+      "Duy ý chí",
+      "Chủ động sáng tạo",
+      "Thụ động",
+      "Khách quan"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Phải dựa vào điều kiện vật chất hiện có để đặt mục tiêu.",
+    "source": {
+      "pdfPage": 41,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P1.pdf",
+      "filePage": 20
+    }
+  },
+  {
+    "id": "SL-triethoc-156",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Phản ánh và phương pháp",
+    "difficulty": "hard",
+    "question": "Sau khi khảo sát, nhóm tìm phương án mới và huy động sức người để thực hiện. Điều gì thể hiện ở vai trò của chủ thể?",
+    "options": [
+      "Chủ động sáng tạo",
+      "Khách quan",
+      "Duy ý chí",
+      "Thụ động"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Phát huy tính năng động của chủ thể thể hiện ở tìm giải pháp và thực hiện.",
+    "source": {
+      "pdfPage": 41,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P1.pdf",
+      "filePage": 20
+    }
+  },
+  {
+    "id": "SL-triethoc-157",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Phản ánh và phương pháp",
+    "difficulty": "hard",
+    "question": "Một người đặt chỉ tiêu theo mong ước dù dữ liệu cho thấy thiếu mọi điều kiện. Khuynh hướng nào nổi bật?",
+    "options": [
+      "Thụ động",
+      "Khách quan",
+      "Duy ý chí",
+      "Chủ động sáng tạo"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Người đó lấy ý muốn thay cho điều kiện khách quan.",
+    "source": {
+      "pdfPage": 41,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P1.pdf",
+      "filePage": 20
+    }
+  },
+  {
+    "id": "SL-triethoc-158",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Phản ánh và phương pháp",
+    "difficulty": "medium",
+    "question": "Đã đủ phương tiện và có phương án tốt mà tập thể vẫn chỉ chờ hoàn cảnh tự đổi. Hạn chế nào thể hiện?",
+    "options": [
+      "Chủ động sáng tạo",
+      "Khách quan",
+      "Duy ý chí",
+      "Thụ động"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Tập thể chưa phát huy vai trò hoạt động có ý thức.",
+    "source": {
+      "pdfPage": 41,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P1.pdf",
+      "filePage": 20
+    }
+  },
+  {
+    "id": "SL-triethoc-159",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Phạm vi của quy luật",
+    "difficulty": "easy",
+    "question": "Theo mức độ phổ biến, quy luật chỉ tác động trong một phạm vi sự vật hẹp gọi là gì?",
+    "options": [
+      "Quy luật chung",
+      "Quy luật riêng",
+      "Quy luật phổ biến",
+      "Quy luật tư duy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Quy luật riêng có phạm vi giới hạn ở một nhóm đối tượng.",
+    "source": {
+      "pdfPage": 79,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P2.pdf",
+      "filePage": 37
+    }
+  },
+  {
+    "id": "SL-triethoc-160",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Phạm vi của quy luật",
+    "difficulty": "medium",
+    "question": "Trong thang phân loại theo mức phổ biến, cấp nằm giữa riêng và phổ biến là gì?",
+    "options": [
+      "Quy luật chung",
+      "Quy luật riêng",
+      "Quy luật tư duy",
+      "Quy luật phổ biến"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Quy luật chung có phạm vi rộng hơn quy luật riêng nhưng chưa bao trùm mọi lĩnh vực.",
+    "source": {
+      "pdfPage": 79,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P2.pdf",
+      "filePage": 37
+    }
+  },
+  {
+    "id": "SL-triethoc-161",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Phạm vi của quy luật",
+    "difficulty": "easy",
+    "question": "Xét quy luật ở cả tự nhiên, xã hội và tư duy, cấp nào có phạm vi rộng nhất?",
+    "options": [
+      "Quy luật phổ biến",
+      "Quy luật tư duy",
+      "Quy luật chung",
+      "Quy luật riêng"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Quy luật phổ biến có mức khái quát cao nhất trong ba cấp.",
+    "source": {
+      "pdfPage": 79,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P2.pdf",
+      "filePage": 37
+    }
+  },
+  {
+    "id": "SL-triethoc-162",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Phạm vi của quy luật",
+    "difficulty": "medium",
+    "question": "Trong bốn phương án, loại quy luật nào được đặt tên theo lĩnh vực và liên quan tới suy luận?",
+    "options": [
+      "Quy luật riêng",
+      "Quy luật tư duy",
+      "Quy luật phổ biến",
+      "Quy luật chung"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Phân loại theo lĩnh vực gồm tự nhiên, xã hội và tư duy.",
+    "source": {
+      "pdfPage": 79,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P2.pdf",
+      "filePage": 37
+    }
+  },
+  {
+    "id": "SL-triethoc-163",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Phân tích tình huống",
+    "difficulty": "hard",
+    "question": "Khi điều kiện đổi mới còn thiếu, nên tiếp tục bồi dưỡng kỹ năng và tăng nguồn lực. Bước nào được ưu tiên?",
+    "options": [
+      "Thực hiện bước nhảy",
+      "Tích lũy lượng",
+      "Kế thừa có chọn lọc",
+      "Phân tích mặt đối lập"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tăng dần điều kiện cần thiết giúp sự vật tiến gần điểm nút.",
+    "source": {
+      "pdfPage": 88,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P2.pdf",
+      "filePage": 46
+    }
+  },
+  {
+    "id": "SL-triethoc-164",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Phân tích tình huống",
+    "difficulty": "hard",
+    "question": "Khi đã đạt điểm nút, chủ thể cần làm gì để vượt tình trạng bảo thủ và chuyển sang chất mới?",
+    "options": [
+      "Thực hiện bước nhảy",
+      "Phân tích mặt đối lập",
+      "Tích lũy lượng",
+      "Kế thừa có chọn lọc"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Chuyển hóa về chất đòi hỏi quyết tâm thực hiện bước nhảy đúng lúc.",
+    "source": {
+      "pdfPage": 88,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P2.pdf",
+      "filePage": 46
+    }
+  },
+  {
+    "id": "SL-triethoc-165",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Phân tích tình huống",
+    "difficulty": "easy",
+    "question": "Muốn tìm nguồn gốc bên trong của xung đột giữa các khuynh hướng ở một tổ chức, thao tác đầu tiên là gì?",
+    "options": [
+      "Kế thừa có chọn lọc",
+      "Tích lũy lượng",
+      "Thực hiện bước nhảy",
+      "Phân tích mặt đối lập"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Cần nhận diện các phía đối lập tạo nên mâu thuẫn.",
+    "source": {
+      "pdfPage": 92,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P2.pdf",
+      "filePage": 50
+    }
+  },
+  {
+    "id": "SL-triethoc-166",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Phân tích tình huống",
+    "difficulty": "hard",
+    "question": "Một thư viện giữ phương pháp phân loại tốt của hệ cũ khi xây hệ mới. Yêu cầu nào của quy luật phủ định được vận dụng?",
+    "options": [
+      "Kế thừa có chọn lọc",
+      "Phân tích mặt đối lập",
+      "Tích lũy lượng",
+      "Thực hiện bước nhảy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Giữ giá trị có ích phù hợp với điều kiện mới là kế thừa.",
+    "source": {
+      "pdfPage": 98,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P2.pdf",
+      "filePage": 56
+    }
+  },
+  {
+    "id": "SL-triethoc-167",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Khái niệm và ví dụ",
+    "difficulty": "easy",
+    "question": "Theo cách gọi ở slide 33, khả năng được quy định bởi cái tất nhiên và nhất định xảy ra thuộc loại nào?",
+    "options": [
+      "Khả năng hình thức",
+      "Quy luật",
+      "Hiện thực",
+      "Khả năng thực"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Khả năng thực được nêu ở nhánh thứ nhất của sơ đồ này.",
+    "source": {
+      "pdfPage": 75,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P2.pdf",
+      "filePage": 33
+    }
+  },
+  {
+    "id": "SL-triethoc-168",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Khái niệm và ví dụ",
+    "difficulty": "medium",
+    "question": "Theo thuật ngữ trên slide 33, khả năng có thể xảy ra hoặc không được xếp vào loại nào?",
+    "options": [
+      "Khả năng hình thức",
+      "Quy luật",
+      "Hiện thực",
+      "Khả năng thực"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Trang này dùng thuật ngữ khả năng hình thức cho trường hợp trên.",
+    "source": {
+      "pdfPage": 75,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P2.pdf",
+      "filePage": 33
+    }
+  },
+  {
+    "id": "SL-triethoc-169",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Khái niệm và ví dụ",
+    "difficulty": "easy",
+    "question": "Sau khi xây dựng xong, căn nhà đang được sử dụng lại mở ra khả năng cho thuê. Căn nhà đã có là gì so với dự định thuê?",
+    "options": [
+      "Quy luật",
+      "Khả năng thực",
+      "Hiện thực",
+      "Khả năng hình thức"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Cái đang tồn tại tạo tiền đề xuất hiện các khả năng mới.",
+    "source": {
+      "pdfPage": 76,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P2.pdf",
+      "filePage": 34
+    }
+  },
+  {
+    "id": "SL-triethoc-170",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Khái niệm và ví dụ",
+    "difficulty": "hard",
+    "question": "Một nghiên cứu tìm ra mối liên hệ khách quan lặp đi lặp lại mà con người có thể vận dụng. Khái niệm nào chỉ chính mối liên hệ ấy?",
+    "options": [
+      "Khả năng thực",
+      "Hiện thực",
+      "Quy luật",
+      "Khả năng hình thức"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Tính khách quan và lặp lại là dấu hiệu của quy luật.",
+    "source": {
+      "pdfPage": 79,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P2.pdf",
+      "filePage": 37
+    }
+  },
+  {
+    "id": "SL-triethoc-171",
+    "subject": "triethoc",
+    "chapter": 3,
+    "topic": "Quan hệ trong cơ sở hạ tầng",
+    "difficulty": "easy",
+    "question": "Bộ phận nào của cơ cấu kinh tế đại diện cho những quan hệ từng giữ vai trò chính ở thời trước và còn sót lại?",
+    "options": [
+      "Quan hệ mầm mống",
+      "Kiến trúc thượng tầng",
+      "Quan hệ thống trị",
+      "Quan hệ tàn dư"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Quan hệ tàn dư có nguồn gốc từ cơ cấu kinh tế quá khứ.",
+    "source": {
+      "pdfPage": 125,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 3_P1.pdf",
+      "filePage": 12
+    }
+  },
+  {
+    "id": "SL-triethoc-172",
+    "subject": "triethoc",
+    "chapter": 3,
+    "topic": "Quan hệ trong cơ sở hạ tầng",
+    "difficulty": "medium",
+    "question": "Trong ví dụ xã hội tư bản, quan hệ sản xuất tư bản chủ nghĩa giữ vị trí nào?",
+    "options": [
+      "Quan hệ thống trị",
+      "Kiến trúc thượng tầng",
+      "Quan hệ mầm mống",
+      "Quan hệ tàn dư"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Quan hệ tư bản giữ vai trò chủ đạo trong ví dụ.",
+    "source": {
+      "pdfPage": 126,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 3_P1.pdf",
+      "filePage": 13
+    }
+  },
+  {
+    "id": "SL-triethoc-173",
+    "subject": "triethoc",
+    "chapter": 3,
+    "topic": "Quan hệ trong cơ sở hạ tầng",
+    "difficulty": "easy",
+    "question": "Trong cùng ví dụ về nền kinh tế tư bản, quan hệ sản xuất xã hội chủ nghĩa được dùng để minh họa bộ phận nào?",
+    "options": [
+      "Quan hệ thống trị",
+      "Kiến trúc thượng tầng",
+      "Quan hệ tàn dư",
+      "Quan hệ mầm mống"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Slide dùng quan hệ mới đang hình thành để chỉ mầm mống.",
+    "source": {
+      "pdfPage": 126,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 3_P1.pdf",
+      "filePage": 13
+    }
+  },
+  {
+    "id": "SL-triethoc-174",
+    "subject": "triethoc",
+    "chapter": 3,
+    "topic": "Quan hệ trong cơ sở hạ tầng",
+    "difficulty": "hard",
+    "question": "Một thiết chế pháp lý hỗ trợ hoặc cản trở cơ cấu kinh tế tùy chiều tác động. Thiết chế này thuộc phạm trù nào?",
+    "options": [
+      "Quan hệ mầm mống",
+      "Kiến trúc thượng tầng",
+      "Quan hệ tàn dư",
+      "Quan hệ thống trị"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tổ chức pháp lý thuộc thượng tầng có thể tác động trở lại cơ sở kinh tế.",
+    "source": {
+      "pdfPage": 130,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 3_P1.pdf",
+      "filePage": 17
+    }
+  },
+  {
+    "id": "SL-triethoc-175",
+    "subject": "triethoc",
+    "chapter": 3,
+    "topic": "Nhà nước và lịch sử",
+    "difficulty": "easy",
+    "question": "Giai đoạn nào được mô tả là nơi ấp ủ mầm mống phân hóa trước khi xuất hiện bộ máy quyền lực giai cấp?",
+    "options": [
+      "Công xã nguyên thủy",
+      "Nhà nước chủ nô",
+      "Nhà nước tư sản",
+      "Nhà nước XHCN"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Xã hội nguyên thủy còn chưa có nhà nước, nhưng đã chứa mầm mống cho bước chuyển.",
+    "source": {
+      "pdfPage": 147,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 3_P3.pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-triethoc-176",
+    "subject": "triethoc",
+    "chapter": 3,
+    "topic": "Nhà nước và lịch sử",
+    "difficulty": "medium",
+    "question": "Kiểu nhà nước nào mở đầu danh sách bốn kiểu nhà nước lịch sử có giai cấp?",
+    "options": [
+      "Nhà nước XHCN",
+      "Nhà nước chủ nô",
+      "Nhà nước tư sản",
+      "Công xã nguyên thủy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Nhà nước của xã hội chiếm hữu nô lệ đứng đầu danh sách.",
+    "source": {
+      "pdfPage": 150,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 3_P3.pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-triethoc-177",
+    "subject": "triethoc",
+    "chapter": 3,
+    "topic": "Nhà nước và lịch sử",
+    "difficulty": "easy",
+    "question": "Kiểu nhà nước nào nằm sau nhà nước phong kiến và trước nhà nước vô sản trong sơ đồ?",
+    "options": [
+      "Công xã nguyên thủy",
+      "Nhà nước XHCN",
+      "Nhà nước tư sản",
+      "Nhà nước chủ nô"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nhà nước tư sản gắn với hình thái tư bản chủ nghĩa.",
+    "source": {
+      "pdfPage": 150,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 3_P3.pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-triethoc-178",
+    "subject": "triethoc",
+    "chapter": 3,
+    "topic": "Nhà nước và lịch sử",
+    "difficulty": "medium",
+    "question": "Trong bốn kiểu, kiểu nào được bài giảng gọi bằng thuật ngữ nửa nhà nước?",
+    "options": [
+      "Nhà nước tư sản",
+      "Nhà nước chủ nô",
+      "Công xã nguyên thủy",
+      "Nhà nước XHCN"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Bài giảng dùng cách gọi này đối với nhà nước xã hội chủ nghĩa.",
+    "source": {
+      "pdfPage": 150,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 3_P3.pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-triethoc-179",
+    "subject": "triethoc",
+    "chapter": 3,
+    "topic": "Quan hệ xã hội",
+    "difficulty": "easy",
+    "question": "Xét mối liên hệ giữa người mẹ và người con với tư cách thành viên cùng nhà, loại quan hệ nào trực tiếp nhất?",
+    "options": [
+      "Quan hệ dân tộc",
+      "Quan hệ tôn giáo",
+      "Quan hệ sản xuất",
+      "Quan hệ gia đình"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Mẹ và con gắn với nhau bằng quan hệ gia đình.",
+    "source": {
+      "pdfPage": 181,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 3_P5.pdf",
+      "filePage": 20
+    }
+  },
+  {
+    "id": "SL-triethoc-180",
+    "subject": "triethoc",
+    "chapter": 3,
+    "topic": "Quan hệ xã hội",
+    "difficulty": "medium",
+    "question": "Xét mối liên hệ giữa tín đồ với giáo hội về sinh hoạt đức tin, loại quan hệ nào nổi bật?",
+    "options": [
+      "Quan hệ dân tộc",
+      "Quan hệ sản xuất",
+      "Quan hệ tôn giáo",
+      "Quan hệ gia đình"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Sinh hoạt đức tin gắn cá nhân với tổ chức tôn giáo.",
+    "source": {
+      "pdfPage": 181,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 3_P5.pdf",
+      "filePage": 20
+    }
+  },
+  {
+    "id": "SL-triethoc-181",
+    "subject": "triethoc",
+    "chapter": 3,
+    "topic": "Quan hệ xã hội",
+    "difficulty": "easy",
+    "question": "Hợp đồng quy định cách phân chia sản phẩm giữa người làm và chủ xưởng thuộc loại quan hệ nào?",
+    "options": [
+      "Quan hệ gia đình",
+      "Quan hệ tôn giáo",
+      "Quan hệ dân tộc",
+      "Quan hệ sản xuất"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Phân phối sản phẩm là một mặt của quan hệ sản xuất.",
+    "source": {
+      "pdfPage": 181,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 3_P5.pdf",
+      "filePage": 20
+    }
+  },
+  {
+    "id": "SL-triethoc-182",
+    "subject": "triethoc",
+    "chapter": 3,
+    "topic": "Quan hệ xã hội",
+    "difficulty": "hard",
+    "question": "Nếu phân tích sự giao lưu giữa hai cộng đồng tộc người dựa trên bản sắc của từng bên, ta xem xét loại quan hệ gì?",
+    "options": [
+      "Quan hệ gia đình",
+      "Quan hệ dân tộc",
+      "Quan hệ tôn giáo",
+      "Quan hệ sản xuất"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Mối liên hệ đang xét là giữa các cộng đồng dân tộc.",
+    "source": {
+      "pdfPage": 181,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 3_P5.pdf",
+      "filePage": 20
+    }
+  },
+  {
+    "id": "SL-triethoc-183",
+    "subject": "triethoc",
+    "chapter": 1,
+    "topic": "Phạm vi khái quát",
+    "difficulty": "medium",
+    "question": "Nghiên cứu nào sau đây đặt vấn đề ở cấp độ triết học theo định nghĩa chương 1?",
+    "options": [
+      "Phương thức trao đổi của một thị trường",
+      "Quy luật chung của tự nhiên, xã hội và tư duy",
+      "Chu kỳ biến thiên của một dòng hải lưu",
+      "Cơ chế tạo sắc tố trong một loài thực vật"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Triết học tìm các quy luật chung nhất có phạm vi vượt khỏi một ngành riêng.",
+    "source": {
+      "pdfPage": 4,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 1.pdf",
+      "filePage": 4
+    }
+  },
+  {
+    "id": "SL-triethoc-184",
+    "subject": "triethoc",
+    "chapter": 1,
+    "topic": "Thế giới quan kinh nghiệm",
+    "difficulty": "hard",
+    "question": "Một người chưa học triết học nhưng tự phát cho rằng sự vật tồn tại độc lập với suy nghĩ. Vì sao vẫn có thể nhận ra yếu tố triết học ở đây?",
+    "options": [
+      "Triết học có thể chi phối cách nhìn một cách tự phát",
+      "Kinh nghiệm không chứa quan niệm về thế giới",
+      "Mọi triết lý đều được tiếp nhận qua sách chuyên môn",
+      "Triết học chỉ ảnh hưởng người học lý luận chuyên sâu"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Thế giới quan thông thường có thể chịu ảnh hưởng triết học một cách không tự giác.",
+    "source": {
+      "pdfPage": 8,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 1.pdf",
+      "filePage": 8
+    }
+  },
+  {
+    "id": "SL-triethoc-185",
+    "subject": "triethoc",
+    "chapter": 1,
+    "topic": "Vai trò triết học Mác",
+    "difficulty": "medium",
+    "question": "Cặp nhiệm vụ nào giải thích việc xây dựng công cụ lý luận cho công nhân theo slide về nhân tố chủ quan?",
+    "options": [
+      "Thay thế thực tiễn bằng lý luận",
+      "Nhận thức và cải tạo thế giới",
+      "Thu thập và lưu trữ mọi sự kiện",
+      "Mô tả và giữ nguyên hiện trạng"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Hoạt động lý luận cung cấp công cụ để hiểu và cải biến thế giới.",
+    "source": {
+      "pdfPage": 19,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 1.pdf",
+      "filePage": 19
+    }
+  },
+  {
+    "id": "SL-triethoc-186",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Phạm trù vật chất",
+    "difficulty": "hard",
+    "question": "Một nhà nghiên cứu đồng nhất vật chất trong triết học với riêng kim loại và khoáng vật. Nhóm ví dụ nào trên slide 7 cho thấy phạm vi ấy quá hẹp?",
+    "options": [
+      "Đồng và nhôm",
+      "Nước và từ trường",
+      "Sắt và quặng đồng",
+      "Vàng và bạc"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Từ trường và nước đều khách quan nhưng không thuộc cách giới hạn vừa nêu.",
+    "source": {
+      "pdfPage": 28,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P1.pdf",
+      "filePage": 7
+    }
+  },
+  {
+    "id": "SL-triethoc-187",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Nhịp biến đổi của ý thức",
+    "difficulty": "hard",
+    "question": "Một xưởng đổi kỹ thuật rất nhanh nhưng nhận thức của người quản lý thay đổi chậm. Điều này có trái với quan hệ vật chất – ý thức không?",
+    "options": [
+      "Không, ý thức tách khỏi vật chất",
+      "Có, ý thức phải đi trước kỹ thuật",
+      "Không, hai bên có thể khác nhịp",
+      "Có, hai bên phải đổi cùng lúc"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ý thức có thể biến đổi chậm hơn, nhanh hơn hoặc song hành với hiện thực.",
+    "source": {
+      "pdfPage": 40,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P1.pdf",
+      "filePage": 19
+    }
+  },
+  {
+    "id": "SL-triethoc-188",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Vận động đi lên",
+    "difficulty": "hard",
+    "question": "Mô tả nào đủ căn cứ nhất để coi biến đổi là phát triển theo định nghĩa chương 2?",
+    "options": [
+      "Quay về nguyên trạng sau một vòng",
+      "Thay địa điểm nhưng giữ cấu trúc",
+      "Đổi tên trong cùng một quy trình",
+      "Cơ cấu mới hoàn thiện hơn trước"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Phát triển có khuynh hướng đi từ kém hoàn thiện đến hoàn thiện hơn.",
+    "source": {
+      "pdfPage": 50,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P2.pdf",
+      "filePage": 8
+    }
+  },
+  {
+    "id": "SL-triethoc-189",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Cái riêng và cái chung",
+    "difficulty": "hard",
+    "question": "Một sáng kiến hữu ích mới xuất hiện lần đầu ở một xưởng. Muốn biến cái đơn nhất thành cái chung theo gợi ý bài giảng, nên làm gì?",
+    "options": [
+      "Coi nó đã phổ biến trước khi thử",
+      "Xóa bỏ sáng kiến vì chưa phổ biến",
+      "Tạo điều kiện phổ biến sáng kiến",
+      "Giữ sáng kiến trong một nhóm nhỏ"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Thuộc tính riêng có lợi có thể trở thành cái chung qua quá trình nhân rộng.",
+    "source": {
+      "pdfPage": 58,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P2.pdf",
+      "filePage": 16
+    }
+  },
+  {
+    "id": "SL-triethoc-190",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Phân loại nguyên nhân",
+    "difficulty": "hard",
+    "question": "Đã tìm được sáu nguyên nhân của sự cố. Để chọn đúng biện pháp, bước tiếp theo phù hợp nhất là gì?",
+    "options": [
+      "Xác định nguyên nhân chính và phụ",
+      "Xem sáu nguyên nhân quan trọng như nhau",
+      "Chọn yếu tố xuất hiện sau cùng",
+      "Giải quyết theo thứ tự ghi chép"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Phân loại theo vai trò giúp chọn đúng tác động cho mỗi trường hợp.",
+    "source": {
+      "pdfPage": 64,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P2.pdf",
+      "filePage": 22
+    }
+  },
+  {
+    "id": "SL-triethoc-191",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Thống nhất các mặt đối lập",
+    "difficulty": "medium",
+    "question": "Ở quan hệ giữa hai mặt đối lập, việc bên này làm tiền đề tồn tại của bên kia có tên gì?",
+    "options": [
+      "Sự bài trừ",
+      "Sự đấu tranh",
+      "Sự thống nhất",
+      "Sự thay thế"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Thống nhất biểu thị sự phụ thuộc và nương tựa giữa hai mặt.",
+    "source": {
+      "pdfPage": 91,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P2.pdf",
+      "filePage": 49
+    }
+  },
+  {
+    "id": "SL-triethoc-192",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Đấu tranh giữa các mặt",
+    "difficulty": "medium",
+    "question": "Xu hướng hai mặt đối lập tác động theo chiều bài trừ nhau được gọi là gì?",
+    "options": [
+      "Thống nhất",
+      "Nương tựa",
+      "Đấu tranh",
+      "Đồng nhất"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Đấu tranh chỉ chiều loại trừ, phủ định lẫn nhau giữa hai mặt.",
+    "source": {
+      "pdfPage": 91,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P2.pdf",
+      "filePage": 49
+    }
+  },
+  {
+    "id": "SL-triethoc-193",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Giải quyết mâu thuẫn",
+    "difficulty": "hard",
+    "question": "Một quản lý giải quyết xung đột lợi ích bằng đúng cách xử lý hai phản ứng hóa học. Họ bỏ qua yêu cầu nào?",
+    "options": [
+      "Tìm các khuynh hướng trái chiều",
+      "Ghi nhận vận động của hệ thống",
+      "Chọn phương pháp theo loại mâu thuẫn",
+      "Xác định chủ thể của nhận thức"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Mâu thuẫn tự nhiên và mâu thuẫn xã hội cần các phương pháp khác nhau.",
+    "source": {
+      "pdfPage": 92,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P2.pdf",
+      "filePage": 50
+    }
+  },
+  {
+    "id": "SL-triethoc-194",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Thực tiễn và bản năng",
+    "difficulty": "medium",
+    "question": "Khi phân biệt thực tiễn với hành vi bản năng của động vật, slide dùng dấu hiệu trực tiếp nào?",
+    "options": [
+      "Có sự dịch chuyển trong không gian",
+      "Có mục đích được xác định trước",
+      "Có tiêu hao năng lượng cơ thể",
+      "Có tiếp xúc môi trường gần"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Hoạt động của con người được định hướng bởi mục đích đã xác định.",
+    "source": {
+      "pdfPage": 104,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P3.pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-triethoc-195",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Tính đặc biệt của thực nghiệm",
+    "difficulty": "medium",
+    "question": "Điều gì khiến thực nghiệm khoa học khác việc đơn thuần chờ quan sát hiện tượng tự nhiên?",
+    "options": [
+      "Lặp lại tên gọi của hiện tượng",
+      "Thu thập kết quả từ nhiều sách",
+      "Chủ động thiết lập điều kiện thử",
+      "Dùng thuật ngữ khoa học khi viết"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Thực nghiệm tạo điều kiện theo mục đích nghiên cứu.",
+    "source": {
+      "pdfPage": 108,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P3.pdf",
+      "filePage": 9
+    }
+  },
+  {
+    "id": "SL-triethoc-196",
+    "subject": "triethoc",
+    "chapter": 3,
+    "topic": "Tổ chức sản xuất",
+    "difficulty": "hard",
+    "question": "Doanh nghiệp đổi người điều hành và cách phân công nhưng giữ nguyên chủ sở hữu và cách chia thu nhập. Mặt nào của quan hệ sản xuất đổi?",
+    "options": [
+      "Phân phối sản phẩm",
+      "Sở hữu máy móc",
+      "Chuyển giao quyền sở hữu",
+      "Tổ chức và quản lý"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Thay cách phân công thuộc quản lý sản xuất, hai mặt còn lại được giữ nguyên.",
+    "source": {
+      "pdfPage": 120,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 3_P1.pdf",
+      "filePage": 7
+    }
+  },
+  {
+    "id": "SL-triethoc-197",
+    "subject": "triethoc",
+    "chapter": 3,
+    "topic": "Sản xuất thủ công",
+    "difficulty": "medium",
+    "question": "Trong ví dụ về lao động thủ công, hình thức sở hữu nào được bài giảng dùng để minh họa sự phù hợp?",
+    "options": [
+      "Sở hữu tập đoàn đa quốc gia",
+      "Sở hữu tập thể quy mô lớn",
+      "Sở hữu chung toàn bộ ngành",
+      "Sở hữu nhỏ về tư liệu sản xuất"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Sản xuất thủ công trong ví dụ phù hợp với sở hữu nhỏ.",
+    "source": {
+      "pdfPage": 123,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 3_P1.pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-triethoc-198",
+    "subject": "triethoc",
+    "chapter": 3,
+    "topic": "Lịch sử dân tộc",
+    "difficulty": "medium",
+    "question": "Ở châu Âu, sự hình thành dân tộc được bài giảng gắn với sự ra đời của chế độ nào?",
+    "options": [
+      "Cộng sản nguyên thủy",
+      "Xã hội chủ nghĩa",
+      "Tư bản chủ nghĩa",
+      "Chiếm hữu nô lệ"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Slide đối chiếu quá trình ở châu Âu với sự hình thành sớm hơn ở phương Đông.",
+    "source": {
+      "pdfPage": 143,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 3_P2.pdf",
+      "filePage": 9
+    }
+  },
+  {
+    "id": "SL-triethoc-199",
+    "subject": "triethoc",
+    "chapter": 3,
+    "topic": "Phân biệt biến đổi xã hội",
+    "difficulty": "hard",
+    "question": "Một nhóm nhỏ thay người cầm quyền mà không có phong trào cách mạng của quần chúng. Trường hợp này gần khái niệm nào nhất?",
+    "options": [
+      "Cách mạng xã hội",
+      "Tiến hóa",
+      "Đảo chính",
+      "Cải cách"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Bài giảng phân biệt việc giành chính quyền của một nhóm nhỏ với cách mạng quần chúng.",
+    "source": {
+      "pdfPage": 152,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 3_P3.pdf",
+      "filePage": 8
+    }
+  },
+  {
+    "id": "SL-triethoc-200",
+    "subject": "triethoc",
+    "chapter": 3,
+    "topic": "Phoiơbắc",
+    "difficulty": "medium",
+    "question": "Theo phần triết học cổ điển Đức, hạn chế nào của Phoiơbắc biểu hiện ở việc lý giải quan hệ giữa người với người?",
+    "options": [
+      "Đề cao tình yêu như quan hệ duy nhất",
+      "Đề cao sản xuất như nguồn mọi tình yêu",
+      "Xem con người do thiên mệnh chi phối",
+      "Đồng nhất con người với ý niệm tuyệt đối"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Ông nhấn mạnh tình yêu đến mức thu hẹp phạm vi các quan hệ xã hội.",
+    "source": {
+      "pdfPage": 167,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 3_P5.pdf",
+      "filePage": 6
+    }
   }
 ]

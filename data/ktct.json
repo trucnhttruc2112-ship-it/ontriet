@@ -3298,5 +3298,1105 @@
       "file": "Chuong VI.pdf",
       "filePage": 9
     }
+  },
+  {
+    "id": "SL-ktct-151",
+    "subject": "ktct",
+    "chapter": 1,
+    "topic": "Phạm vi nghiên cứu",
+    "difficulty": "easy",
+    "question": "Cách tiếp cận nào xét việc sản xuất và trao đổi tư liệu sinh hoạt suốt lịch sử loài người?",
+    "options": [
+      "Kinh tế chính trị nghĩa hẹp",
+      "Kinh tế chính trị nghĩa rộng",
+      "Chức năng tư tưởng",
+      "Chức năng nhận thức"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Nghĩa rộng bao quát các phương thức sản xuất trong lịch sử.",
+    "source": {
+      "pdfPage": 7,
+      "printedPage": null,
+      "file": "Chuong I.pdf",
+      "filePage": 7
+    }
+  },
+  {
+    "id": "SL-ktct-152",
+    "subject": "ktct",
+    "chapter": 1,
+    "topic": "Phạm vi nghiên cứu",
+    "difficulty": "hard",
+    "question": "Nếu giới hạn nghiên cứu trong một phương thức sản xuất xác định thì đang dùng phạm vi nào?",
+    "options": [
+      "Chức năng nhận thức",
+      "Chức năng tư tưởng",
+      "Kinh tế chính trị nghĩa rộng",
+      "Kinh tế chính trị nghĩa hẹp"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Nghĩa hẹp giới hạn đối tượng theo phương thức sản xuất.",
+    "source": {
+      "pdfPage": 7,
+      "printedPage": null,
+      "file": "Chuong I.pdf",
+      "filePage": 7
+    }
+  },
+  {
+    "id": "SL-ktct-153",
+    "subject": "ktct",
+    "chapter": 1,
+    "topic": "Phạm vi nghiên cứu",
+    "difficulty": "easy",
+    "question": "Từ biến động giá, nhóm nghiên cứu tìm ra quan hệ có tính quy luật phía sau. Chức năng nào được thể hiện?",
+    "options": [
+      "Kinh tế chính trị nghĩa rộng",
+      "Kinh tế chính trị nghĩa hẹp",
+      "Chức năng nhận thức",
+      "Chức năng tư tưởng"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nhận thức đi từ biểu hiện đến bản chất và quy luật kinh tế.",
+    "source": {
+      "pdfPage": 9,
+      "printedPage": null,
+      "file": "Chuong I.pdf",
+      "filePage": 9
+    }
+  },
+  {
+    "id": "SL-ktct-154",
+    "subject": "ktct",
+    "chapter": 1,
+    "topic": "Phạm vi nghiên cứu",
+    "difficulty": "medium",
+    "question": "Việc bồi dưỡng niềm tin vào mục tiêu dân giàu, nước mạnh thể hiện chức năng nào?",
+    "options": [
+      "Kinh tế chính trị nghĩa rộng",
+      "Kinh tế chính trị nghĩa hẹp",
+      "Chức năng tư tưởng",
+      "Chức năng nhận thức"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Chức năng tư tưởng góp phần hình thành niềm tin và định hướng hành động.",
+    "source": {
+      "pdfPage": 10,
+      "printedPage": null,
+      "file": "Chuong I.pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-ktct-155",
+    "subject": "ktct",
+    "chapter": 1,
+    "topic": "Thao tác nghiên cứu",
+    "difficulty": "hard",
+    "question": "Một nhóm theo dõi giá tại chợ rồi lập bảng tần suất theo tuần. Họ dùng phương pháp gì trực tiếp?",
+    "options": [
+      "Quan sát và thống kê",
+      "Phân tích và tổng hợp",
+      "Trừu tượng hóa khoa học",
+      "Lôgic kết hợp lịch sử"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Theo dõi hiện tượng và hệ thống hóa số liệu là quan sát và thống kê.",
+    "source": {
+      "pdfPage": 8,
+      "printedPage": null,
+      "file": "Chuong I.pdf",
+      "filePage": 8
+    }
+  },
+  {
+    "id": "SL-ktct-156",
+    "subject": "ktct",
+    "chapter": 1,
+    "topic": "Thao tác nghiên cứu",
+    "difficulty": "medium",
+    "question": "Tách chi phí thành các khoản rồi ghép kết quả để đánh giá toàn bộ quá trình là thao tác nào?",
+    "options": [
+      "Quan sát và thống kê",
+      "Trừu tượng hóa khoa học",
+      "Phân tích và tổng hợp",
+      "Lôgic kết hợp lịch sử"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Phân tích tách các mặt còn tổng hợp liên kết chúng lại.",
+    "source": {
+      "pdfPage": 8,
+      "printedPage": null,
+      "file": "Chuong I.pdf",
+      "filePage": 8
+    }
+  },
+  {
+    "id": "SL-ktct-157",
+    "subject": "ktct",
+    "chapter": 1,
+    "topic": "Thao tác nghiên cứu",
+    "difficulty": "hard",
+    "question": "Khi nghiên cứu tiền tệ, tác giả vừa lần theo các giai đoạn trao đổi vừa chỉ ra quan hệ tất yếu giữa chúng. Đây là phương pháp nào?",
+    "options": [
+      "Trừu tượng hóa khoa học",
+      "Lôgic kết hợp lịch sử",
+      "Quan sát và thống kê",
+      "Phân tích và tổng hợp"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Trình tự phát triển thực tế được kết hợp với mối liên hệ bên trong.",
+    "source": {
+      "pdfPage": 8,
+      "printedPage": null,
+      "file": "Chuong I.pdf",
+      "filePage": 8
+    }
+  },
+  {
+    "id": "SL-ktct-158",
+    "subject": "ktct",
+    "chapter": 1,
+    "topic": "Thao tác nghiên cứu",
+    "difficulty": "medium",
+    "question": "Nhà nghiên cứu tạm gác dao động giá ngẫu nhiên để xét quan hệ bản chất. Phương pháp nào phù hợp?",
+    "options": [
+      "Phân tích và tổng hợp",
+      "Trừu tượng hóa khoa học",
+      "Lôgic kết hợp lịch sử",
+      "Quan sát và thống kê"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Trừu tượng hóa gạt yếu tố ngẫu nhiên để giữ lại quan hệ ổn định.",
+    "source": {
+      "pdfPage": 8,
+      "printedPage": null,
+      "file": "Chuong I.pdf",
+      "filePage": 8
+    }
+  },
+  {
+    "id": "SL-ktct-159",
+    "subject": "ktct",
+    "chapter": 2,
+    "topic": "Thị trường và trao đổi",
+    "difficulty": "easy",
+    "question": "Cùng một loại vải có thể may áo hoặc làm rèm. Hai công dụng phản ánh thuộc tính nào?",
+    "options": [
+      "Giá trị sử dụng",
+      "Giá trị hàng hóa",
+      "Vật ngang giá chung",
+      "Dịch vụ"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Khả năng đáp ứng nhu cầu tạo thành giá trị sử dụng.",
+    "source": {
+      "pdfPage": 15,
+      "printedPage": null,
+      "file": "Chuong II.pdf",
+      "filePage": 4
+    }
+  },
+  {
+    "id": "SL-ktct-160",
+    "subject": "ktct",
+    "chapter": 2,
+    "topic": "Thị trường và trao đổi",
+    "difficulty": "medium",
+    "question": "Lao động trừu tượng của người dệt kết tinh trong vải tạo thành yếu tố nào?",
+    "options": [
+      "Giá trị sử dụng",
+      "Vật ngang giá chung",
+      "Dịch vụ",
+      "Giá trị hàng hóa"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Lao động trừu tượng tạo giá trị hàng hóa.",
+    "source": {
+      "pdfPage": 17,
+      "printedPage": null,
+      "file": "Chuong II.pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-ktct-161",
+    "subject": "ktct",
+    "chapter": 2,
+    "topic": "Thị trường và trao đổi",
+    "difficulty": "hard",
+    "question": "Khi mọi hàng hóa cùng biểu hiện giá trị qua vàng, vàng giữ vai trò gì?",
+    "options": [
+      "Dịch vụ",
+      "Giá trị hàng hóa",
+      "Vật ngang giá chung",
+      "Giá trị sử dụng"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Vàng trở thành vật ngang giá chung của các hàng hóa.",
+    "source": {
+      "pdfPage": 18,
+      "printedPage": null,
+      "file": "Chuong II.pdf",
+      "filePage": 7
+    }
+  },
+  {
+    "id": "SL-ktct-162",
+    "subject": "ktct",
+    "chapter": 2,
+    "topic": "Thị trường và trao đổi",
+    "difficulty": "medium",
+    "question": "Khách mua một lượt vận chuyển và tiêu dùng ngay trong quá trình cung ứng. Đây là loại sản phẩm nào?",
+    "options": [
+      "Giá trị hàng hóa",
+      "Dịch vụ",
+      "Giá trị sử dụng",
+      "Vật ngang giá chung"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Dịch vụ vận chuyển không thể dự trữ như vật phẩm.",
+    "source": {
+      "pdfPage": 21,
+      "printedPage": null,
+      "file": "Chuong II.pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-ktct-163",
+    "subject": "ktct",
+    "chapter": 2,
+    "topic": "Hệ quả của thị trường",
+    "difficulty": "easy",
+    "question": "Doanh nghiệp tăng khai thác than nhanh hơn khả năng tìm nguồn thay thế. Rủi ro trực tiếp là gì?",
+    "options": [
+      "Khủng hoảng kinh tế",
+      "Cạn kiệt tài nguyên",
+      "Phân hóa giàu nghèo",
+      "Ô nhiễm môi trường"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Than thuộc nguồn tài nguyên không tái tạo nên trữ lượng giảm dần.",
+    "source": {
+      "pdfPage": 30,
+      "printedPage": null,
+      "file": "Chuong II.pdf",
+      "filePage": 19
+    }
+  },
+  {
+    "id": "SL-ktct-164",
+    "subject": "ktct",
+    "chapter": 2,
+    "topic": "Hệ quả của thị trường",
+    "difficulty": "hard",
+    "question": "Khi xưởng tiết kiệm chi phí bằng cách xả nước thải ra sông, hạn chế nào bộc lộ?",
+    "options": [
+      "Cạn kiệt tài nguyên",
+      "Khủng hoảng kinh tế",
+      "Phân hóa giàu nghèo",
+      "Ô nhiễm môi trường"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Xả thải làm suy giảm chất lượng môi trường nước.",
+    "source": {
+      "pdfPage": 30,
+      "printedPage": null,
+      "file": "Chuong II.pdf",
+      "filePage": 19
+    }
+  },
+  {
+    "id": "SL-ktct-165",
+    "subject": "ktct",
+    "chapter": 2,
+    "topic": "Hệ quả của thị trường",
+    "difficulty": "easy",
+    "question": "Thu nhập nhóm sở hữu vốn tăng nhanh trong khi nhóm thu nhập thấp ngày càng tụt lại. Hiện tượng nào nổi bật?",
+    "options": [
+      "Ô nhiễm môi trường",
+      "Phân hóa giàu nghèo",
+      "Khủng hoảng kinh tế",
+      "Cạn kiệt tài nguyên"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Chênh lệch thu nhập giữa hai đầu tăng thể hiện sự phân hóa.",
+    "source": {
+      "pdfPage": 30,
+      "printedPage": null,
+      "file": "Chuong II.pdf",
+      "filePage": 19
+    }
+  },
+  {
+    "id": "SL-ktct-166",
+    "subject": "ktct",
+    "chapter": 2,
+    "topic": "Hệ quả của thị trường",
+    "difficulty": "medium",
+    "question": "Sản xuất đình đốn trên diện rộng, hàng tồn kho tăng và hàng loạt cơ sở phá sản. Nguy cơ nào đã hiện thực hóa?",
+    "options": [
+      "Khủng hoảng kinh tế",
+      "Cạn kiệt tài nguyên",
+      "Ô nhiễm môi trường",
+      "Phân hóa giàu nghèo"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Sự đổ vỡ trên quy mô nền kinh tế là dấu hiệu khủng hoảng.",
+    "source": {
+      "pdfPage": 30,
+      "printedPage": null,
+      "file": "Chuong II.pdf",
+      "filePage": 19
+    }
+  },
+  {
+    "id": "SL-ktct-167",
+    "subject": "ktct",
+    "chapter": 3,
+    "topic": "Bình quân hóa lợi nhuận",
+    "difficulty": "easy",
+    "question": "Với chi phí 80 và lợi nhuận bình quân 30, giá cả sản xuất bằng bao nhiêu?",
+    "options": [
+      "120",
+      "130",
+      "140",
+      "110"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Giá cả sản xuất bằng chi phí cộng lợi nhuận bình quân, tức 80 + 30.",
+    "source": {
+      "pdfPage": 64,
+      "printedPage": null,
+      "file": "Chuong III.pdf",
+      "filePage": 26
+    }
+  },
+  {
+    "id": "SL-ktct-168",
+    "subject": "ktct",
+    "chapter": 3,
+    "topic": "Bình quân hóa lợi nhuận",
+    "difficulty": "medium",
+    "question": "Chi phí sản xuất là 100, tỷ suất lợi nhuận bình quân 20% trên vốn ứng trước 100. Giá sản xuất là bao nhiêu?",
+    "options": [
+      "120",
+      "140",
+      "110",
+      "130"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Lợi nhuận bình quân là 20, cộng chi phí được 120.",
+    "source": {
+      "pdfPage": 64,
+      "printedPage": null,
+      "file": "Chuong III.pdf",
+      "filePage": 26
+    }
+  },
+  {
+    "id": "SL-ktct-169",
+    "subject": "ktct",
+    "chapter": 3,
+    "topic": "Bình quân hóa lợi nhuận",
+    "difficulty": "hard",
+    "question": "Ba ngành đều ứng 100, thu thặng dư 20, 30 và 40. Nếu chi phí mỗi ngành là 100, giá sản xuất chung mỗi ngành là bao nhiêu?",
+    "options": [
+      "140",
+      "120",
+      "110",
+      "130"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Lợi nhuận bình quân là 90 chia 3 nên giá sản xuất bằng 100 + 30.",
+    "source": {
+      "pdfPage": 64,
+      "printedPage": null,
+      "file": "Chuong III.pdf",
+      "filePage": 26
+    }
+  },
+  {
+    "id": "SL-ktct-170",
+    "subject": "ktct",
+    "chapter": 3,
+    "topic": "Bình quân hóa lợi nhuận",
+    "difficulty": "medium",
+    "question": "Ngành dùng 60c + 40v với m′ bằng 100% có giá trị sản phẩm bao nhiêu khi c chuyển hết vào sản phẩm?",
+    "options": [
+      "110",
+      "120",
+      "140",
+      "130"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Thặng dư bằng 40 nên giá trị là 60 + 40 + 40.",
+    "source": {
+      "pdfPage": 64,
+      "printedPage": null,
+      "file": "Chuong III.pdf",
+      "filePage": 26
+    }
+  },
+  {
+    "id": "SL-ktct-171",
+    "subject": "ktct",
+    "chapter": 3,
+    "topic": "Các nhân tố tích lũy",
+    "difficulty": "easy",
+    "question": "Với v cố định, m tăng do tỷ lệ lao động thặng dư so với lao động tất yếu tăng. Nhân tố nào thay đổi?",
+    "options": [
+      "Hiệu quả sử dụng máy móc",
+      "Quy mô tư bản ứng trước",
+      "Năng suất lao động xã hội",
+      "Tỷ suất giá trị thặng dư"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Tỷ lệ này biểu thị m′.",
+    "source": {
+      "pdfPage": 57,
+      "printedPage": null,
+      "file": "Chuong III.pdf",
+      "filePage": 19
+    }
+  },
+  {
+    "id": "SL-ktct-172",
+    "subject": "ktct",
+    "chapter": 3,
+    "topic": "Các nhân tố tích lũy",
+    "difficulty": "medium",
+    "question": "Cùng thời gian lao động, toàn ngành làm ra nhiều tư liệu sản xuất hơn nhờ kỹ thuật mới. Nhân tố nào tăng?",
+    "options": [
+      "Quy mô tư bản ứng trước",
+      "Năng suất lao động xã hội",
+      "Hiệu quả sử dụng máy móc",
+      "Tỷ suất giá trị thặng dư"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Sản lượng trên một đơn vị thời gian tăng biểu thị năng suất cao hơn.",
+    "source": {
+      "pdfPage": 57,
+      "printedPage": null,
+      "file": "Chuong III.pdf",
+      "filePage": 19
+    }
+  },
+  {
+    "id": "SL-ktct-173",
+    "subject": "ktct",
+    "chapter": 3,
+    "topic": "Các nhân tố tích lũy",
+    "difficulty": "easy",
+    "question": "Hai xưởng cùng cấu tạo vốn và m′, xưởng thứ hai đầu tư gấp đôi từ đầu. Yếu tố nào giải thích chênh lệch khối lượng thặng dư?",
+    "options": [
+      "Hiệu quả sử dụng máy móc",
+      "Quy mô tư bản ứng trước",
+      "Tỷ suất giá trị thặng dư",
+      "Năng suất lao động xã hội"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Vốn ban đầu lớn hơn cho phép sử dụng lượng tư bản khả biến lớn hơn.",
+    "source": {
+      "pdfPage": 57,
+      "printedPage": null,
+      "file": "Chuong III.pdf",
+      "filePage": 19
+    }
+  },
+  {
+    "id": "SL-ktct-174",
+    "subject": "ktct",
+    "chapter": 3,
+    "topic": "Các nhân tố tích lũy",
+    "difficulty": "hard",
+    "question": "Một máy đã khấu hao hết vẫn phục vụ thêm nhiều năm. Lợi thế tích lũy gắn trực tiếp với yếu tố nào?",
+    "options": [
+      "Quy mô tư bản ứng trước",
+      "Hiệu quả sử dụng máy móc",
+      "Tỷ suất giá trị thặng dư",
+      "Năng suất lao động xã hội"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tiếp tục khai thác công dụng máy giúp tiết kiệm vốn thay thế.",
+    "source": {
+      "pdfPage": 57,
+      "printedPage": null,
+      "file": "Chuong III.pdf",
+      "filePage": 19
+    }
+  },
+  {
+    "id": "SL-ktct-175",
+    "subject": "ktct",
+    "chapter": 4,
+    "topic": "Độc quyền nhà nước",
+    "difficulty": "easy",
+    "question": "Lãnh đạo tập đoàn được bổ nhiệm vào bộ máy điều hành nhà nước. Hình thức kết hợp nào xuất hiện?",
+    "options": [
+      "Điều tiết của nhà nước",
+      "Sở hữu của nhà nước",
+      "Liên kết về nhân sự",
+      "Liên minh giữa các hãng tư nhân"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Người quản lý chuyển giữa hai bộ máy thể hiện sự kết hợp nhân sự.",
+    "source": {
+      "pdfPage": 80,
+      "printedPage": null,
+      "file": "Chuong IV.pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-ktct-176",
+    "subject": "ktct",
+    "chapter": 4,
+    "topic": "Độc quyền nhà nước",
+    "difficulty": "medium",
+    "question": "Chính phủ mua cổ phần để nắm giữ một phần vốn doanh nghiệp. Hình thức nào thể hiện trực tiếp qua quyền tài sản?",
+    "options": [
+      "Liên minh giữa các hãng tư nhân",
+      "Sở hữu của nhà nước",
+      "Liên kết về nhân sự",
+      "Điều tiết của nhà nước"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Phần vốn thuộc nhà nước hình thành sở hữu nhà nước.",
+    "source": {
+      "pdfPage": 80,
+      "printedPage": null,
+      "file": "Chuong IV.pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-ktct-177",
+    "subject": "ktct",
+    "chapter": 4,
+    "topic": "Độc quyền nhà nước",
+    "difficulty": "easy",
+    "question": "Chính phủ thay đổi thuế suất để tác động đến quyết định đầu tư. Đây là hình thức nào?",
+    "options": [
+      "Liên kết về nhân sự",
+      "Sở hữu của nhà nước",
+      "Liên minh giữa các hãng tư nhân",
+      "Điều tiết của nhà nước"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Thuế là công cụ điều tiết hoạt động kinh tế.",
+    "source": {
+      "pdfPage": 80,
+      "printedPage": null,
+      "file": "Chuong IV.pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-ktct-178",
+    "subject": "ktct",
+    "chapter": 4,
+    "topic": "Độc quyền nhà nước",
+    "difficulty": "medium",
+    "question": "Bốn công ty tư nhân thỏa thuận chia vùng bán hàng mà không có cơ quan công quyền tham gia. Đây là dạng nào?",
+    "options": [
+      "Điều tiết của nhà nước",
+      "Liên kết về nhân sự",
+      "Sở hữu của nhà nước",
+      "Liên minh giữa các hãng tư nhân"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Thỏa thuận liên kết những doanh nghiệp tư nhân với nhau.",
+    "source": {
+      "pdfPage": 73,
+      "printedPage": null,
+      "file": "Chuong IV.pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-ktct-179",
+    "subject": "ktct",
+    "chapter": 4,
+    "topic": "Xuất khẩu tư bản hiện đại",
+    "difficulty": "hard",
+    "question": "Một tập đoàn điều phối dòng vốn từ trụ sở đến mạng lưới chi nhánh nhiều nước. Biểu hiện nào rõ nhất về chủ thể?",
+    "options": [
+      "Vai trò của công ty xuyên quốc gia",
+      "Đầu tư vào ngành công nghệ cao",
+      "Gắn xuất vốn với xuất hàng hóa",
+      "Hợp tác cùng có lợi giữa các bên"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Mạng lưới vượt biên giới thể hiện vai trò của công ty xuyên quốc gia.",
+    "source": {
+      "pdfPage": 76,
+      "printedPage": null,
+      "file": "Chuong IV.pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-ktct-180",
+    "subject": "ktct",
+    "chapter": 4,
+    "topic": "Xuất khẩu tư bản hiện đại",
+    "difficulty": "medium",
+    "question": "Khoản vay xây nhà máy kèm điều khoản mua thiết bị của nước cho vay thể hiện xu hướng nào?",
+    "options": [
+      "Gắn xuất vốn với xuất hàng hóa",
+      "Hợp tác cùng có lợi giữa các bên",
+      "Đầu tư vào ngành công nghệ cao",
+      "Vai trò của công ty xuyên quốc gia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Dòng vốn tín dụng đi kèm việc tiêu thụ hàng của nước xuất vốn.",
+    "source": {
+      "pdfPage": 76,
+      "printedPage": null,
+      "file": "Chuong IV.pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-ktct-181",
+    "subject": "ktct",
+    "chapter": 4,
+    "topic": "Xuất khẩu tư bản hiện đại",
+    "difficulty": "easy",
+    "question": "Vốn quốc tế chuyển từ khai khoáng sang nghiên cứu vi mạch. Xu hướng nào thể hiện ở lĩnh vực đầu tư?",
+    "options": [
+      "Hợp tác cùng có lợi giữa các bên",
+      "Đầu tư vào ngành công nghệ cao",
+      "Gắn xuất vốn với xuất hàng hóa",
+      "Vai trò của công ty xuyên quốc gia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Vi mạch là ngành có hàm lượng khoa học và kỹ thuật cao.",
+    "source": {
+      "pdfPage": 76,
+      "printedPage": null,
+      "file": "Chuong IV.pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-ktct-182",
+    "subject": "ktct",
+    "chapter": 4,
+    "topic": "Xuất khẩu tư bản hiện đại",
+    "difficulty": "medium",
+    "question": "Nước tiếp nhận có thêm việc làm, nhà đầu tư thu lợi nhuận. Nhận xét nào mô tả kết quả cho hai phía?",
+    "options": [
+      "Vai trò của công ty xuyên quốc gia",
+      "Đầu tư vào ngành công nghệ cao",
+      "Gắn xuất vốn với xuất hàng hóa",
+      "Hợp tác cùng có lợi giữa các bên"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Mỗi phía thu được lợi ích kinh tế riêng từ hợp tác.",
+    "source": {
+      "pdfPage": 76,
+      "printedPage": null,
+      "file": "Chuong IV.pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-ktct-183",
+    "subject": "ktct",
+    "chapter": 5,
+    "topic": "Hoàn thiện thể chế",
+    "difficulty": "easy",
+    "question": "Luật làm rõ ai có quyền định đoạt và chuyển nhượng nhà xưởng. Trọng tâm hoàn thiện là gì?",
+    "options": [
+      "Quyền sở hữu tài sản",
+      "Đồng bộ các thị trường",
+      "Gắn tăng trưởng với công bằng",
+      "Nâng năng lực hệ thống chính trị"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Định đoạt tài sản thuộc nội dung quyền sở hữu.",
+    "source": {
+      "pdfPage": 89,
+      "printedPage": null,
+      "file": "Chuong V.pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-ktct-184",
+    "subject": "ktct",
+    "chapter": 5,
+    "topic": "Hoàn thiện thể chế",
+    "difficulty": "medium",
+    "question": "Thị trường hàng hóa phát triển nhưng doanh nghiệp khó tìm vốn và lao động. Hướng khắc phục trực tiếp là gì?",
+    "options": [
+      "Đồng bộ các thị trường",
+      "Nâng năng lực hệ thống chính trị",
+      "Gắn tăng trưởng với công bằng",
+      "Quyền sở hữu tài sản"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Các thị trường đầu vào cần phát triển tương ứng với đầu ra.",
+    "source": {
+      "pdfPage": 89,
+      "printedPage": null,
+      "file": "Chuong V.pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-ktct-185",
+    "subject": "ktct",
+    "chapter": 5,
+    "topic": "Hoàn thiện thể chế",
+    "difficulty": "hard",
+    "question": "Một tỉnh dùng nguồn thu tăng thêm để mở rộng cơ hội học tập cho hộ nghèo. Mục tiêu nào thể hiện rõ?",
+    "options": [
+      "Nâng năng lực hệ thống chính trị",
+      "Gắn tăng trưởng với công bằng",
+      "Đồng bộ các thị trường",
+      "Quyền sở hữu tài sản"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Thành quả tăng trưởng được dùng để cải thiện cơ hội xã hội.",
+    "source": {
+      "pdfPage": 89,
+      "printedPage": null,
+      "file": "Chuong V.pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-ktct-186",
+    "subject": "ktct",
+    "chapter": 5,
+    "topic": "Hoàn thiện thể chế",
+    "difficulty": "medium",
+    "question": "Đào tạo cán bộ và đổi mới phối hợp giữa cơ quan quản lý nhằm thực hiện nhiệm vụ nào?",
+    "options": [
+      "Gắn tăng trưởng với công bằng",
+      "Quyền sở hữu tài sản",
+      "Đồng bộ các thị trường",
+      "Nâng năng lực hệ thống chính trị"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Chất lượng đội ngũ và phối hợp quyết định năng lực thực thi của hệ thống.",
+    "source": {
+      "pdfPage": 89,
+      "printedPage": null,
+      "file": "Chuong V.pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-ktct-187",
+    "subject": "ktct",
+    "chapter": 5,
+    "topic": "Tình trạng thể chế",
+    "difficulty": "easy",
+    "question": "Hai quy định về cùng thủ tục đưa ra yêu cầu xung đột. Hạn chế chính là gì?",
+    "options": [
+      "Thiếu đồng bộ",
+      "Hiệu lực thấp",
+      "Thiếu hoàn chỉnh",
+      "Hiệu quả thấp"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Các bộ phận chưa ăn khớp với nhau.",
+    "source": {
+      "pdfPage": 88,
+      "printedPage": null,
+      "file": "Chuong V.pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-ktct-188",
+    "subject": "ktct",
+    "chapter": 5,
+    "topic": "Tình trạng thể chế",
+    "difficulty": "hard",
+    "question": "Một lĩnh vực giao dịch mới còn bỏ trống quy định về trách nhiệm các bên. Hạn chế gì cần xử lý?",
+    "options": [
+      "Hiệu quả thấp",
+      "Hiệu lực thấp",
+      "Thiếu đồng bộ",
+      "Thiếu hoàn chỉnh"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Khoảng trống quy định thể hiện thể chế chưa đầy đủ.",
+    "source": {
+      "pdfPage": 88,
+      "printedPage": null,
+      "file": "Chuong V.pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-ktct-189",
+    "subject": "ktct",
+    "chapter": 5,
+    "topic": "Tình trạng thể chế",
+    "difficulty": "easy",
+    "question": "Quy định đã rõ nhưng nhiều đơn vị không chấp hành và cơ quan quản lý ít thực thi. Đâu là vấn đề trực tiếp?",
+    "options": [
+      "Thiếu hoàn chỉnh",
+      "Thiếu đồng bộ",
+      "Hiệu lực thấp",
+      "Hiệu quả thấp"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Hiệu lực thể hiện ở khả năng đưa quy định vào cuộc sống.",
+    "source": {
+      "pdfPage": 88,
+      "printedPage": null,
+      "file": "Chuong V.pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-ktct-190",
+    "subject": "ktct",
+    "chapter": 5,
+    "topic": "Tình trạng thể chế",
+    "difficulty": "medium",
+    "question": "Chính sách được chấp hành đầy đủ nhưng tốn nhiều nguồn lực mà kết quả kinh tế rất ít. Nên đánh giá thấp mặt nào?",
+    "options": [
+      "Thiếu đồng bộ",
+      "Thiếu hoàn chỉnh",
+      "Hiệu quả thấp",
+      "Hiệu lực thấp"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Hiệu quả xét kết quả đạt được trong tương quan với nguồn lực bỏ ra.",
+    "source": {
+      "pdfPage": 88,
+      "printedPage": null,
+      "file": "Chuong V.pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-ktct-191",
+    "subject": "ktct",
+    "chapter": 6,
+    "topic": "Nội dung thực hiện hội nhập",
+    "difficulty": "easy",
+    "question": "Giải thích cho doanh nghiệp cả khả năng mở rộng đầu ra lẫn sức ép cạnh tranh thuộc việc gì?",
+    "options": [
+      "Phân tích bối cảnh quốc tế",
+      "Lựa chọn lộ trình linh hoạt",
+      "Nhận thức cơ hội và thách thức",
+      "Đánh giá tình hình trong nước"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Hoạt động này giúp chủ thể hiểu hai mặt của hội nhập.",
+    "source": {
+      "pdfPage": 113,
+      "printedPage": null,
+      "file": "Chuong VI.pdf",
+      "filePage": 20
+    }
+  },
+  {
+    "id": "SL-ktct-192",
+    "subject": "ktct",
+    "chapter": 6,
+    "topic": "Nội dung thực hiện hội nhập",
+    "difficulty": "medium",
+    "question": "Kiểm kê nhân lực, trình độ công nghệ và vốn hiện có của Việt Nam thuộc bước nào?",
+    "options": [
+      "Nhận thức cơ hội và thách thức",
+      "Phân tích bối cảnh quốc tế",
+      "Đánh giá tình hình trong nước",
+      "Lựa chọn lộ trình linh hoạt"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Đây là rà soát điều kiện nội tại của nền kinh tế.",
+    "source": {
+      "pdfPage": 114,
+      "printedPage": null,
+      "file": "Chuong VI.pdf",
+      "filePage": 21
+    }
+  },
+  {
+    "id": "SL-ktct-193",
+    "subject": "ktct",
+    "chapter": 6,
+    "topic": "Nội dung thực hiện hội nhập",
+    "difficulty": "easy",
+    "question": "Theo dõi biến đổi chuỗi cung ứng thế giới và chính sách của đối tác phục vụ việc gì?",
+    "options": [
+      "Phân tích bối cảnh quốc tế",
+      "Đánh giá tình hình trong nước",
+      "Lựa chọn lộ trình linh hoạt",
+      "Nhận thức cơ hội và thách thức"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Các yếu tố ngoài biên giới thuộc bối cảnh quốc tế.",
+    "source": {
+      "pdfPage": 114,
+      "printedPage": null,
+      "file": "Chuong VI.pdf",
+      "filePage": 21
+    }
+  },
+  {
+    "id": "SL-ktct-194",
+    "subject": "ktct",
+    "chapter": 6,
+    "topic": "Nội dung thực hiện hội nhập",
+    "difficulty": "hard",
+    "question": "Khi điều kiện thay đổi, đoàn đàm phán điều chỉnh thứ tự mở cửa các ngành. Cách làm này thể hiện gì?",
+    "options": [
+      "Lựa chọn lộ trình linh hoạt",
+      "Phân tích bối cảnh quốc tế",
+      "Nhận thức cơ hội và thách thức",
+      "Đánh giá tình hình trong nước"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Điều chỉnh trình tự theo hoàn cảnh thể hiện tính linh hoạt.",
+    "source": {
+      "pdfPage": 115,
+      "printedPage": null,
+      "file": "Chuong VI.pdf",
+      "filePage": 22
+    }
+  },
+  {
+    "id": "SL-ktct-195",
+    "subject": "ktct",
+    "chapter": 6,
+    "topic": "Đổi mới quan hệ sản xuất",
+    "difficulty": "easy",
+    "question": "Thay đổi chủ thể nắm giữ tư liệu sản xuất tác động trực tiếp tới mặt nào?",
+    "options": [
+      "Quan hệ phân phối",
+      "Quan hệ quản lý",
+      "Quan hệ sở hữu",
+      "Lực lượng sản xuất"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Chủ thể nắm tư liệu sản xuất xác định quan hệ sở hữu.",
+    "source": {
+      "pdfPage": 103,
+      "printedPage": null,
+      "file": "Chuong VI.pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-ktct-196",
+    "subject": "ktct",
+    "chapter": 6,
+    "topic": "Đổi mới quan hệ sản xuất",
+    "difficulty": "medium",
+    "question": "Thiết kế lại quyền điều hành của các tổ sản xuất làm thay đổi quan hệ nào?",
+    "options": [
+      "Quan hệ phân phối",
+      "Lực lượng sản xuất",
+      "Quan hệ quản lý",
+      "Quan hệ sở hữu"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Việc tổ chức và điều hành thuộc quan hệ quản lý.",
+    "source": {
+      "pdfPage": 103,
+      "printedPage": null,
+      "file": "Chuong VI.pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-ktct-197",
+    "subject": "ktct",
+    "chapter": 6,
+    "topic": "Đổi mới quan hệ sản xuất",
+    "difficulty": "easy",
+    "question": "Điều chỉnh tỷ lệ chia thu nhập giữa các bên tham gia sản xuất thuộc mặt nào?",
+    "options": [
+      "Quan hệ phân phối",
+      "Quan hệ quản lý",
+      "Lực lượng sản xuất",
+      "Quan hệ sở hữu"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Cách chia kết quả sản xuất thuộc quan hệ phân phối.",
+    "source": {
+      "pdfPage": 103,
+      "printedPage": null,
+      "file": "Chuong VI.pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-ktct-198",
+    "subject": "ktct",
+    "chapter": 6,
+    "topic": "Đổi mới quan hệ sản xuất",
+    "difficulty": "hard",
+    "question": "Khi phân biệt ba mặt quan hệ sản xuất, cần xếp hệ thống máy móc và kỹ năng người lao động vào phạm trù nào khác?",
+    "options": [
+      "Quan hệ sở hữu",
+      "Quan hệ phân phối",
+      "Quan hệ quản lý",
+      "Lực lượng sản xuất"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Tư liệu sản xuất và người lao động hợp thành lực lượng sản xuất.",
+    "source": {
+      "pdfPage": 103,
+      "printedPage": null,
+      "file": "Chuong VI.pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-ktct-199",
+    "subject": "ktct",
+    "chapter": 1,
+    "topic": "Hình thành môn học",
+    "difficulty": "easy",
+    "question": "Từ khi xuất hiện thuật ngữ năm 1615 đến khi kinh tế chính trị trở thành môn học có hệ thống là chuyển từ thế kỷ nào sang thế kỷ nào?",
+    "options": [
+      "XVI sang XVII",
+      "XV sang XVI",
+      "XVII sang XVIII",
+      "XVIII sang XIX"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Năm 1615 thuộc thế kỷ XVII, còn hệ thống phạm trù chuyên ngành hình thành vào thế kỷ XVIII.",
+    "source": {
+      "pdfPage": 1,
+      "printedPage": null,
+      "file": "Chuong I.pdf",
+      "filePage": 1
+    }
+  },
+  {
+    "id": "SL-ktct-200",
+    "subject": "ktct",
+    "chapter": 1,
+    "topic": "Đối tượng trong mối liên hệ",
+    "difficulty": "medium",
+    "question": "Khi nghiên cứu quan hệ trao đổi với trình độ lực lượng sản xuất, cần xét thêm yếu tố nào tương ứng theo bài giảng?",
+    "options": [
+      "Tốc độ chu chuyển vốn",
+      "Kiến trúc thượng tầng",
+      "Mức tiêu dùng cá nhân",
+      "Cấu tạo hữu cơ tư bản"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Đối tượng được đặt trong quan hệ với lực lượng sản xuất và kiến trúc thượng tầng tương ứng.",
+    "source": {
+      "pdfPage": 7,
+      "printedPage": null,
+      "file": "Chuong I.pdf",
+      "filePage": 7
+    }
   }
 ]
