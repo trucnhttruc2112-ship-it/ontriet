@@ -6,8 +6,8 @@ const main = document.querySelector('main');
 const nav = document.querySelector('nav');
 const theme = document.querySelector('#theme');
 const keys = ['triethoc', 'ktct', 'cnxhkh'];
-const counts = [10, 20, 30, 40, 50, 60, 100];
-const times = [0, 15, 30, 45, 60, 90];
+const counts = [10, 20, 25, 30, 40, 50, 60, 100];
+const times = [0, 15, 25, 30, 45, 60, 90];
 const themes = ['light', 'dark'];
 const routes = [
   ['home', 'Trang chủ', 'home'], ['study', 'Ôn tập', 'book'],
@@ -253,6 +253,7 @@ function setup(mode, selected) {
     ${header(mode === 'study' ? 'Thiết lập ôn tập' : 'Thiết lập thi thử', mode === 'study' ? 'Xem kết quả và giải thích ngay sau mỗi câu.' : 'Làm đề ngẫu nhiên và xem đáp án sau khi nộp bài.')}
     <div class="layout">
       <form class="panel padded stack" id="settings">
+        ${mode === 'exam' ? btn('Chọn nhanh: 25 câu · 25 phút', 'exam-25', {iconName:'clock'}) : ''}
         <div class="field-grid">
           <label><span class="field-label">Môn học</span><select name="subject">${options(keys.map(key => [key, catalog[key].name]), cfg.subject)}</select></label>
           <label><span class="field-label">Chế độ làm bài</span><select name="mode">${options([['study','Ôn tập'],['exam','Thi thử']], mode)}</select></label>
@@ -544,6 +545,10 @@ main.addEventListener('click', event => {
   if (action === 'reload') return void load();
   if (page === 'quiz' && session && remainingTime(session) === 0) return void tick();
   switch (action) {
+    case 'exam-25':
+      Object.assign(configs.exam, {count:25, minutes:25});
+      render();
+      break;
     case 'adjust':
       configs[page].count = Number(value);
       render();
