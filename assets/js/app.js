@@ -21,6 +21,7 @@ const presentation = {
 
 let catalog = {};
 let banks = {};
+let focus = [];
 let all = new Map();
 let failed = [];
 let loading = true;
@@ -60,6 +61,7 @@ async function load() {
   render();
   try {
     catalog = await getData('subjects');
+    focus = await getData('focus');
     if (keys.some(key => !Array.isArray(catalog[key]?.chapters))) throw new Error('subjects');
     const results = await Promise.allSettled(keys.map(getData));
     banks = {};
@@ -74,6 +76,7 @@ async function load() {
       banks[key] = result.value;
       for (const question of result.value) all.set(question.id, question);
     });
+    for (const q of focus) all.set(q.id, q);
   } catch {
     dataError = true;
   }
@@ -218,6 +221,10 @@ function home() {
       }).join('')}</div>
     </section>
     <section class="section">
+      <h2>Luyện trọng tâm</h2>
+      <div class="subjects">${keys.map(key => btn(catalog[key].name + ' · ' + focus.filter(q => q.subject === key).length + ' câu', 'focus', {value:key, iconName:'book'})).join('')}</div>
+    </section>
+    <section class="section">
       <div class="section-head"><h2>Hoạt động gần đây</h2><a class="section-link" href="#history">Xem lịch sử ${icon('arrow', 16)}</a></div>
       ${historyList(attempts.slice(0, 3))}
     </section>`;
@@ -301,7 +308,7 @@ function quiz() {
   const running = practice ? outcome(session, all) : null;
   return `
     <div class="section-head working">
-      <div><a class="section-link" href="#home">${icon('back', 16)} Trang chủ</a><h1>${h(catalog[session.subject].name)}</h1><p class="subheading small">${practice ? 'Ôn tập' : 'Thi thử'}</p></div>
+      <div><a class="section-link" href="#home">${icon('back', 16)} Trang chủ</a><h1>${h(catalog[session.subject].name)}</h1><p class="subheading small">${item.id.startsWith('focus-') ? 'Luyện trọng tâm' : practice ? 'Ôn tập' : 'Thi thử'}</p></div>
       <div class="timer" id="timer">${icon('clock', 19)} <span id="clock-text"></span></div>
     </div>
     <div class="progress-label"><span>Đã trả lời ${answered}/${session.items.length} câu</span>${running ? `<span>${running.correct} đúng · ${running.wrong} sai</span>` : ''}</div>
@@ -352,7 +359,7 @@ function answerOptions(q, order, answer, graded, readonly) {
 function explain(q, answer) {
   const status = answer === undefined ? 'Chưa trả lời' : answer === q.correctAnswer ? 'Trả lời đúng' : 'Trả lời sai';
   const { pdfPage, printedPage } = q.source;
-  return `<div class="explanation" role="status"><p><strong>${status} · Đáp án đúng</strong> — ${h(q.options[q.correctAnswer])}</p><p>${h(q.explanation)}</p><p class="small muted">Chương ${q.chapter} · ${h(q.topic)} · ${q.source.file ? h(q.source.file) + ' · Trang ' + q.source.filePage : 'Trang PDF ' + pdfPage}${printedPage === null ? '' : ` · Trang in ${printedPage}`}</p></div>`;
+  return `<div class="explanation" role="status"><p><strong>${status} · Đáp án đúng</strong> — ${h(q.options[q.correctAnswer])}</p><p>${h(q.explanation)}</p><p class="small muted">${q.chapter ? 'Chương ' + q.chapter : 'Trọng tâm'} · ${h(q.topic)} · ${!q.chapter ? 'Bộ trọng tâm' : q.source.file ? h(q.source.file) + ' · Trang ' + q.source.filePage : 'Trang PDF ' + pdfPage}${printedPage === null ? '' : ` · Trang in ${printedPage}`}</p></div>`;
 }
 
 function reviewItem(q, index, order, answer, label = '') {
@@ -422,7 +429,7 @@ function wrongBook() {
     </div>
     ${subjectsToTrain.size > 1 ? '<p class="notice small">Chọn một môn để luyện lại nhóm câu sai.</p>' : ''}
     <div class="list">${rows.map(({q, answer, mastered, misses}) => `<article class="panel padded">
-      <div class="section-head"><p class="small muted">${h(catalog[q.subject].name)} · Chương ${q.chapter} · Sai ${misses} lần</p>${mastered ? '<span class="tag accent">Đã ghi nhớ</span>' : ''}</div>
+      <div class="section-head"><p class="small muted">${h(catalog[q.subject].name)} · ${q.chapter ? 'Chương ' + q.chapter : 'Trọng tâm'} · Sai ${misses} lần</p>${mastered ? '<span class="tag accent">Đã ghi nhớ</span>' : ''}</div>
       <details class="review-item"><summary>${h(q.question)}</summary><div class="options">${answerOptions(q,[0,1,2,3],answer,true,true)}</div>${explain(q,answer)}</details>
       <div class="actions">${btn(mastered ? 'Bỏ ghi nhớ' : 'Đã ghi nhớ', 'master',{value:q.id,iconName:'check'})}
         ${btn('Xóa câu', 'delete',{value:q.id,type:'danger',iconName:'cross'})}</div>
@@ -553,6 +560,9 @@ main.addEventListener('click', event => {
   if (action === 'reload') return void load();
   if (page === 'quiz' && session && remainingTime(session) === 0) return void tick();
   switch (action) {
+    case 'focus':
+      startPractice(focus.filter(q => q.subject === value));
+      break;
     case 'exam-25':
       Object.assign(configs.exam, {count:25, minutes:25});
       render();
