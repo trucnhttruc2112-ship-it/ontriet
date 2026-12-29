@@ -5,7 +5,7 @@
     "chapter": 1,
     "topic": "Triết học",
     "difficulty": "easy",
-    "question": "Bài giảng đặt sự ra đời của triết học vào khoảng nào trước Công nguyên?",
+    "question": "Triết học ra đời vào khoảng thời gian nào trước Công nguyên?",
     "options": [
       "Thế kỷ VIII–VI",
       "Thế kỷ V–III",
@@ -27,7 +27,7 @@
     "chapter": 1,
     "topic": "Địa bàn",
     "difficulty": "easy",
-    "question": "Trung tâm phương Tây nào xuất hiện trong sơ đồ ra đời của triết học?",
+    "question": "Ở phương Tây, nền triết học cổ đại nào ra đời gần cùng thời với triết học Ấn Độ và Trung Quốc?",
     "options": [
       "Hy Lạp",
       "Trung Hoa",
@@ -137,7 +137,7 @@
     "chapter": 1,
     "topic": "Lịch sử biện chứng",
     "difficulty": "easy",
-    "question": "Bài giảng dùng tên ai để minh họa phép biện chứng duy tâm?",
+    "question": "Nhà triết học nào xây dựng hệ thống phép biện chứng trên lập trường duy tâm trong triết học cổ điển Đức?",
     "options": [
       "Hêghen",
       "Đácuyn",
@@ -159,7 +159,7 @@
     "chapter": 1,
     "topic": "Chuẩn bị đàm phán",
     "difficulty": "hard",
-    "question": "Trong ví dụ đón đoàn, người phụ trách chỉ hỏi giờ đến. Bổ sung nào giúp chuẩn bị cả phương tiện lẫn nội dung họp?",
+    "question": "Người phụ trách đón một đoàn khách mới biết giờ đến. Cần hỏi thêm thông tin gì để bố trí xe và chuẩn bị cuộc họp?",
     "options": [
       "Giờ đến và định dạng ngày tháng",
       "Quy mô đoàn và tài liệu cần thêm",
@@ -181,7 +181,7 @@
     "chapter": 1,
     "topic": "Phân kỳ",
     "difficulty": "easy",
-    "question": "Theo mốc trên slide, giai đoạn Lênin phát triển triết học Mác kéo dài từ năm nào đến năm nào?",
+    "question": "V.I. Lênin bảo vệ và phát triển triết học Mác trong khoảng thời gian nào?",
     "options": [
       "1818–1883",
       "1895–1924",
@@ -225,7 +225,7 @@
     "chapter": 1,
     "topic": "Cấu trúc học thuyết",
     "difficulty": "medium",
-    "question": "Mục nào nằm ngoài ba bộ phận cấu thành chủ nghĩa Mác – Lênin?",
+    "question": "Ngành nào sau đây không thuộc ba bộ phận cấu thành chủ nghĩa Mác – Lênin?",
     "options": [
       "Kinh tế chính trị Mác – Lênin",
       "Xã hội học thực nghiệm",
@@ -247,7 +247,7 @@
     "chapter": 2,
     "topic": "Phát hiện khoa học",
     "difficulty": "easy",
-    "question": "Năm 1896, Bécquerel phát hiện hiện tượng nào theo bảng thời gian?",
+    "question": "Năm 1896, Henri Becquerel phát hiện hiện tượng gì khi nghiên cứu muối urani?",
     "options": [
       "Tia X",
       "Phóng xạ",
@@ -291,7 +291,7 @@
     "chapter": 2,
     "topic": "Vật chất và vật thể",
     "difficulty": "medium",
-    "question": "Một viên đá có thể vỡ và mất hình dạng. Điều gì phù hợp với phân biệt của slide?",
+    "question": "Một viên đá có thể vỡ và mất hình dạng ban đầu. Xét sự khác nhau giữa vật chất và vật thể, nhận định nào đúng về viên đá?",
     "options": [
       "Vật chất nói chung đã mất đi",
       "Vật thể hữu hạn có thể biến đổi",
@@ -313,7 +313,7 @@
     "chapter": 2,
     "topic": "Vận động",
     "difficulty": "easy",
-    "question": "Hình thức nào đứng giữa vật lý và sinh học trong danh sách năm dạng vận động?",
+    "question": "Sự biến đổi một chất thành chất khác trong phản ứng giữa axit và bazơ thuộc hình thức vận động nào của vật chất?",
     "options": [
       "Xã hội",
       "Cơ học",
@@ -335,7 +335,7 @@
     "chapter": 2,
     "topic": "Nguồn gốc ý thức",
     "difficulty": "easy",
-    "question": "Nhóm nào là nguồn gốc tự nhiên của ý thức trong sơ đồ?",
+    "question": "Những yếu tố nào tạo nên nguồn gốc tự nhiên của ý thức?",
     "options": [
       "Ngôn ngữ và hoạt động tập thể",
       "Lao động và hệ thống ngôn ngữ",
@@ -357,7 +357,7 @@
     "chapter": 2,
     "topic": "Dòng thời gian khoa học",
     "difficulty": "easy",
-    "question": "Theo slide, phát hiện nào được ghi cho năm 1895?",
+    "question": "Năm 1895, Rơnghen phát hiện loại tia nào khi nghiên cứu hiện tượng phóng điện trong ống chân không?",
     "options": [
       "Phóng xạ",
       "Thuyết tương đối rộng",
@@ -401,7 +401,7 @@
     "chapter": 2,
     "topic": "Liên hệ phổ biến",
     "difficulty": "hard",
-    "question": "Một vườn táo thất thu. Để vận dụng ví dụ trong bài giảng, nên mở rộng khảo sát thế nào?",
+    "question": "Một vườn táo bị thất thu. Để tìm nguyên nhân theo quan điểm toàn diện, người trồng nên khảo sát những yếu tố nào?",
     "options": [
       "Xét đất, khí hậu và sinh vật liên quan",
       "Quy về tên giống trước khi xem đất",
@@ -445,7 +445,7 @@
     "chapter": 2,
     "topic": "Nhân quả",
     "difficulty": "medium",
-    "question": "Một kết quả học tập chịu ảnh hưởng của sức khỏe và phương pháp học. Ví dụ thể hiện điều gì?",
+    "question": "Sức khỏe và phương pháp học cùng ảnh hưởng đến kết quả học tập của một sinh viên. Tình huống này thể hiện mối quan hệ nào giữa nguyên nhân và kết quả?",
     "options": [
       "Nhiều nguyên nhân tạo một kết quả",
       "Điều kiện và nguyên nhân giống nhau",
@@ -489,7 +489,7 @@
     "chapter": 2,
     "topic": "Lượng và chất",
     "difficulty": "hard",
-    "question": "Khi mô tả muối, chi tiết nào thuộc lượng trong ví dụ của slide?",
+    "question": "Thuộc tính nào sau đây phản ánh mặt lượng của một mẫu muối ăn?",
     "options": [
       "Khả năng tan trong nước",
       "Vị mặn đặc trưng",
@@ -511,7 +511,7 @@
     "chapter": 2,
     "topic": "Điểm nút",
     "difficulty": "hard",
-    "question": "Theo ví dụ đại học, sự chuyển từ sinh viên sang cử nhân khi tốt nghiệp minh họa khái niệm gì?",
+    "question": "Sinh viên tích lũy đủ tín chỉ, đáp ứng điều kiện tốt nghiệp và được công nhận là cử nhân. Sự chuyển đổi từ sinh viên thành cử nhân là gì xét theo quy luật lượng – chất?",
     "options": [
       "Độ ổn định",
       "Bước nhảy",
@@ -533,7 +533,7 @@
     "chapter": 2,
     "topic": "Mặt đối lập",
     "difficulty": "easy",
-    "question": "Hai quá trình nào trong tế bào được dùng minh họa mặt đối lập?",
+    "question": "Hai quá trình nào trong tế bào vừa đối lập vừa tạo điều kiện cho nhau tồn tại?",
     "options": [
       "Sinh trưởng và phát triển",
       "Trao đổi và tiếp nhận",
@@ -577,7 +577,7 @@
     "chapter": 2,
     "topic": "Thực tiễn và nhận thức",
     "difficulty": "easy",
-    "question": "Theo ví dụ ở hạ lưu sông Nin, nhu cầu đo đạc ruộng đất góp phần hình thành ngành nào?",
+    "question": "Ở hạ lưu sông Nin, nhu cầu đo lại ruộng đất sau mỗi mùa lũ góp phần thúc đẩy sự ra đời của ngành khoa học nào?",
     "options": [
       "Hóa học",
       "Hình học",
@@ -599,7 +599,7 @@
     "chapter": 2,
     "topic": "Thực tiễn",
     "difficulty": "easy",
-    "question": "Hình thức nào của thực tiễn được bài giảng xem là đầu tiên và căn bản nhất?",
+    "question": "Hình thức thực tiễn nào xuất hiện sớm nhất và giữ vai trò cơ bản nhất đối với đời sống xã hội?",
     "options": [
       "Sản xuất vật chất",
       "Thực nghiệm khoa học",
@@ -643,7 +643,7 @@
     "chapter": 3,
     "topic": "Cơ sở hạ tầng",
     "difficulty": "hard",
-    "question": "Trong ví dụ về xã hội tư bản, quan hệ sản xuất phong kiến còn sót lại được xếp vào nhóm nào?",
+    "question": "Trong cơ sở hạ tầng của xã hội tư bản, các quan hệ sản xuất phong kiến còn sót lại thuộc loại quan hệ nào?",
     "options": [
       "Thượng tầng",
       "Mầm mống",
@@ -665,7 +665,7 @@
     "chapter": 3,
     "topic": "Tác động của cơ sở hạ tầng",
     "difficulty": "medium",
-    "question": "Theo sơ đồ, cơ sở hạ tầng thay đổi dẫn đến điều gì?",
+    "question": "Khi cơ sở hạ tầng thay đổi, kiến trúc thượng tầng biến đổi như thế nào?",
     "options": [
       "Hai mặt mất quan hệ với nhau",
       "Thượng tầng đổi trước mọi biến đổi kinh tế",
@@ -709,7 +709,7 @@
     "chapter": 3,
     "topic": "Nguồn định nghĩa giai cấp",
     "difficulty": "easy",
-    "question": "Lênin trình bày định nghĩa giai cấp được dẫn trong tác phẩm nào?",
+    "question": "V.I. Lênin đưa ra định nghĩa về giai cấp trong tác phẩm nào?",
     "options": [
       "Làm gì?",
       "Bút ký triết học",
@@ -775,7 +775,7 @@
     "chapter": 3,
     "topic": "Ý thức xã hội",
     "difficulty": "medium",
-    "question": "Việc lý luận khoa học dự báo xu hướng tương lai minh họa đặc điểm nào của ý thức xã hội?",
+    "question": "Lý luận khoa học có thể dự báo những biến đổi xã hội chưa xảy ra. Điều này thể hiện đặc điểm nào của ý thức xã hội?",
     "options": [
       "Tính kế thừa truyền thống",
       "Sự lạc hậu tương đối",
@@ -819,7 +819,7 @@
     "chapter": 3,
     "topic": "Nho giáo",
     "difficulty": "easy",
-    "question": "Ai chủ trương bản tính con người là thiện trong phần so sánh các nhà Nho?",
+    "question": "Nhà tư tưởng Nho giáo nào cho rằng bản tính con người vốn thiện?",
     "options": [
       "Phoiơbắc",
       "Pascal",
@@ -885,7 +885,7 @@
     "chapter": 1,
     "topic": "Thuật ngữ triết học",
     "difficulty": "easy",
-    "question": "Cách hiểu triết học là truy tìm bản chất đối tượng được nêu ở đâu?",
+    "question": "Trong truyền thống tư tưởng phương Đông, người ta dùng chữ “triết” ở nước nào để chỉ sự hiểu biết sâu sắc về bản chất của sự vật?",
     "options": [
       "Đức",
       "Ấn Độ",
@@ -951,7 +951,7 @@
     "chapter": 1,
     "topic": "Thuật ngữ triết học",
     "difficulty": "medium",
-    "question": "Theo phần tiền đề lý luận, truyền thống triết học của nước nào ảnh hưởng trực tiếp đến sự ra đời triết học Mác?",
+    "question": "Nền triết học cổ điển của nước nào là tiền đề lý luận trực tiếp của triết học Mác?",
     "options": [
       "Trung Quốc",
       "Ấn Độ",
@@ -995,7 +995,7 @@
     "chapter": 1,
     "topic": "Hai mặt vấn đề cơ bản",
     "difficulty": "medium",
-    "question": "Giả thiết ý thức sinh ra thế giới vật chất thuộc trường phái nào xét ở mặt thứ nhất?",
+    "question": "Quan điểm cho rằng ý thức có trước và sinh ra thế giới vật chất thuộc trường phái triết học nào?",
     "options": [
       "Khả tri",
       "Bất khả tri",
@@ -1017,7 +1017,7 @@
     "chapter": 1,
     "topic": "Hai mặt vấn đề cơ bản",
     "difficulty": "hard",
-    "question": "Khi khẳng định con người có thể hiểu thế giới, ta biểu thị lập trường nào ở mặt thứ hai?",
+    "question": "Quan điểm khẳng định con người có khả năng nhận thức thế giới thuộc lập trường nhận thức luận nào?",
     "options": [
       "Duy tâm",
       "Bất khả tri",
@@ -1061,7 +1061,7 @@
     "chapter": 1,
     "topic": "Tiền đề ra đời triết học Mác",
     "difficulty": "easy",
-    "question": "Nền sản xuất tư bản phát triển mạnh trong cách mạng công nghiệp được xếp vào yếu tố nào?",
+    "question": "Sự phát triển mạnh mẽ của nền sản xuất tư bản chủ nghĩa trong cách mạng công nghiệp thuộc loại tiền đề nào dẫn đến sự ra đời của triết học Mác?",
     "options": [
       "Điều kiện kinh tế xã hội",
       "Tiền đề lý luận",
@@ -1171,7 +1171,7 @@
     "chapter": 2,
     "topic": "Vận động",
     "difficulty": "medium",
-    "question": "Dòng điện trong dây đồng được xét theo hiện tượng dẫn điện. Đây là hình thức vận động nào?",
+    "question": "Dòng điện chạy trong dây đồng thuộc hình thức vận động nào của vật chất?",
     "options": [
       "Cơ học",
       "Hóa học",
@@ -1259,7 +1259,7 @@
     "chapter": 2,
     "topic": "Kết cấu ý thức",
     "difficulty": "medium",
-    "question": "Niềm vui khi bạn mình tiến bộ được xếp vào thành phần nào trong ý thức?",
+    "question": "Một người cảm thấy vui khi thấy bạn mình tiến bộ. Niềm vui đó thuộc thành phần nào của ý thức?",
     "options": [
       "Ý chí",
       "Tri thức",
@@ -1303,7 +1303,7 @@
     "chapter": 2,
     "topic": "Kết cấu ý thức",
     "difficulty": "medium",
-    "question": "Thành phần nào theo chiều dọc hướng chủ thể về nhận thức chính mình?",
+    "question": "Yếu tố nào trong kết cấu của ý thức giúp con người nhận thức về chính mình?",
     "options": [
       "Tri thức",
       "Ý chí",
@@ -1523,7 +1523,7 @@
     "chapter": 2,
     "topic": "Phân tích nhân quả",
     "difficulty": "medium",
-    "question": "Trong chuỗi ma sát sinh nhiệt, nhiệt tăng được xếp vào đâu so với ma sát?",
+    "question": "Ma sát làm nhiệt độ của hai bề mặt tiếp xúc tăng lên. Xét trong mối quan hệ nhân quả này, sự tăng nhiệt độ là gì?",
     "options": [
       "Kết quả",
       "Nguyên nhân",
@@ -1633,7 +1633,7 @@
     "chapter": 2,
     "topic": "Phạm trù biện chứng",
     "difficulty": "easy",
-    "question": "Trong ví dụ về cày cấy thủ công, nền sản xuất nhỏ được xếp vào mặt nào?",
+    "question": "Người nông dân cày ruộng bằng công cụ thủ công, qua đó bộc lộ đặc điểm của nền sản xuất nhỏ. Xét theo cặp phạm trù bản chất và hiện tượng, nền sản xuất nhỏ là gì trong mối quan hệ này?",
     "options": [
       "Nội dung",
       "Hình thức",
@@ -1655,7 +1655,7 @@
     "chapter": 2,
     "topic": "Phạm trù biện chứng",
     "difficulty": "medium",
-    "question": "Hình ảnh người cày ruộng bằng phương tiện thủ công được xếp vào đâu khi so với nền sản xuất nhỏ?",
+    "question": "Xét theo cặp phạm trù bản chất và hiện tượng, việc cày ruộng bằng công cụ thủ công phản ánh nền sản xuất nhỏ ở mặt nào?",
     "options": [
       "Hình thức",
       "Hiện tượng",
@@ -1699,7 +1699,7 @@
     "chapter": 2,
     "topic": "Điều kiện và hiện hữu",
     "difficulty": "hard",
-    "question": "Một công trình đã hoàn thành và đang sử dụng là gì xét theo cặp phạm trù về sự hiện hữu?",
+    "question": "Một công trình đã được xây xong và đang được sử dụng. Phạm trù triết học nào chỉ trạng thái tồn tại của công trình lúc này?",
     "options": [
       "Khả năng",
       "Ngẫu nhiên",
@@ -1787,7 +1787,7 @@
     "chapter": 2,
     "topic": "Thay đổi về chất",
     "difficulty": "medium",
-    "question": "Trong ví dụ đun nước ở áp suất chuẩn, mốc 100°C được gọi là gì nếu xét ranh giới bắt đầu sôi?",
+    "question": "Khi đun nóng nước tinh khiết ở áp suất 1 atm, nhiệt độ 100 °C đánh dấu lúc nước bắt đầu sôi. Theo quy luật lượng – chất, mốc nhiệt độ này gọi là gì?",
     "options": [
       "Độ",
       "Bước nhảy",
@@ -1919,7 +1919,7 @@
     "chapter": 2,
     "topic": "Các quy luật",
     "difficulty": "medium",
-    "question": "Trong bốn nội dung, mục nào là nguyên lý của phép biện chứng thay vì một trong ba quy luật?",
+    "question": "Nội dung nào sau đây là một nguyên lý của phép biện chứng duy vật?",
     "options": [
       "Lượng – chất",
       "Mâu thuẫn",
@@ -2095,7 +2095,7 @@
     "chapter": 2,
     "topic": "Hình thức thực tiễn",
     "difficulty": "medium",
-    "question": "Lựa chọn nào nằm ngoài ba hình thức cơ bản của thực tiễn nếu chỉ suy luận trong đầu?",
+    "question": "Một người chỉ suy luận trong đầu mà chưa tác động đến thế giới khách quan. Người đó đang thực hiện loại hoạt động nào?",
     "options": [
       "Hoạt động lý luận",
       "Thực nghiệm khoa học",
@@ -2271,7 +2271,7 @@
     "chapter": 3,
     "topic": "Cấu trúc xã hội",
     "difficulty": "hard",
-    "question": "Một hệ thống gồm quan điểm pháp luật và thiết chế chính trị tương ứng thuộc bộ phận nào?",
+    "question": "Hệ thống các quan điểm chính trị, pháp luật và những thiết chế tương ứng như nhà nước, tòa án được gọi là gì trong chủ nghĩa duy vật lịch sử?",
     "options": [
       "Cơ sở hạ tầng",
       "Kiến trúc thượng tầng",
@@ -2293,7 +2293,7 @@
     "chapter": 3,
     "topic": "Sản xuất vật chất",
     "difficulty": "easy",
-    "question": "Trong sơ đồ lực lượng sản xuất, ai kết hợp kỹ năng với tư liệu để tạo của cải?",
+    "question": "Trong lực lượng sản xuất, ai sử dụng kiến thức và kỹ năng để vận dụng tư liệu sản xuất vào quá trình tạo ra của cải vật chất?",
     "options": [
       "Người lao động",
       "Đối tượng lao động",
@@ -2359,7 +2359,7 @@
     "chapter": 3,
     "topic": "Sản xuất vật chất",
     "difficulty": "medium",
-    "question": "Thành quả vật chất đã làm ra để thỏa mãn nhu cầu được gọi là gì xét theo đầu ra?",
+    "question": "Của cải vật chất do con người làm ra để đáp ứng nhu cầu được gọi là gì trong quá trình lao động?",
     "options": [
       "Công cụ lao động",
       "Sản phẩm lao động",
@@ -2425,7 +2425,7 @@
     "chapter": 3,
     "topic": "Tác động giữa các mặt",
     "difficulty": "easy",
-    "question": "Theo bài, thiết chế nào của thượng tầng tác động mạnh nhất tới cơ sở hạ tầng?",
+    "question": "Trong kiến trúc thượng tầng của xã hội có giai cấp, thiết chế nào tác động mạnh nhất đến cơ sở hạ tầng?",
     "options": [
       "Nhà nước",
       "Sản xuất vật chất",
@@ -2513,7 +2513,7 @@
     "chapter": 3,
     "topic": "Hình thức cộng đồng",
     "difficulty": "easy",
-    "question": "Hình thức xuất hiện sau bộ lạc và trước dân tộc trong trình tự được giảng là gì?",
+    "question": "Trong lịch sử phát triển của cộng đồng người, hình thức nào xuất hiện sau bộ lạc và trước dân tộc?",
     "options": [
       "Dân tộc",
       "Bộ tộc",
@@ -2535,7 +2535,7 @@
     "chapter": 3,
     "topic": "Hình thức cộng đồng",
     "difficulty": "medium",
-    "question": "Hình thức cộng đồng nào được nêu là phổ biến nhất hiện nay trong phần giai cấp và dân tộc?",
+    "question": "Hình thức cộng đồng người nào phổ biến nhất hiện nay?",
     "options": [
       "Bộ tộc",
       "Dân tộc",
@@ -2623,7 +2623,7 @@
     "chapter": 3,
     "topic": "Hoạt động nhà nước",
     "difficulty": "medium",
-    "question": "Theo sơ đồ phân loại chức năng, bảo vệ chủ quyền trong quan hệ với quốc gia khác thuộc nhóm nào?",
+    "question": "Việc bảo vệ chủ quyền quốc gia trong quan hệ với các nước khác thuộc chức năng nào của nhà nước?",
     "options": [
       "Đối ngoại",
       "Đối nội",
@@ -2711,7 +2711,7 @@
     "chapter": 3,
     "topic": "Tồn tại xã hội",
     "difficulty": "hard",
-    "question": "Trong điều kiện sinh hoạt vật chất, nhân tố nào có vai trò quyết định nhất đối với đời sống tinh thần theo sơ đồ?",
+    "question": "Trong các yếu tố của tồn tại xã hội, yếu tố nào giữ vai trò quyết định nhất đối với đời sống tinh thần của xã hội?",
     "options": [
       "Điều kiện địa lý",
       "Mật độ dân cư",
@@ -2733,7 +2733,7 @@
     "chapter": 3,
     "topic": "Quan niệm trước Mác",
     "difficulty": "easy",
-    "question": "Quan điểm thiên mệnh chi phối con người trong phần Nho giáo được gắn với ai?",
+    "question": "Nhà tư tưởng nào của Nho giáo cho rằng thiên mệnh chi phối cuộc đời con người?",
     "options": [
       "Tuân Tử",
       "Pascal",
@@ -2755,7 +2755,7 @@
     "chapter": 3,
     "topic": "Quan niệm trước Mác",
     "difficulty": "medium",
-    "question": "Ai chủ trương tính người vốn ác trong bảng đối chiếu Nho giáo?",
+    "question": "Nhà tư tưởng Nho giáo nào cho rằng bản tính con người vốn ác?",
     "options": [
       "Pascal",
       "Hêghen",
@@ -2777,7 +2777,7 @@
     "chapter": 3,
     "topic": "Quan niệm trước Mác",
     "difficulty": "easy",
-    "question": "Hình ảnh cây sậy biết tư duy trong phần về con người là của ai?",
+    "question": "Ai đã ví con người như một “cây sậy biết tư duy”?",
     "options": [
       "Pascal (Paxcan)",
       "Khổng Tử",
@@ -2865,7 +2865,7 @@
     "chapter": 3,
     "topic": "Con người trong lịch sử",
     "difficulty": "easy",
-    "question": "Trong ví dụ xã hội thuộc địa nửa phong kiến, nếu tập trung vào ảnh hưởng của thời thế đến nhân vật thì con người ở vai trò gì?",
+    "question": "Hoàn cảnh xã hội thuộc địa nửa phong kiến ảnh hưởng đến tư tưởng và hành động của một nhân vật. Xét từ tác động của hoàn cảnh lịch sử, con người giữ vai trò gì?",
     "options": [
       "Bản tính xã hội",
       "Chủ thể lịch sử",
@@ -2953,7 +2953,7 @@
     "chapter": 1,
     "topic": "Khoa học tự nhiên",
     "difficulty": "easy",
-    "question": "Phát minh nào trong ba tiền đề tự nhiên nói về quan hệ giữa các dạng năng lượng?",
+    "question": "Định luật nào giải thích mối quan hệ giữa các dạng năng lượng khi chúng chuyển hóa lẫn nhau?",
     "options": [
       "Thuyết tương đối về không thời gian",
       "Thuyết tế bào của cơ thể sống",
@@ -3107,7 +3107,7 @@
     "chapter": 3,
     "topic": "Quan hệ sản xuất đi trước",
     "difficulty": "hard",
-    "question": "Một cơ chế quản lý được áp dụng vượt xa năng lực kỹ thuật thực tế. Hệ quả nào có thể xảy ra theo sơ đồ tác động trở lại?",
+    "question": "Một cơ chế quản lý đặt ra yêu cầu vượt xa năng lực kỹ thuật hiện có. Sự không phù hợp giữa quan hệ sản xuất và lực lượng sản xuất có thể gây hậu quả gì?",
     "options": [
       "Xóa bỏ yêu cầu về sự phù hợp",
       "Tự động tăng năng suất thực tế",
@@ -3151,7 +3151,7 @@
     "chapter": 3,
     "topic": "Nguồn gốc giai cấp",
     "difficulty": "medium",
-    "question": "Nguyên nhân trực tiếp làm phân chia giai cấp là gì theo slide?",
+    "question": "Nguyên nhân trực tiếp nào dẫn đến sự phân chia xã hội thành các giai cấp?",
     "options": [
       "Tư hữu tư liệu sản xuất",
       "Phân bố khác nhau về tuổi",
@@ -3173,7 +3173,7 @@
     "chapter": 3,
     "topic": "Lịch sử nhà nước",
     "difficulty": "easy",
-    "question": "Trong cộng đồng nào sau đây chưa có nhà nước theo slide?",
+    "question": "Trong hình thái kinh tế – xã hội nào sau đây, nhà nước chưa xuất hiện?",
     "options": [
       "Xã hội tư bản",
       "Xã hội phong kiến",
@@ -3217,7 +3217,7 @@
     "chapter": 3,
     "topic": "Con người và tự nhiên",
     "difficulty": "easy",
-    "question": "Tự nhiên được ví như bộ phận nào của con người theo slide về bản tính tự nhiên?",
+    "question": "C. Mác ví giới tự nhiên là gì của con người khi bàn về những điều kiện vật chất duy trì sự sống?",
     "options": [
       "Ý thức cá nhân",
       "Nhân cách xã hội",
@@ -3239,7 +3239,7 @@
     "chapter": 3,
     "topic": "Bản tính xã hội",
     "difficulty": "easy",
-    "question": "Theo bài giảng, yếu tố nào quyết định sự hình thành bản tính xã hội của con người?",
+    "question": "Theo triết học Mác – Lênin, hoạt động nào có vai trò quyết định đối với sự hình thành bản tính xã hội của con người?",
     "options": [
       "Khí hậu",
       "Di truyền",
@@ -3261,7 +3261,7 @@
     "chapter": 3,
     "topic": "Môi trường tiểu nông",
     "difficulty": "hard",
-    "question": "Ở một làng canh tác manh mún, người dân sợ bị dị nghị khi thử cách làm khác. Theo ví dụ, năng lực nào bị hạn chế?",
+    "question": "Ở một làng sản xuất nhỏ lẻ, người dân ngại thử cách canh tác mới vì sợ bị chê cười. Tâm lý này cản trở năng lực nào của họ?",
     "options": [
       "Quá trình trao đổi chất",
       "Khả năng sáng tạo",
@@ -3283,7 +3283,7 @@
     "chapter": 3,
     "topic": "Giải phóng con người",
     "difficulty": "hard",
-    "question": "Một sáng kiến bị chặn do ràng buộc giữa các nhóm xã hội. Muốn giải phóng sức sáng tạo theo trang 27, cần tác động trực tiếp vào đâu?",
+    "question": "Một sáng kiến có ích bị cản trở bởi xung đột lợi ích giữa các nhóm xã hội. Muốn người dân có thể phát huy khả năng sáng tạo, cần thay đổi điều gì trực tiếp?",
     "options": [
       "Tuổi sinh học của người đề xuất",
       "Quan hệ xã hội cản trở",
@@ -3305,7 +3305,7 @@
     "chapter": 2,
     "topic": "Khoa học và triết học",
     "difficulty": "easy",
-    "question": "Tên ai gắn với phát hiện điện tử trong bảng thành tựu năm 1897?",
+    "question": "Ai đã phát hiện ra electron vào năm 1897?",
     "options": [
       "Thomson",
       "Einstein",
@@ -3327,7 +3327,7 @@
     "chapter": 2,
     "topic": "Khoa học và triết học",
     "difficulty": "medium",
-    "question": "Ai được bảng thời gian gắn với thí nghiệm về vận tốc điện tử và khối lượng năm 1901?",
+    "question": "Năm 1901, ai đã tiến hành thí nghiệm nghiên cứu mối quan hệ giữa vận tốc và khối lượng của electron?",
     "options": [
       "Đêmôcrít",
       "Kaufmann",
@@ -3349,7 +3349,7 @@
     "chapter": 2,
     "topic": "Khoa học và triết học",
     "difficulty": "easy",
-    "question": "Nhà khoa học nào được ghi cùng hai mốc 1905 và 1916 trên slide?",
+    "question": "Ai là người xây dựng thuyết tương đối hẹp và thuyết tương đối rộng?",
     "options": [
       "Thomson",
       "Kaufmann",
@@ -3371,7 +3371,7 @@
     "chapter": 2,
     "topic": "Khoa học và triết học",
     "difficulty": "medium",
-    "question": "Quan niệm hạt cực nhỏ vĩnh viễn không phân chia được trong triết học cổ đại được trang này gán cho ai?",
+    "question": "Nhà triết học Hy Lạp cổ đại nào cho rằng thế giới được cấu tạo từ những hạt rất nhỏ, tồn tại vĩnh viễn và không thể phân chia?",
     "options": [
       "Thomson",
       "Đêmôcrít",
@@ -3503,7 +3503,7 @@
     "chapter": 2,
     "topic": "Phạm vi của quy luật",
     "difficulty": "medium",
-    "question": "Trong thang phân loại theo mức phổ biến, cấp nằm giữa riêng và phổ biến là gì?",
+    "question": "Loại quy luật nào tác động trong nhiều lĩnh vực nhưng chưa bao quát cả tự nhiên, xã hội và tư duy?",
     "options": [
       "Quy luật chung",
       "Quy luật riêng",
@@ -3547,7 +3547,7 @@
     "chapter": 2,
     "topic": "Phạm vi của quy luật",
     "difficulty": "medium",
-    "question": "Trong bốn phương án, loại quy luật nào được đặt tên theo lĩnh vực và liên quan tới suy luận?",
+    "question": "Nếu phân loại theo lĩnh vực tác động, các quy luật chi phối quá trình hình thành khái niệm, phán đoán và suy luận thuộc nhóm nào?",
     "options": [
       "Quy luật riêng",
       "Quy luật tư duy",
@@ -3657,7 +3657,7 @@
     "chapter": 2,
     "topic": "Khái niệm và ví dụ",
     "difficulty": "easy",
-    "question": "Theo cách gọi ở slide 33, khả năng được quy định bởi cái tất nhiên và nhất định xảy ra thuộc loại nào?",
+    "question": "Khả năng do những mối liên hệ tất nhiên quy định và nhất định sẽ trở thành hiện thực khi đủ điều kiện được gọi là gì?",
     "options": [
       "Khả năng hình thức",
       "Quy luật",
@@ -3679,7 +3679,7 @@
     "chapter": 2,
     "topic": "Khái niệm và ví dụ",
     "difficulty": "medium",
-    "question": "Theo thuật ngữ trên slide 33, khả năng có thể xảy ra hoặc không được xếp vào loại nào?",
+    "question": "Trong phép biện chứng duy vật, khả năng do những mối liên hệ ngẫu nhiên quy định, có thể xảy ra hoặc không, được gọi là gì?",
     "options": [
       "Khả năng hình thức",
       "Quy luật",
@@ -3767,7 +3767,7 @@
     "chapter": 3,
     "topic": "Quan hệ trong cơ sở hạ tầng",
     "difficulty": "medium",
-    "question": "Trong ví dụ xã hội tư bản, quan hệ sản xuất tư bản chủ nghĩa giữ vị trí nào?",
+    "question": "Trong cơ sở hạ tầng của xã hội tư bản, quan hệ sản xuất tư bản chủ nghĩa giữ vai trò gì?",
     "options": [
       "Quan hệ thống trị",
       "Kiến trúc thượng tầng",
@@ -3789,7 +3789,7 @@
     "chapter": 3,
     "topic": "Quan hệ trong cơ sở hạ tầng",
     "difficulty": "easy",
-    "question": "Trong cùng ví dụ về nền kinh tế tư bản, quan hệ sản xuất xã hội chủ nghĩa được dùng để minh họa bộ phận nào?",
+    "question": "Khi quan hệ sản xuất xã hội chủ nghĩa mới hình thành trong lòng xã hội tư bản, chúng thuộc bộ phận nào của cơ sở hạ tầng?",
     "options": [
       "Quan hệ thống trị",
       "Kiến trúc thượng tầng",
@@ -3833,7 +3833,7 @@
     "chapter": 3,
     "topic": "Nhà nước và lịch sử",
     "difficulty": "easy",
-    "question": "Giai đoạn nào được mô tả là nơi ấp ủ mầm mống phân hóa trước khi xuất hiện bộ máy quyền lực giai cấp?",
+    "question": "Sự phân hóa giai cấp bắt đầu nảy sinh vào cuối giai đoạn nào của lịch sử xã hội loài người?",
     "options": [
       "Công xã nguyên thủy",
       "Nhà nước chủ nô",
@@ -3855,7 +3855,7 @@
     "chapter": 3,
     "topic": "Nhà nước và lịch sử",
     "difficulty": "medium",
-    "question": "Kiểu nhà nước nào mở đầu danh sách bốn kiểu nhà nước lịch sử có giai cấp?",
+    "question": "Kiểu nhà nước nào bảo vệ quyền sở hữu của giai cấp thống trị đối với cả tư liệu sản xuất lẫn nô lệ?",
     "options": [
       "Nhà nước XHCN",
       "Nhà nước chủ nô",
@@ -3877,7 +3877,7 @@
     "chapter": 3,
     "topic": "Nhà nước và lịch sử",
     "difficulty": "easy",
-    "question": "Kiểu nhà nước nào nằm sau nhà nước phong kiến và trước nhà nước vô sản trong sơ đồ?",
+    "question": "Trong các cuộc cách mạng tư sản ở Tây Âu, kiểu nhà nước nào thay thế nhà nước phong kiến?",
     "options": [
       "Công xã nguyên thủy",
       "Nhà nước XHCN",
@@ -3899,7 +3899,7 @@
     "chapter": 3,
     "topic": "Nhà nước và lịch sử",
     "difficulty": "medium",
-    "question": "Trong bốn kiểu, kiểu nào được bài giảng gọi bằng thuật ngữ nửa nhà nước?",
+    "question": "Theo V.I. Lênin, kiểu nhà nước nào được gọi là “nửa nhà nước” vì sẽ tự tiêu vong khi không còn giai cấp đối kháng?",
     "options": [
       "Nhà nước tư sản",
       "Nhà nước chủ nô",
@@ -4009,7 +4009,7 @@
     "chapter": 1,
     "topic": "Phạm vi khái quát",
     "difficulty": "medium",
-    "question": "Nghiên cứu nào sau đây đặt vấn đề ở cấp độ triết học theo định nghĩa chương 1?",
+    "question": "Đối tượng nghiên cứu của triết học Mác – Lênin là gì?",
     "options": [
       "Phương thức trao đổi của một thị trường",
       "Quy luật chung của tự nhiên, xã hội và tư duy",
@@ -4053,7 +4053,7 @@
     "chapter": 1,
     "topic": "Vai trò triết học Mác",
     "difficulty": "medium",
-    "question": "Cặp nhiệm vụ nào giải thích việc xây dựng công cụ lý luận cho công nhân theo slide về nhân tố chủ quan?",
+    "question": "Triết học Mác trang bị cho giai cấp công nhân phương pháp luận để thực hiện hai nhiệm vụ nào?",
     "options": [
       "Thay thế thực tiễn bằng lý luận",
       "Nhận thức và cải tạo thế giới",
@@ -4075,7 +4075,7 @@
     "chapter": 2,
     "topic": "Phạm trù vật chất",
     "difficulty": "hard",
-    "question": "Một nhà nghiên cứu đồng nhất vật chất trong triết học với riêng kim loại và khoáng vật. Nhóm ví dụ nào trên slide 7 cho thấy phạm vi ấy quá hẹp?",
+    "question": "Một người cho rằng chỉ kim loại và khoáng vật mới là vật chất. Cặp nào gồm hai dạng tồn tại khách quan nằm ngoài phạm vi mà người đó thừa nhận?",
     "options": [
       "Đồng và nhôm",
       "Nước và từ trường",
@@ -4119,7 +4119,7 @@
     "chapter": 2,
     "topic": "Vận động đi lên",
     "difficulty": "hard",
-    "question": "Mô tả nào đủ căn cứ nhất để coi biến đổi là phát triển theo định nghĩa chương 2?",
+    "question": "Dấu hiệu nào cho thấy một sự biến đổi là sự phát triển theo quan điểm biện chứng duy vật?",
     "options": [
       "Quay về nguyên trạng sau một vòng",
       "Thay địa điểm nhưng giữ cấu trúc",
@@ -4141,7 +4141,7 @@
     "chapter": 2,
     "topic": "Cái riêng và cái chung",
     "difficulty": "hard",
-    "question": "Một sáng kiến hữu ích mới xuất hiện lần đầu ở một xưởng. Muốn biến cái đơn nhất thành cái chung theo gợi ý bài giảng, nên làm gì?",
+    "question": "Một sáng kiến hữu ích mới chỉ được áp dụng ở một xưởng. Cần làm gì để biến cái đơn nhất này thành cái chung?",
     "options": [
       "Coi nó đã phổ biến trước khi thử",
       "Xóa bỏ sáng kiến vì chưa phổ biến",
@@ -4185,7 +4185,7 @@
     "chapter": 2,
     "topic": "Thống nhất các mặt đối lập",
     "difficulty": "medium",
-    "question": "Ở quan hệ giữa hai mặt đối lập, việc bên này làm tiền đề tồn tại của bên kia có tên gì?",
+    "question": "Hai mặt đối lập cùng tồn tại trong một sự vật và làm tiền đề tồn tại cho nhau. Mối quan hệ này thể hiện điều gì?",
     "options": [
       "Sự bài trừ",
       "Sự đấu tranh",
@@ -4251,7 +4251,7 @@
     "chapter": 2,
     "topic": "Thực tiễn và bản năng",
     "difficulty": "medium",
-    "question": "Khi phân biệt thực tiễn với hành vi bản năng của động vật, slide dùng dấu hiệu trực tiếp nào?",
+    "question": "Đặc điểm nào phân biệt hoạt động thực tiễn của con người với hành vi bản năng của động vật?",
     "options": [
       "Có sự dịch chuyển trong không gian",
       "Có mục đích được xác định trước",
@@ -4317,7 +4317,7 @@
     "chapter": 3,
     "topic": "Sản xuất thủ công",
     "difficulty": "medium",
-    "question": "Trong ví dụ về lao động thủ công, hình thức sở hữu nào được bài giảng dùng để minh họa sự phù hợp?",
+    "question": "Khi người thợ tự làm ra sản phẩm bằng công cụ thủ công của mình, hình thức sở hữu tư liệu sản xuất nào phù hợp với trình độ lao động đó?",
     "options": [
       "Sở hữu tập đoàn đa quốc gia",
       "Sở hữu tập thể quy mô lớn",
@@ -4339,7 +4339,7 @@
     "chapter": 3,
     "topic": "Lịch sử dân tộc",
     "difficulty": "medium",
-    "question": "Ở châu Âu, sự hình thành dân tộc được bài giảng gắn với sự ra đời của chế độ nào?",
+    "question": "Ở Tây Âu, quá trình hình thành dân tộc gắn với sự ra đời của chế độ xã hội nào?",
     "options": [
       "Cộng sản nguyên thủy",
       "Xã hội chủ nghĩa",
@@ -4383,7 +4383,7 @@
     "chapter": 3,
     "topic": "Phoiơbắc",
     "difficulty": "medium",
-    "question": "Theo phần triết học cổ điển Đức, hạn chế nào của Phoiơbắc biểu hiện ở việc lý giải quan hệ giữa người với người?",
+    "question": "Khi lý giải mối quan hệ giữa người với người, Phoiơbắc có hạn chế gì?",
     "options": [
       "Đề cao tình yêu như quan hệ duy nhất",
       "Đề cao sản xuất như nguồn mọi tình yêu",
@@ -4405,7 +4405,7 @@
     "chapter": 1,
     "topic": "Thế giới quan",
     "difficulty": "easy",
-    "question": "Hãy sắp xếp theo trình tự xuất hiện từ sớm nhất đến muộn nhất các hình thức thế giới quan sau: Triết học, tôn giáo, thần thoại?",
+    "question": "Các hình thức thế giới quan thần thoại, tôn giáo và triết học xuất hiện theo trình tự lịch sử nào?",
     "options": [
       "Triết học – tôn giáo – thần thoại",
       "Thần thoại – tôn giáo – triết học",
@@ -4867,7 +4867,7 @@
     "chapter": 2,
     "topic": "Định nghĩa vật chất",
     "difficulty": "easy",
-    "question": "Định nghĩa về vật chất của Lênin được nêu trong tác phẩm nào?",
+    "question": "V.I. Lênin đưa ra định nghĩa kinh điển về vật chất trong tác phẩm nào?",
     "options": [
       "Biện chứng của tự nhiên",
       "Bút ký triết học",

@@ -49,7 +49,7 @@
     "chapter": 1,
     "topic": "Phân kỳ",
     "difficulty": "easy",
-    "question": "Theo sơ đồ chương 1, mốc năm nào mở đầu giai đoạn Mác và Ăngghen phát triển CNXHKH sau khi học thuyết ra đời?",
+    "question": "Chủ nghĩa xã hội khoa học ra đời vào năm nào, mở đầu thời kỳ C. Mác và Ph. Ăngghen tiếp tục phát triển học thuyết này?",
     "options": [
       "1917",
       "1871",
@@ -71,7 +71,7 @@
     "chapter": 1,
     "topic": "Sau Tháng Mười",
     "difficulty": "medium",
-    "question": "Nghiên cứu thời kỳ quá độ chính trị sau Cách mạng Tháng Mười được xếp vào đóng góp của ai?",
+    "question": "Ai đã nghiên cứu và phát triển lý luận về thời kỳ quá độ chính trị sau Cách mạng Tháng Mười Nga?",
     "options": [
       "Ph. Ăngghen",
       "V.I. Lênin",
@@ -181,7 +181,7 @@
     "chapter": 2,
     "topic": "Điều kiện chủ quan",
     "difficulty": "easy",
-    "question": "Nhân tố chủ quan nào được xếp quan trọng nhất để công nhân thực hiện sứ mệnh lịch sử?",
+    "question": "Nhân tố chủ quan nào quan trọng nhất để giai cấp công nhân thực hiện thắng lợi sứ mệnh lịch sử của mình?",
     "options": [
       "Đảng Cộng sản",
       "Hội doanh nhân",
@@ -203,7 +203,7 @@
     "chapter": 2,
     "topic": "Công nhân Việt Nam",
     "difficulty": "easy",
-    "question": "Theo slide, giai cấp công nhân Việt Nam ra đời trước giai cấp nào ở Việt Nam?",
+    "question": "Ở Việt Nam, giai cấp công nhân ra đời trước giai cấp nào?",
     "options": [
       "Tư sản",
       "Chủ nô",
@@ -247,7 +247,7 @@
     "chapter": 3,
     "topic": "Nghĩa khoa học",
     "difficulty": "easy",
-    "question": "Khi hiểu chủ nghĩa xã hội như một khoa học, vấn đề nào được nhấn mạnh?",
+    "question": "Khi nghiên cứu con đường chuyển từ chủ nghĩa tư bản lên chủ nghĩa xã hội, chủ nghĩa xã hội khoa học tập trung làm rõ vấn đề nào về giai cấp công nhân?",
     "options": [
       "Kỹ năng quản trị doanh nghiệp",
       "Lịch sử của tiền tệ thế giới",
@@ -269,7 +269,7 @@
     "chapter": 3,
     "topic": "Văn hóa",
     "difficulty": "medium",
-    "question": "Theo slide, nền văn hóa phát triển cao cần tiếp thu những nguồn nào?",
+    "question": "Để xây dựng nền văn hóa xã hội chủ nghĩa phát triển cao, cần kế thừa và tiếp thu những nguồn giá trị nào?",
     "options": [
       "Di sản dân tộc và tinh hoa nhân loại",
       "Tập quán cũ chưa qua chọn lọc",
@@ -291,7 +291,7 @@
     "chapter": 3,
     "topic": "Đối ngoại",
     "difficulty": "hard",
-    "question": "Một nước bảo đảm bình đẳng dân tộc trong nước nhưng hạn chế quan hệ với nhân dân nước khác. Mặt nào còn thiếu theo bài giảng?",
+    "question": "Một quốc gia đã bảo đảm bình đẳng giữa các dân tộc trong nước nhưng vẫn hạn chế giao lưu với nhân dân các nước khác. Quốc gia này còn thiếu điều gì để thực hiện đầy đủ chính sách dân tộc của chủ nghĩa xã hội?",
     "options": [
       "Thay đổi chế độ phân phối",
       "Xây dựng chính quyền địa phương",
@@ -379,7 +379,7 @@
     "chapter": 4,
     "topic": "Dân chủ nguyên thủy",
     "difficulty": "easy",
-    "question": "Bài giảng còn dùng tên nào để gọi dân chủ nguyên thủy?",
+    "question": "Dân chủ nguyên thủy còn có tên gọi nào khác?",
     "options": [
       "Dân chủ nghị viện",
       "Dân chủ quân sự",
@@ -401,7 +401,7 @@
     "chapter": 4,
     "topic": "Dân chủ xã hội chủ nghĩa",
     "difficulty": "easy",
-    "question": "Thắng lợi nào đánh dấu sự ra đời của nền dân chủ xã hội chủ nghĩa trong bài giảng?",
+    "question": "Thắng lợi của cuộc cách mạng nào đánh dấu sự ra đời của nền dân chủ xã hội chủ nghĩa?",
     "options": [
       "Cách mạng Tháng Mười Nga",
       "Cách mạng tư sản Pháp",
@@ -423,7 +423,7 @@
     "chapter": 4,
     "topic": "Quan hệ dân chủ và nhà nước",
     "difficulty": "medium",
-    "question": "Trong quan hệ hai chiều được nêu, nhà nước là công cụ để làm gì?",
+    "question": "Trong nền dân chủ xã hội chủ nghĩa, nhà nước có vai trò gì đối với quyền làm chủ của nhân dân?",
     "options": [
       "Thay thế quyền lực nhân dân",
       "Thực thi quyền làm chủ của dân",
@@ -467,7 +467,7 @@
     "chapter": 5,
     "topic": "Cơ cấu giai cấp",
     "difficulty": "medium",
-    "question": "Theo quy luật thứ nhất, thay đổi cơ cấu xã hội – giai cấp chịu sự quy định của yếu tố nào?",
+    "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, sự biến đổi của cơ cấu xã hội – giai cấp chịu sự chi phối của yếu tố nào?",
     "options": [
       "Tỷ lệ sinh tự nhiên",
       "Đặc điểm khí hậu",
@@ -489,7 +489,7 @@
     "chapter": 5,
     "topic": "Tầng lớp mới",
     "difficulty": "hard",
-    "question": "Khảo sát ghi nhận nhiều tầng lớp mới khi ngành nghề thay đổi. Nhận xét nào sát với quy luật thứ hai?",
+    "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, nhiều ngành nghề mới xuất hiện, kéo theo sự hình thành các tầng lớp xã hội mới. Cơ cấu xã hội – giai cấp biến đổi theo xu hướng nào?",
     "options": [
       "Các nhóm nghề ngừng biến đổi",
       "Mọi tầng lớp cũ mất ngay",
@@ -511,7 +511,7 @@
     "chapter": 5,
     "topic": "Nội dung liên minh",
     "difficulty": "easy",
-    "question": "Ba nội dung liên minh được slide liệt kê là gì?",
+    "question": "Liên minh giữa giai cấp công nhân, giai cấp nông dân và đội ngũ trí thức trong thời kỳ quá độ lên chủ nghĩa xã hội có ba nội dung cơ bản nào?",
     "options": [
       "Dân số, lãnh thổ, ngôn ngữ",
       "Kinh tế, chính trị, văn hóa",
@@ -555,7 +555,7 @@
     "chapter": 5,
     "topic": "Cơ cấu Việt Nam",
     "difficulty": "easy",
-    "question": "Ngoài công nhân và nông dân, nhóm nào được xếp là đội ngũ chuyên về lao động trí óc trong sơ đồ?",
+    "question": "Tầng lớp xã hội nào chuyên lao động trí óc, sáng tạo và truyền bá tri thức khoa học?",
     "options": [
       "Trí thức",
       "Chủ đất",
@@ -577,7 +577,7 @@
     "chapter": 5,
     "topic": "Quan hệ giai cấp",
     "difficulty": "medium",
-    "question": "Quy luật thứ ba mô tả quan hệ giữa các giai cấp theo hai chiều nào?",
+    "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, hai xu hướng nào cùng tồn tại trong quan hệ giữa các giai cấp có lợi ích chung và lợi ích khác nhau?",
     "options": [
       "Đấu tranh và liên minh",
       "Tích lũy và đầu tư",
@@ -665,7 +665,7 @@
     "chapter": 6,
     "topic": "Nguồn gốc tôn giáo",
     "difficulty": "hard",
-    "question": "Một cộng đồng gán sức mạnh huyền bí cho bão vì cảm thấy bất lực trước thiên nhiên. Ví dụ gần nhất với nhóm nguồn gốc nào?",
+    "question": "Một cộng đồng tin rằng bão do thần linh gây ra vì họ cảm thấy bất lực trước thiên nhiên. Niềm tin này bắt nguồn từ đâu?",
     "options": [
       "Tự nhiên và kinh tế – xã hội",
       "Thể chế và pháp luật",
@@ -687,7 +687,7 @@
     "chapter": 6,
     "topic": "Tín ngưỡng",
     "difficulty": "easy",
-    "question": "Slide coi tín ngưỡng và tôn giáo là nhu cầu nào của một bộ phận nhân dân?",
+    "question": "Tín ngưỡng, tôn giáo đáp ứng loại nhu cầu nào của một bộ phận nhân dân?",
     "options": [
       "Dinh dưỡng",
       "Sinh lý",
@@ -753,7 +753,7 @@
     "chapter": 7,
     "topic": "Hình thành gia đình",
     "difficulty": "easy",
-    "question": "Quan hệ nào được bài giảng xác định là nền tảng hình thành các quan hệ khác trong gia đình?",
+    "question": "Quan hệ nào là cơ sở hình thành các quan hệ khác trong gia đình?",
     "options": [
       "Nghề nghiệp",
       "Đồng nghiệp",
@@ -907,7 +907,7 @@
     "chapter": 1,
     "topic": "Tiền đề lý luận",
     "difficulty": "medium",
-    "question": "Phát kiến kinh tế nào được trình bày trong bộ Tư bản về phần giá trị vượt giá trị sức lao động?",
+    "question": "C. Mác gọi phần giá trị mới do công nhân tạo ra vượt quá giá trị sức lao động của họ và bị nhà tư bản chiếm đoạt là gì?",
     "options": [
       "Chủ nghĩa xã hội không tưởng",
       "Giá trị thặng dư",
@@ -973,7 +973,7 @@
     "chapter": 1,
     "topic": "Phân kỳ phát triển",
     "difficulty": "easy",
-    "question": "Tư tưởng xây dựng khối liên minh công nhân và nông dân được nêu ở giai đoạn nào của Mác và Ăngghen?",
+    "question": "C. Mác và Ph. Ăngghen phát triển tư tưởng liên minh giữa giai cấp công nhân và giai cấp nông dân khi tổng kết các cuộc đấu tranh ở Pháp năm 1848–1850. Đóng góp này thuộc giai đoạn nào của chủ nghĩa xã hội khoa học?",
     "options": [
       "Sau Công xã đến 1895",
       "Trước Công xã Pari",
@@ -995,7 +995,7 @@
     "chapter": 1,
     "topic": "Phân kỳ phát triển",
     "difficulty": "medium",
-    "question": "Việc xác định nhiệm vụ khoa học là nghiên cứu điều kiện lịch sử và bản chất của sự biến đổi xã hội thuộc mục nào của chương I?",
+    "question": "Trong tác phẩm “Chủ nghĩa xã hội phát triển từ không tưởng đến khoa học”, Ph. Ăngghen xác định nhiệm vụ nghiên cứu điều kiện lịch sử và bản chất của sự biến đổi xã hội. Ông viết tác phẩm này trong giai đoạn nào?",
     "options": [
       "Sau Tháng Mười thời Lênin",
       "Trước Công xã Pari",
@@ -1017,7 +1017,7 @@
     "chapter": 1,
     "topic": "Phân kỳ phát triển",
     "difficulty": "easy",
-    "question": "Lý luận về chính đảng cách mạng kiểu mới được bài giảng xếp vào thời kỳ nào?",
+    "question": "V.I. Lênin xây dựng lý luận về chính đảng cách mạng kiểu mới của giai cấp công nhân trong giai đoạn nào?",
     "options": [
       "Trước Tháng Mười thời Lênin",
       "Trước Công xã Pari",
@@ -1039,7 +1039,7 @@
     "chapter": 1,
     "topic": "Phân kỳ phát triển",
     "difficulty": "medium",
-    "question": "Việc cải cách hành chính của bộ máy chính quyền Xô viết được nêu ở giai đoạn nào?",
+    "question": "V.I. Lênin đề xuất cải cách bộ máy hành chính của chính quyền Xô viết trong giai đoạn nào?",
     "options": [
       "Sau Công xã đến 1895",
       "Trước Tháng Mười thời Lênin",
@@ -1105,7 +1105,7 @@
     "chapter": 1,
     "topic": "Nguồn lý luận",
     "difficulty": "easy",
-    "question": "Ai phát hiện quy luật phát triển không đều về kinh tế và chính trị của chủ nghĩa tư bản thời đế quốc theo chương?",
+    "question": "Ai phát hiện quy luật phát triển không đều về kinh tế và chính trị của chủ nghĩa tư bản trong thời đại đế quốc chủ nghĩa?",
     "options": [
       "Lênin",
       "Phoiơbắc",
@@ -1127,7 +1127,7 @@
     "chapter": 1,
     "topic": "Nguồn lý luận",
     "difficulty": "medium",
-    "question": "Nhân vật nào có niên đại 1833–1921 trên slide mở đầu nhập môn?",
+    "question": "Nhà tư tưởng Đức nào sinh năm 1833, mất năm 1921, từng phê phán chủ nghĩa Mác và bị Ph. Ăngghen bác bỏ quan điểm về triết học, kinh tế chính trị và chủ nghĩa xã hội?",
     "options": [
       "Đuyrinh (Dühring)",
       "Lênin",
@@ -1237,7 +1237,7 @@
     "chapter": 2,
     "topic": "Vị trí của người lao động",
     "difficulty": "easy",
-    "question": "Bài giảng gọi công nhân là con đẻ của nền sản xuất nào?",
+    "question": "Giai cấp công nhân là sản phẩm trực tiếp của nền sản xuất nào?",
     "options": [
       "Xã hội hóa sản xuất",
       "Trí tuệ hóa",
@@ -1435,7 +1435,7 @@
     "chapter": 2,
     "topic": "Điều kiện và nội dung",
     "difficulty": "medium",
-    "question": "Chương II xếp phẩm chất tiên tiến do nền đại công nghiệp rèn luyện vào điều kiện khách quan nào?",
+    "question": "Nền đại công nghiệp rèn luyện cho công nhân tính tiên tiến và tính kỷ luật. Khi xét các điều kiện khách quan quy định sứ mệnh lịch sử của giai cấp công nhân, những phẩm chất này phản ánh địa vị nào của họ?",
     "options": [
       "Sự lớn mạnh của công nhân",
       "Địa vị chính trị – xã hội",
@@ -1677,7 +1677,7 @@
     "chapter": 3,
     "topic": "Hình thái lịch sử",
     "difficulty": "easy",
-    "question": "Hình thái nào mở đầu chuỗi năm hình thái theo sơ đồ chương III?",
+    "question": "Hình thái kinh tế – xã hội nào xuất hiện sớm nhất trong lịch sử loài người?",
     "options": [
       "Cộng sản nguyên thủy",
       "Tư bản chủ nghĩa",
@@ -1699,7 +1699,7 @@
     "chapter": 3,
     "topic": "Hình thái lịch sử",
     "difficulty": "medium",
-    "question": "Chế độ nào nằm giữa cộng sản nguyên thủy và phong kiến trong trình tự được học?",
+    "question": "Hình thái kinh tế – xã hội nào dựa trên quan hệ bóc lột giữa chủ sở hữu tư liệu sản xuất và những người lao động bị coi là tài sản của chủ?",
     "options": [
       "Phong kiến",
       "Chiếm hữu nô lệ",
@@ -1721,7 +1721,7 @@
     "chapter": 3,
     "topic": "Hình thái lịch sử",
     "difficulty": "easy",
-    "question": "Hình thái nào đứng ngay trước chủ nghĩa tư bản theo chuỗi phát triển được trình bày?",
+    "question": "Ở Tây Âu, chủ nghĩa tư bản ra đời thay thế hình thái kinh tế – xã hội nào?",
     "options": [
       "Phong kiến",
       "Tư bản chủ nghĩa",
@@ -1787,7 +1787,7 @@
     "chapter": 4,
     "topic": "Các phương diện dân chủ",
     "difficulty": "hard",
-    "question": "Khi so sánh các chính thể, dân chủ được hiểu theo nghĩa nào?",
+    "question": "Khi xét dân chủ như một chế độ chính trị, dân chủ là gì?",
     "options": [
       "Hình thức nhà nước",
       "Nguyên tắc quản lý",
@@ -1831,7 +1831,7 @@
     "chapter": 4,
     "topic": "Các phương diện dân chủ",
     "difficulty": "hard",
-    "question": "Khi xem dân chủ là thành quả chung vượt phạm vi một chế độ riêng, bài giảng nêu tư cách nào?",
+    "question": "Khi được coi là thành quả chung của con người trong cuộc đấu tranh vì tự do và bình đẳng, vượt ra ngoài khuôn khổ một chế độ chính trị, dân chủ mang ý nghĩa gì?",
     "options": [
       "Hình thức nhà nước",
       "Quyền lực nhân dân",
@@ -1853,7 +1853,7 @@
     "chapter": 4,
     "topic": "Lịch sử dân chủ",
     "difficulty": "easy",
-    "question": "Theo sơ đồ phát triển, hình thức nào tiếp sau dân chủ nguyên thủy?",
+    "question": "Nền dân chủ nào ra đời khi xã hội phân chia thành chủ nô và nô lệ, chỉ trao quyền công dân cho những người tự do?",
     "options": [
       "Dân chủ vô sản",
       "Dân chủ chủ nô",
@@ -1875,7 +1875,7 @@
     "chapter": 4,
     "topic": "Lịch sử dân chủ",
     "difficulty": "medium",
-    "question": "Giai đoạn nào được đặt giữa dân chủ chủ nô và dân chủ tư sản?",
+    "question": "Chế độ chính trị nào tập trung quyền lực vào tay vua và tầng lớp quý tộc trong xã hội phong kiến?",
     "options": [
       "Dân chủ chủ nô",
       "Dân chủ vô sản",
@@ -1897,7 +1897,7 @@
     "chapter": 4,
     "topic": "Lịch sử dân chủ",
     "difficulty": "easy",
-    "question": "Nền dân chủ nào tiếp ngay sau chuyên chế phong kiến trong sơ đồ?",
+    "question": "Ở Tây Âu, các cuộc cách mạng tư sản lật đổ chế độ chuyên chế phong kiến đã mở đường cho nền dân chủ nào?",
     "options": [
       "Dân chủ vô sản",
       "Chuyên chế phong kiến",
@@ -1919,7 +1919,7 @@
     "chapter": 4,
     "topic": "Lịch sử dân chủ",
     "difficulty": "medium",
-    "question": "Thuật ngữ nào được dùng đồng nghĩa với dân chủ xã hội chủ nghĩa?",
+    "question": "Nền dân chủ xã hội chủ nghĩa còn được gọi là nền dân chủ nào?",
     "options": [
       "Dân chủ chủ nô",
       "Chuyên chế phong kiến",
@@ -1963,7 +1963,7 @@
     "chapter": 4,
     "topic": "Nhà nước XHCN",
     "difficulty": "medium",
-    "question": "Nội dung nào của nhà nước chịu quy định trực tiếp từ nền tảng kinh tế xã hội chủ nghĩa theo cách chia ở trang 9?",
+    "question": "Chế độ sở hữu xã hội về tư liệu sản xuất chủ yếu quy định trực tiếp mặt nào trong bản chất của nhà nước xã hội chủ nghĩa?",
     "options": [
       "Bản chất chính trị",
       "Chức năng đối nội",
@@ -2051,7 +2051,7 @@
     "chapter": 5,
     "topic": "Nội dung liên minh",
     "difficulty": "medium",
-    "question": "Bảo vệ độc lập dân tộc và củng cố nền tảng đại đoàn kết thuộc nội dung nào?",
+    "question": "Bảo vệ độc lập dân tộc và củng cố khối đại đoàn kết toàn dân thuộc nội dung nào của liên minh công nhân, nông dân và trí thức?",
     "options": [
       "Phối hợp tổ chức",
       "Kinh tế",
@@ -2073,7 +2073,7 @@
     "chapter": 5,
     "topic": "Nội dung liên minh",
     "difficulty": "easy",
-    "question": "Việc gìn giữ bản sắc đi đôi với đón nhận giá trị tiến bộ của nhân loại thuộc nội dung nào?",
+    "question": "Giữ gìn bản sắc dân tộc và tiếp thu những giá trị tiến bộ của nhân loại thuộc nội dung nào của liên minh công nhân, nông dân và trí thức?",
     "options": [
       "Kinh tế",
       "Văn hóa",
@@ -2227,7 +2227,7 @@
     "chapter": 5,
     "topic": "Các lực lượng xã hội",
     "difficulty": "medium",
-    "question": "Những người tổ chức hoạt động kinh doanh với tư cách doanh chủ được sơ đồ xếp vào nhóm nào?",
+    "question": "Những người đứng ra tổ chức, quản lý và điều hành doanh nghiệp với tư cách chủ doanh nghiệp thuộc nhóm xã hội nào?",
     "options": [
       "Giai cấp công nhân",
       "Đội ngũ doanh nhân",
@@ -2249,7 +2249,7 @@
     "chapter": 5,
     "topic": "Các lực lượng xã hội",
     "difficulty": "hard",
-    "question": "Khi phân tích cơ cấu theo thế hệ, lực lượng trẻ nào được chương V gọi tên?",
+    "question": "Lực lượng xã hội nào tập hợp những người trẻ tuổi thuộc nhiều giai cấp và tầng lớp khác nhau ở Việt Nam?",
     "options": [
       "Giai cấp công nhân",
       "Giai cấp nông dân",
@@ -2271,7 +2271,7 @@
     "chapter": 5,
     "topic": "Các lực lượng xã hội",
     "difficulty": "medium",
-    "question": "Theo yêu cầu liên minh nêu ở đầu phần II, lực lượng nào phải liên kết với nông dân và các tầng lớp khác?",
+    "question": "Trong cách mạng xã hội chủ nghĩa, giai cấp nào giữ vai trò lãnh đạo liên minh với nông dân và các tầng lớp lao động khác?",
     "options": [
       "Giai cấp nông dân",
       "Giai cấp công nhân",
@@ -2293,7 +2293,7 @@
     "chapter": 6,
     "topic": "Dân tộc và tộc người",
     "difficulty": "easy",
-    "question": "Hai nhóm có tiếng nói chung nhưng chưa có chữ viết. Theo slide, họ vẫn có thể chung tiêu chí nào về phương tiện giao tiếp?",
+    "question": "Hai nhóm người có chung tiếng nói nhưng chưa có chữ viết. Họ đã có chung đặc trưng nào của một tộc người?",
     "options": [
       "Cộng đồng văn hóa",
       "Nhà nước chung",
@@ -2359,7 +2359,7 @@
     "chapter": 6,
     "topic": "Dân tộc và tộc người",
     "difficulty": "medium",
-    "question": "Yếu tố quản lý chính trị nào nằm trong định nghĩa quốc gia, vượt khỏi ba tiêu chí tộc người?",
+    "question": "Ngoài những điểm chung về ngôn ngữ, văn hóa và ý thức tự giác tộc người, một quốc gia cần có thiết chế chính trị nào để quản lý toàn bộ lãnh thổ?",
     "options": [
       "Cộng đồng ngôn ngữ",
       "Ý thức tự giác tộc người",
@@ -2447,7 +2447,7 @@
     "chapter": 6,
     "topic": "Quan hệ dân tộc",
     "difficulty": "medium",
-    "question": "Nội dung nào trong cương lĩnh trực tiếp liên kết người lao động công nghiệp vượt ranh giới dân tộc?",
+    "question": "Nội dung nào trong Cương lĩnh dân tộc của chủ nghĩa Mác – Lênin kêu gọi người lao động công nghiệp ở các dân tộc khác nhau cùng đấu tranh?",
     "options": [
       "Đoàn kết công nhân",
       "Liên hiệp dân tộc",
@@ -2469,7 +2469,7 @@
     "chapter": 6,
     "topic": "Chính sách dân tộc",
     "difficulty": "easy",
-    "question": "Thực hiện quyền bình đẳng và tôn trọng lẫn nhau được trang 10 xếp vào nhóm chính sách nào?",
+    "question": "Bảo đảm các dân tộc bình đẳng và tôn trọng lẫn nhau thể hiện chính sách dân tộc của Việt Nam trên lĩnh vực nào?",
     "options": [
       "Xã hội",
       "Kinh tế",
@@ -2535,7 +2535,7 @@
     "chapter": 6,
     "topic": "Chính sách dân tộc",
     "difficulty": "medium",
-    "question": "Bảo đảm an sinh cho đồng bào dân tộc thiểu số được bài giảng xếp vào lĩnh vực gì?",
+    "question": "Bảo đảm an sinh cho đồng bào dân tộc thiểu số là nội dung của chính sách dân tộc ở Việt Nam trên lĩnh vực nào?",
     "options": [
       "Chính trị",
       "Xã hội",
@@ -2601,7 +2601,7 @@
     "chapter": 6,
     "topic": "Tôn giáo",
     "difficulty": "hard",
-    "question": "Một người ốm lo sợ và tìm sự an ủi tinh thần. Nguồn gốc nào được nhấn mạnh khi xét cảm xúc đó?",
+    "question": "Một người mắc bệnh nặng tìm đến tôn giáo để vơi bớt nỗi sợ. Nỗi sợ này phản ánh nguồn gốc nào của tôn giáo?",
     "options": [
       "Nguồn gốc tự nhiên",
       "Tính lịch sử",
@@ -2865,7 +2865,7 @@
     "chapter": 7,
     "topic": "Cơ sở xây dựng gia đình",
     "difficulty": "easy",
-    "question": "Việc thay thế tập quán lạc hậu bằng chuẩn mực mới được chương xếp vào cơ sở gì?",
+    "question": "Việc thay thế các tập quán lạc hậu bằng những chuẩn mực tiến bộ tạo cơ sở nào cho việc xây dựng gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội?",
     "options": [
       "Văn hóa",
       "Chính trị – xã hội",
@@ -2887,7 +2887,7 @@
     "chapter": 7,
     "topic": "Cơ sở xây dựng gia đình",
     "difficulty": "medium",
-    "question": "Yêu cầu một vợ một chồng được đặt ở mục nào khi xây dựng gia đình?",
+    "question": "Trong chế độ hôn nhân tiến bộ, yêu cầu một vợ một chồng là gì đối với việc xây dựng gia đình?",
     "options": [
       "Kinh tế – xã hội",
       "Chính trị – xã hội",
@@ -2909,7 +2909,7 @@
     "chapter": 1,
     "topic": "Nghĩa hẹp",
     "difficulty": "medium",
-    "question": "Trong hệ thống Mác – Lênin, CNXHKH theo nghĩa hẹp chiếm vị trí nào?",
+    "question": "Theo nghĩa hẹp, chủ nghĩa xã hội khoa học có quan hệ như thế nào với chủ nghĩa Mác – Lênin?",
     "options": [
       "Toàn bộ triết học Đức",
       "Một bộ phận cấu thành",
@@ -2931,7 +2931,7 @@
     "chapter": 1,
     "topic": "Khoa học tự nhiên",
     "difficulty": "easy",
-    "question": "Phát hiện nào về năng lượng được xếp vào tiền đề ra đời của CNXHKH?",
+    "question": "Định luật nào về năng lượng là tiền đề khoa học tự nhiên cho sự ra đời của chủ nghĩa xã hội khoa học?",
     "options": [
       "Bảo toàn và chuyển hóa",
       "Phân hạch và nhiệt hạch",
@@ -2975,7 +2975,7 @@
     "chapter": 2,
     "topic": "Mục tiêu trực tiếp",
     "difficulty": "medium",
-    "question": "Theo chương II, mục tiêu trực tiếp của đấu tranh chính trị – xã hội ở các nước tư bản hiện nay là gì?",
+    "question": "Ở các nước tư bản hiện nay, giai cấp công nhân đấu tranh trên lĩnh vực chính trị – xã hội nhằm mục tiêu trực tiếp nào?",
     "options": [
       "Xác lập ngay chính quyền mới",
       "Thay kỹ thuật bằng thủ công",
@@ -2997,7 +2997,7 @@
     "chapter": 2,
     "topic": "Điểm tương đồng",
     "difficulty": "easy",
-    "question": "Nét nào được nêu là điểm chung giữa công nhân hiện đại và công nhân thế kỷ XIX trong chủ nghĩa tư bản?",
+    "question": "Dưới chủ nghĩa tư bản, công nhân hiện đại và công nhân thế kỷ XIX có điểm gì chung trong quan hệ với nhà tư bản?",
     "options": [
       "Cùng trình độ chuyên môn",
       "Đều vận hành công nghệ số",
@@ -3019,7 +3019,7 @@
     "chapter": 2,
     "topic": "Giá trị mới",
     "difficulty": "easy",
-    "question": "Nhóm nào gồm các giá trị được nêu trong nội dung tư tưởng của sứ mệnh công nhân?",
+    "question": "Ngoài lao động và bình đẳng, những giá trị nào giai cấp công nhân hướng tới khi thực hiện sứ mệnh lịch sử trên lĩnh vực văn hóa, tư tưởng?",
     "options": [
       "Địa vị, huyết thống, dòng họ",
       "Công bằng, dân chủ, tự do",
@@ -3063,7 +3063,7 @@
     "chapter": 3,
     "topic": "Thời gian chuyển đổi",
     "difficulty": "medium",
-    "question": "Theo bài giảng, nước chưa trải qua chủ nghĩa tư bản phát triển sẽ cần quá trình chuyển đổi thế nào?",
+    "question": "Những nước chưa trải qua giai đoạn phát triển tư bản chủ nghĩa cần một thời kỳ quá độ như thế nào để tiến lên chủ nghĩa xã hội?",
     "options": [
       "Hoàn thành sau một nhiệm kỳ",
       "Bỏ qua mọi khâu trung gian",
@@ -3085,7 +3085,7 @@
     "chapter": 3,
     "topic": "Sự trưởng thành chính trị",
     "difficulty": "easy",
-    "question": "Sự kiện nào đánh dấu bước trưởng thành về tổ chức chính trị của công nhân theo chương III?",
+    "question": "Sự kiện nào đánh dấu bước trưởng thành của giai cấp công nhân về tổ chức chính trị trong quá trình đấu tranh chống giai cấp tư sản?",
     "options": [
       "Mở rộng nhà máy đầu tiên",
       "Bắt đầu cơ giới hóa",
@@ -3151,7 +3151,7 @@
     "chapter": 5,
     "topic": "Vị trí cơ cấu giai cấp",
     "difficulty": "easy",
-    "question": "Trong các cơ cấu xã hội, cơ cấu xã hội – giai cấp có vị trí nào theo bài giảng?",
+    "question": "Cơ cấu xã hội – giai cấp có vai trò như thế nào so với các loại hình cơ cấu xã hội khác?",
     "options": [
       "Biệt lập với cơ cấu khác",
       "Phụ thuộc riêng vào tuổi",
@@ -3195,7 +3195,7 @@
     "chapter": 6,
     "topic": "Thế giới quan tôn giáo",
     "difficulty": "easy",
-    "question": "Theo quan điểm Mác – Lênin trong slide, thế giới quan tôn giáo thuộc khuynh hướng nào?",
+    "question": "Theo quan điểm của chủ nghĩa Mác – Lênin, thế giới quan tôn giáo thuộc khuynh hướng triết học nào?",
     "options": [
       "Duy vật cơ giới",
       "Duy tâm",
@@ -3525,7 +3525,7 @@
     "chapter": 2,
     "topic": "Sứ mệnh và bước chuyển",
     "difficulty": "easy",
-    "question": "Đâu là đích cao nhất khi phân biệt mục tiêu cuối cùng với tiền đề giành chính quyền?",
+    "question": "Mục tiêu cuối cùng của giai cấp công nhân khi giành chính quyền và cải tạo xã hội là gì?",
     "options": [
       "Cải tạo quan hệ sở hữu",
       "Giải phóng con người",
@@ -3657,7 +3657,7 @@
     "chapter": 3,
     "topic": "Các mặt của thời kỳ quá độ",
     "difficulty": "easy",
-    "question": "Các thành phần dựa trên hình thức sở hữu đối lập vẫn cùng hoạt động. Đặc điểm này được xếp ở đâu?",
+    "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, các thành phần dựa trên những hình thức sở hữu đối lập vẫn cùng tồn tại. Điều này phản ánh đặc điểm của thời kỳ quá độ trên lĩnh vực nào?",
     "options": [
       "Trên lĩnh vực kinh tế",
       "Trên lĩnh vực tư tưởng",
@@ -3723,7 +3723,7 @@
     "chapter": 3,
     "topic": "Các mặt của thời kỳ quá độ",
     "difficulty": "medium",
-    "question": "Các tầng lớp vừa phối hợp vừa đấu tranh với nhau được bài giảng xếp vào phương diện nào?",
+    "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, các giai cấp và tầng lớp vừa hợp tác vừa đấu tranh với nhau. Đây là đặc điểm của thời kỳ quá độ trên lĩnh vực nào?",
     "options": [
       "Trên lĩnh vực chính trị",
       "Trên lĩnh vực tư tưởng",
@@ -3745,7 +3745,7 @@
     "chapter": 4,
     "topic": "Nền dân chủ mới",
     "difficulty": "hard",
-    "question": "Khi xét trình độ lực lượng sản xuất và việc ứng dụng khoa học hiện đại trong nền dân chủ mới, ta đang xét mặt nào?",
+    "question": "Trình độ phát triển của lực lượng sản xuất và việc ứng dụng khoa học, công nghệ hiện đại phản ánh nền tảng nào của dân chủ xã hội chủ nghĩa?",
     "options": [
       "Nền tảng tư tưởng",
       "Điều kiện chủ quan của người lao động",
@@ -3877,7 +3877,7 @@
     "chapter": 4,
     "topic": "Phân tích nhà nước",
     "difficulty": "hard",
-    "question": "Nếu phân tích việc tiếp thu di sản tiến bộ của nhân loại trong xây dựng nhà nước mới thì đang xét mặt nào?",
+    "question": "Việc tiếp thu những giá trị tiến bộ của nhân loại góp phần xây dựng nền tảng nào của nhà nước xã hội chủ nghĩa?",
     "options": [
       "Nền tảng văn hóa",
       "Tính chất quyền lực",
@@ -3943,7 +3943,7 @@
     "chapter": 5,
     "topic": "Liên minh trong thực tiễn",
     "difficulty": "hard",
-    "question": "Khi cần lấy ý kiến hội viên là những người canh tác ở nông thôn, Mặt trận phối hợp với hội nào theo bài giảng?",
+    "question": "Mặt trận Tổ quốc Việt Nam cần phối hợp với tổ chức nào để lấy ý kiến của hội viên là những người trực tiếp canh tác ở nông thôn?",
     "options": [
       "Hội Nông dân Việt Nam",
       "Liên hiệp các Hội Khoa học và Kỹ thuật Việt Nam",
@@ -3965,7 +3965,7 @@
     "chapter": 5,
     "topic": "Liên minh trong thực tiễn",
     "difficulty": "easy",
-    "question": "Cần tập hợp nhiều hội chuyên ngành kỹ thuật để đóng góp ý kiến. Đầu mối liên hiệp nào được nêu ở chương V?",
+    "question": "Tổ chức nào ở Việt Nam tập hợp các hội khoa học và kỹ thuật chuyên ngành để đội ngũ trí thức cùng đóng góp ý kiến?",
     "options": [
       "Hội Nông dân Việt Nam",
       "Liên hiệp các Hội Khoa học và Kỹ thuật Việt Nam",
@@ -3987,7 +3987,7 @@
     "chapter": 5,
     "topic": "Liên minh trong thực tiễn",
     "difficulty": "medium",
-    "question": "Chủ thể nào được bài giảng giao vai trò giữ liên hệ với cả tổ chức của công nhân, nông dân và trí thức?",
+    "question": "Tổ chức nào ở Việt Nam có nhiệm vụ phối hợp với Công đoàn, Hội Nông dân và Liên hiệp các Hội Khoa học và Kỹ thuật để củng cố khối đại đoàn kết toàn dân tộc?",
     "options": [
       "Tổ chức Công đoàn",
       "Liên hiệp các Hội Khoa học và Kỹ thuật Việt Nam",
@@ -4207,7 +4207,7 @@
     "chapter": 6,
     "topic": "Tôn giáo và xã hội",
     "difficulty": "medium",
-    "question": "Theo bài giảng, thuộc tính nào của tôn giáo xuất hiện khi xã hội đã phân chia giai cấp có lợi ích đối kháng?",
+    "question": "Khi xã hội phân chia thành các giai cấp có lợi ích đối kháng, tôn giáo bắt đầu mang thêm tính chất nào?",
     "options": [
       "Tính quần chúng",
       "Tự do không tín ngưỡng",
@@ -4383,7 +4383,7 @@
     "chapter": 6,
     "topic": "Trách nhiệm chính sách",
     "difficulty": "hard",
-    "question": "Một tỉnh giao hết công tác dân tộc cho một ban chuyên trách. Điều chỉnh nào phù hợp với phạm vi trách nhiệm trong bài giảng?",
+    "question": "Một tỉnh giao toàn bộ công tác dân tộc cho một ban chuyên trách. Cần điều chỉnh thế nào để các lực lượng có trách nhiệm cùng tham gia?",
     "options": [
       "Chuyển về các hội địa phương",
       "Giao cho ngành kế hoạch tỉnh",
@@ -4933,7 +4933,7 @@
     "chapter": 4,
     "topic": "Dân chủ XHCN ở Việt Nam",
     "difficulty": "easy",
-    "question": "Thêm cụm từ thích hợp vào chỗ trống của câu sau để được luận điểm đúng: “Dân chủ vừa là …(1)…, vừa là …(2)… của công cuộc xây dựng chủ nghĩa xã hội”.",
+    "question": "Dân chủ giữ hai vai trò nào trong công cuộc xây dựng chủ nghĩa xã hội?",
     "options": [
       "(1) Nền tảng, (2) Động lực",
       "(1) Mục tiêu, (2) Động lực",
@@ -5021,7 +5021,7 @@
     "chapter": 5,
     "topic": "Khái niệm cơ cấu xã hội",
     "difficulty": "easy",
-    "question": "Thêm cụm từ thích hợp vào chỗ trống của câu sau để được câu đúng: “Cơ cấu xã hội là những … cùng toàn bộ những mối quan hệ xã hội do sự tác động lẫn nhau của các cộng đồng ấy tạo nên”.",
+    "question": "Cơ cấu xã hội gồm những đơn vị nào cùng với toàn bộ các mối quan hệ xã hội hình thành do sự tác động lẫn nhau giữa các đơn vị ấy?",
     "options": [
       "Cộng đồng dân tộc",
       "Cộng đồng người",
@@ -5087,7 +5087,7 @@
     "chapter": 5,
     "topic": "Vai trò liên minh công – nông",
     "difficulty": "easy",
-    "question": "Chọn cụm từ thích hợp vào chỗ trống (1) để được luận điểm đúng. Theo V.I. Lênin: “Nếu không liên minh với …(1)… thì không thể có được chính quyền của giai cấp vô sản, không thể nghĩ được đến việc duy trì chính quyền đó… Nguyên tắc cao nhất của chuyên chính là duy trì khối liên minh giữa giai cấp vô sản và nông dân để giai cấp vô sản có thể giữ được vai trò lãnh đạo và chính quyền nhà nước”",
+    "question": "Theo V.I. Lênin, để giành và giữ chính quyền nhà nước, giai cấp vô sản phải liên minh với giai cấp nào ở nông thôn?",
     "options": [
       "Tư sản",
       "Tiểu thương",
@@ -5219,7 +5219,7 @@
     "chapter": 5,
     "topic": "Tính tất yếu liên minh",
     "difficulty": "medium",
-    "question": "Xét dưới góc độ chính trị, trong một chế độ xã hội nhất định, để tập hợp lực lượng trong cuộc đấu tranh giai cấp của các giai cấp có lợi ích đối lập nhau, đặt ra yêu cầu tất yếu khách quan mỗi giai cấp đứng ở vị trí trung tâm đều phải:",
+    "question": "Để tập hợp lực lượng trong cuộc đấu tranh chính trị giữa các giai cấp có lợi ích đối lập, giai cấp giữ vị trí trung tâm phải làm gì?",
     "options": [
       "Liên minh với các giai cấp, tầng lớp xã hội khác có những lợi ích đối lập với mình",
       "Liên minh với các giai cấp, tầng lớp xã hội khác có những lợi ích phù hợp với mình để thực hiện nhu cầu và lợi ích chung của mình",
@@ -5483,7 +5483,7 @@
     "chapter": 6,
     "topic": "Mục tiêu nghiên cứu chương VI",
     "difficulty": "medium",
-    "question": "Đâu là mục tiêu về tư tưởng khi học tập và nghiên cứu về vấn đề dân tộc và tôn giáo trong thời kỳ quá độ lên CNXH?",
+    "question": "Nhận thức nào về vấn đề dân tộc và tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội giúp người học xác định trách nhiệm của mình trong việc thực hiện chính sách của Đảng và Nhà nước Việt Nam?",
     "options": [
       "Tất cả câu trả lời đều đúng",
       "Thấy rõ tính khoa học trong quan điểm và cách thức giải quyết vấn đề dân tộc, tôn giáo của chủ nghĩa Mác – Lênin, của ĐCS Việt Nam. Từ đó xác định trách nhiệm của bản thân góp phần tuyên truyền và thực hiện chủ trương, chính sách, pháp luật về dân tộc, tôn giáo của Đảng và Nhà nước",
@@ -5505,7 +5505,7 @@
     "chapter": 6,
     "topic": "Mục tiêu nghiên cứu chương VI",
     "difficulty": "medium",
-    "question": "Đâu là mục tiêu về kiến thức khi học tập và nghiên cứu về vấn đề dân tộc và tôn giáo trong thời kỳ quá độ lên CNXH?",
+    "question": "Về vấn đề dân tộc và tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam, nội dung nào thể hiện yêu cầu về kiến thức, phân biệt với yêu cầu về kỹ năng và thái độ?",
     "options": [
       "Nắm được quan điểm cơ bản của chủ nghĩa Mác – Lênin về vấn đề dân tộc, tôn giáo, mối quan hệ dân tộc và tôn giáo, nội dung chính sách dân tộc, tôn giáo của Đảng và Nhà nước Việt Nam, tầm quan trọng của nó đối với sự nghiệp cách mạng toàn dân dưới sự lãnh đạo của ĐCS Việt Nam",
       "Rèn luyện tư duy và năng lực vận dụng những nội dung đã học để phân tích, giải thích những vấn đề trong thực tiễn một cách khách quan, có cơ sở khoa học",
