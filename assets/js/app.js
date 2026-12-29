@@ -48,7 +48,7 @@ theme.addEventListener('click', () => {
 });
 
 async function getData(name) {
-  const response = await fetch(`./data/${name}.json`);
+  const response = await fetch(`./data/${name}.json`, { cache: 'no-cache' });
   if (!response.ok) throw new Error(String(response.status));
   return response.json();
 }
