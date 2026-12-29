@@ -415,7 +415,11 @@ function wrongBook() {
       <label><span class="field-label">Môn học</span><select name="book-subject">${options([['','Tất cả môn'],...keys.map(key => [key,catalog[key].name])],notebook.subject)}</select></label>
       <label><span class="field-label">Chương</span><select name="book-chapter"${subjects.length ? '' : ' disabled'}>${options([['','Tất cả chương'],...subjects.map(ch => [String(ch.id), `Chương ${ch.id} · ${ch.name}`])],notebook.chapter)}</select></label>
     </div>
-    <div class="section-head"><h2>${rows.length} câu đã lưu</h2>${subjectsToTrain.size === 1 ? btn('Luyện câu sai', 'book-train',{type:'primary',iconName:'play'}) : ''}</div>
+    <div class="section-head" style="flex-wrap:wrap">
+      <h2>${rows.length} câu đã lưu</h2>
+      ${subjectsToTrain.size === 1 ? btn('Luyện câu sai', 'book-train',{type:'primary',iconName:'play'}) : ''}
+      ${Object.keys(state.wrong).length ? btn('Xóa hết câu sai', 'clear-wrong', {type:'secondary'}) : ''}
+    </div>
     ${subjectsToTrain.size > 1 ? '<p class="notice small">Chọn một môn để luyện lại nhóm câu sai.</p>' : ''}
     <div class="list">${rows.map(({q, answer, mastered, misses}) => `<article class="panel padded">
       <div class="section-head"><p class="small muted">${h(catalog[q.subject].name)} · Chương ${q.chapter} · Sai ${misses} lần</p>${mastered ? '<span class="tag accent">Đã ghi nhớ</span>' : ''}</div>
@@ -622,6 +626,13 @@ main.addEventListener('click', event => {
       persist();
       render();
       focusControl(action, value);
+      break;
+    case 'clear-wrong':
+      confirmAction('Xóa hết câu sai?', `Bạn sẽ xóa ${Object.keys(state.wrong).length} câu của tất cả các môn, kể cả câu đã ghi nhớ và câu đang bị ẩn bởi bộ lọc. Lịch sử làm bài vẫn được giữ.`, 'Xóa hết', () => {
+        state.wrong = {};
+        persist();
+        render();
+      });
       break;
     case 'delete':
       confirmAction('Xóa câu khỏi sổ tay?', 'Câu hỏi vẫn còn trong ngân hàng câu hỏi của môn học.', 'Xóa câu', () => {
