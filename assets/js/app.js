@@ -278,6 +278,10 @@ function setup(mode, selected) {
         ${tooFew ? `<p class="notice warning small" role="status">${available ? `Bộ lọc có ${available} câu. Hãy giảm số lượng hoặc mở rộng bộ lọc.` : 'Không có câu hỏi phù hợp với bộ lọc.'}</p>` : ''}
         ${tooFew && maxChoice ? btn('Chọn ' + maxChoice + ' câu', 'adjust', {value:maxChoice}) : ''}
         ${btn(mode === 'study' ? 'Bắt đầu ôn tập' : 'Bắt đầu thi thử','start',{type:'primary',iconName:'play',disabled:tooFew})}
+        ${mode === 'study' ? `<div class="stack">
+          ${btn('Luyện toàn bộ · ' + scale(available) + ' câu', 'study-all', {iconName:'layers',disabled:!available})}
+          <p class="muted small">Làm hết các câu theo chương và độ khó đã chọn, không giới hạn thời gian.</p>
+        </div>` : ''}
       </aside>
     </div>`;
 }
@@ -554,6 +558,12 @@ main.addEventListener('click', event => {
       render();
       main.querySelector('[name=count]')?.focus();
       break;
+    case 'study-all': {
+      const cfg = configs.study;
+      const count = eligible(banks[cfg.subject], cfg).length;
+      if (count) startRandom({ ...cfg, count, minutes:0 });
+      break;
+    }
     case 'start':
       startRandom(configs[page]);
       break;
