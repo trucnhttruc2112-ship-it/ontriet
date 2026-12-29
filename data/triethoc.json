@@ -4398,5 +4398,643 @@
       "file": "TRIET - CHUONG 3_P5.pdf",
       "filePage": 6
     }
+  },
+  {
+    "id": "SL-triethoc-201",
+    "subject": "triethoc",
+    "chapter": 1,
+    "topic": "Thế giới quan",
+    "difficulty": "easy",
+    "question": "Hãy sắp xếp theo trình tự xuất hiện từ sớm nhất đến muộn nhất các hình thức thế giới quan sau: Triết học, tôn giáo, thần thoại?",
+    "options": [
+      "Triết học – tôn giáo – thần thoại",
+      "Thần thoại – tôn giáo – triết học",
+      "Thần thoại – triết học – tôn giáo",
+      "Tôn giáo – thần thoại – triết học"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Slide chương 1 trình bày các hình thức thế giới quan theo trình tự thần thoại, tôn giáo rồi đến triết học.",
+    "source": {
+      "pdfPage": 7,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 1.pdf",
+      "filePage": 7
+    }
+  },
+  {
+    "id": "SL-triethoc-202",
+    "subject": "triethoc",
+    "chapter": 1,
+    "topic": "Định nghĩa triết học",
+    "difficulty": "easy",
+    "question": "Triết học là gì?",
+    "options": [
+      "Triết học là tri thức về thế giới tự nhiên",
+      "Triết học là hệ thống tri thức lý luận chung nhất của con người về thế giới và vị trí của con người trong thế giới",
+      "Triết học là tri thức lý luận của con người về thế giới",
+      "Triết học là tri thức về tự nhiên và xã hội"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Slide chương 1 định nghĩa triết học là hệ thống quan điểm lý luận chung nhất về thế giới và vị trí con người trong thế giới.",
+    "source": {
+      "pdfPage": 4,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 1.pdf",
+      "filePage": 4
+    }
+  },
+  {
+    "id": "SL-triethoc-203",
+    "subject": "triethoc",
+    "chapter": 1,
+    "topic": "Nguồn gốc triết học",
+    "difficulty": "easy",
+    "question": "Triết học ra đời từ đâu?",
+    "options": [
+      "Từ thực tiễn, do nhu cầu của thực tiễn",
+      "Từ sự suy tư của con người về bản thân mình",
+      "Từ sự vận động của ý muốn chủ quan của con người",
+      "Từ sự sáng tạo của nhà tư tưởng"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Triết học ra đời từ thực tiễn và do nhu cầu nhận thức, cải tạo thế giới của thực tiễn xã hội.",
+    "source": {
+      "pdfPage": 5,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 1.pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-triethoc-204",
+    "subject": "triethoc",
+    "chapter": 1,
+    "topic": "Sự ra đời triết học Mác",
+    "difficulty": "easy",
+    "question": "Triết học Mác ra đời vào thời gian nào?",
+    "options": [
+      "Những năm 30 của thế kỷ XIX",
+      "Những năm 40 của thế kỷ XIX",
+      "Những năm 50 của thế kỷ XIX",
+      "Những năm 20 của thế kỷ XIX"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Slide mục 1.2 ghi rõ triết học Mác ra đời vào những năm 40 của thế kỷ XIX.",
+    "source": {
+      "pdfPage": 18,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 1.pdf",
+      "filePage": 18
+    }
+  },
+  {
+    "id": "SL-triethoc-205",
+    "subject": "triethoc",
+    "chapter": 1,
+    "topic": "Triết học Mác – Lênin",
+    "difficulty": "easy",
+    "question": "Triết học Mác – Lênin do ai sáng lập và phát triển?",
+    "options": [
+      "C. Mác, Ph. Ăngghen, V.I. Lênin",
+      "Ph. Ăngghen",
+      "V.I. Lênin",
+      "C. Mác và Ph. Ăngghen"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Triết học Mác – Lênin do C. Mác và Ph. Ăngghen sáng lập, được V.I. Lênin bảo vệ và phát triển.",
+    "source": {
+      "pdfPage": 20,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 1.pdf",
+      "filePage": 20
+    }
+  },
+  {
+    "id": "SL-triethoc-206",
+    "subject": "triethoc",
+    "chapter": 1,
+    "topic": "Điều kiện kinh tế – xã hội",
+    "difficulty": "medium",
+    "question": "Triết học Mác ra đời trong điều kiện kinh tế – xã hội nào?",
+    "options": [
+      "Phương thức sản xuất tư bản chủ nghĩa đã trở thành phương thức sản xuất thống trị",
+      "Tất cả đều đúng",
+      "Chủ nghĩa tư bản đã trở thành chủ nghĩa đế quốc",
+      "Phương thức sản xuất tư bản chủ nghĩa mới xuất hiện"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Slide nêu điều kiện kinh tế – xã hội là sự củng cố và phát triển của phương thức sản xuất TBCN trong Cách mạng công nghiệp.",
+    "source": {
+      "pdfPage": 18,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 1.pdf",
+      "filePage": 18
+    }
+  },
+  {
+    "id": "SL-triethoc-207",
+    "subject": "triethoc",
+    "chapter": 1,
+    "topic": "Nguồn gốc lý luận",
+    "difficulty": "easy",
+    "question": "Đâu là nguồn gốc lý luận của chủ nghĩa Mác?",
+    "options": [
+      "Kinh tế chính trị cổ điển Anh",
+      "Kinh tế chính trị cổ điển Đức",
+      "Chủ nghĩa duy vật tự phát thời kỳ cổ đại",
+      "Khoa học tự nhiên thế kỷ XVII – XVIII"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Ba nguồn gốc lý luận của chủ nghĩa Mác gồm triết học cổ điển Đức, kinh tế chính trị cổ điển Anh và CNXH không tưởng Pháp – Anh.",
+    "source": {
+      "pdfPage": 18,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 1.pdf",
+      "filePage": 18
+    }
+  },
+  {
+    "id": "SL-triethoc-208",
+    "subject": "triethoc",
+    "chapter": 1,
+    "topic": "Tiền đề khoa học tự nhiên",
+    "difficulty": "hard",
+    "question": "Những phát minh của khoa học tự nhiên nửa đầu thế kỷ XIX đã cung cấp cơ sở tri thức khoa học cho sự phát triển cái gì?",
+    "options": [
+      "Phát triển phép biện chứng tự phát",
+      "Phát triển tư duy biện chứng thoát khỏi tính tự phát thời kỳ cổ đại và thoát khỏi cái vỏ thần bí của phép biện chứng duy tâm",
+      "Phát triển tính thần bí của phép biện chứng duy tâm",
+      "Phát triển phương pháp tư duy siêu hình"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ba phát minh khoa học tự nhiên nửa đầu thế kỷ XIX tạo cơ sở khoa học cho tư duy biện chứng duy vật thoát khỏi tính tự phát và vỏ duy tâm.",
+    "source": {
+      "pdfPage": 18,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 1.pdf",
+      "filePage": 18
+    }
+  },
+  {
+    "id": "SL-triethoc-209",
+    "subject": "triethoc",
+    "chapter": 1,
+    "topic": "Tất yếu lịch sử",
+    "difficulty": "medium",
+    "question": "Khẳng định nào sau đây là đúng?",
+    "options": [
+      "Triết học Mác ra đời hoàn toàn ngẫu nhiên",
+      "Triết học Mác ra đời thực hiện mục đích đã được định trước",
+      "Triết học Mác ra đời do thiên tài của Mác và Ăngghen",
+      "Triết học Mác ra đời vào giữa thế kỷ XIX là một tất yếu lịch sử"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Hội tụ đủ điều kiện kinh tế – xã hội, tiền đề lý luận và khoa học tự nhiên làm cho sự ra đời của triết học Mác là tất yếu lịch sử.",
+    "source": {
+      "pdfPage": 18,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 1.pdf",
+      "filePage": 18
+    }
+  },
+  {
+    "id": "SL-triethoc-210",
+    "subject": "triethoc",
+    "chapter": 1,
+    "topic": "Tiểu sử C. Mác",
+    "difficulty": "easy",
+    "question": "Cho biết năm sinh, năm mất và nơi sinh của Mác?",
+    "options": [
+      "1817 – 1883, ở thành phố Tơ-re-vơ, tỉnh Ranh",
+      "1818 – 1883, ở thành phố Tơ-re-vơ, tỉnh Ranh",
+      "1818 – 1883, ở Béc-linh",
+      "1818 – 1884, ở thành phố Tơ-re-vơ, tỉnh Ranh"
+    ],
+    "correctAnswer": 1,
+    "explanation": "C. Mác (1818–1883) sinh tại thành phố Tơ-re-vơ (Trier), tỉnh Ranh, nước Đức.",
+    "source": {
+      "pdfPage": 19,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 1.pdf",
+      "filePage": 19
+    }
+  },
+  {
+    "id": "SL-triethoc-211",
+    "subject": "triethoc",
+    "chapter": 1,
+    "topic": "Tiểu sử Ph. Ăngghen",
+    "difficulty": "easy",
+    "question": "Ph. Ăngghen sinh năm nào, ở đâu và mất năm nào?",
+    "options": [
+      "1819 – 1895, ở thành phố Bác-men",
+      "1820 – 1895, ở thành phố Bác-men",
+      "1820 – 1895, ở thành Béc-linh",
+      "1821 – 1895, ở thành phố Bác-men"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Slide ghi niên đại Ph. Ăngghen (1820–1895); ông sinh tại thành phố Bác-men (Barmen), Đức.",
+    "source": {
+      "pdfPage": 9,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 1.pdf",
+      "filePage": 9
+    }
+  },
+  {
+    "id": "SL-triethoc-212",
+    "subject": "triethoc",
+    "chapter": 1,
+    "topic": "Tác phẩm kinh điển",
+    "difficulty": "medium",
+    "question": "Tác phẩm nào của Mác và Ăngghen đánh dấu sự hoàn thành về cơ bản triết học Mác nói riêng và chủ nghĩa Mác nói chung?",
+    "options": [
+      "Hệ tư tưởng Đức",
+      "Sự khốn cùng của triết học",
+      "Luận cương về Phoiơbắc",
+      "Tuyên ngôn của Đảng Cộng sản"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Tuyên ngôn của Đảng Cộng sản (1848) đánh dấu sự hoàn thành về cơ bản chủ nghĩa Mác với cả ba bộ phận cấu thành.",
+    "source": {
+      "pdfPage": 20,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 1.pdf",
+      "filePage": 20
+    }
+  },
+  {
+    "id": "SL-triethoc-213",
+    "subject": "triethoc",
+    "chapter": 1,
+    "topic": "Tác phẩm kinh điển",
+    "difficulty": "medium",
+    "question": "Tác phẩm “Chống Đuyrinh” là của tác giả nào và viết vào năm nào?",
+    "options": [
+      "C. Mác, vào 1876 – 1878",
+      "Ph. Ăngghen, vào 1877 – 1878",
+      "C. Mác và Ph. Ăngghen, vào 1877 – 1878",
+      "Ph. Ăngghen, vào 1876 – 1878"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Tác phẩm Chống Đuyrinh do Ph. Ăngghen viết trong giai đoạn 1876–1878.",
+    "source": {
+      "pdfPage": 20,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 1.pdf",
+      "filePage": 20
+    }
+  },
+  {
+    "id": "SL-triethoc-214",
+    "subject": "triethoc",
+    "chapter": 1,
+    "topic": "Bước chuyển cách mạng",
+    "difficulty": "medium",
+    "question": "Thực chất bước chuyển cách mạng trong triết học do Mác và Ăngghen thực hiện là nội dung nào sau đây?",
+    "options": [
+      "Phê phán chủ nghĩa duy vật siêu hình của Phoiơbắc",
+      "Thống nhất giữa triết học của Hêghen và triết học của Phoiơbắc",
+      "Phê phán triết học duy tâm của Hêghen",
+      "Thống nhất giữa thế giới quan duy vật và phép biện chứng trong một hệ thống triết học"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Mác và Ăngghen thống nhất hữu cơ thế giới quan duy vật với phép biện chứng, sáng lập chủ nghĩa duy vật biện chứng.",
+    "source": {
+      "pdfPage": 13,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 1.pdf",
+      "filePage": 13
+    }
+  },
+  {
+    "id": "SL-triethoc-215",
+    "subject": "triethoc",
+    "chapter": 1,
+    "topic": "Giai đoạn V.I. Lênin",
+    "difficulty": "medium",
+    "question": "Tác phẩm “Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán” là của tác giả nào và được xuất bản năm nào?",
+    "options": [
+      "Tác giả V.I. Lênin, xuất bản 1909",
+      "Tác giả Ph. Ăngghen, xuất bản 1910",
+      "Tác giả Plêkhanốp, xuất bản 1909",
+      "Tác giả V.I. Lênin, xuất bản 1908"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Tác phẩm Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán do V.I. Lênin viết và xuất bản năm 1909.",
+    "source": {
+      "pdfPage": 20,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 1.pdf",
+      "filePage": 20
+    }
+  },
+  {
+    "id": "SL-triethoc-216",
+    "subject": "triethoc",
+    "chapter": 1,
+    "topic": "Giai đoạn V.I. Lênin",
+    "difficulty": "easy",
+    "question": "Tác phẩm “Bút ký triết học” là của tác giả nào?",
+    "options": [
+      "Ph. Ăngghen",
+      "Hêghen",
+      "C. Mác",
+      "V.I. Lênin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Bút ký triết học là tác phẩm quan trọng của V.I. Lênin trong giai đoạn phát triển triết học Mác (1895–1924).",
+    "source": {
+      "pdfPage": 20,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 1.pdf",
+      "filePage": 20
+    }
+  },
+  {
+    "id": "SL-triethoc-217",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Tính thống nhất vật chất",
+    "difficulty": "medium",
+    "question": "Đâu không phải là câu trả lời của chủ nghĩa duy vật biện chứng về tính thống nhất vật chất của thế giới?",
+    "options": [
+      "Mọi bộ phận của thế giới vật chất đều liên hệ chuyển hoá lẫn nhau",
+      "Chỉ có một thế giới duy nhất là thế giới vật chất",
+      "Thế giới vật chất bao gồm những bộ phận riêng biệt nhau",
+      "Thế giới vật chất tồn tại khách quan, vĩnh viễn, vô hạn, vô tận, không do ai sinh ra và không mất đi"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Chủ nghĩa duy vật biện chứng khẳng định thế giới vật chất thống nhất, mọi bộ phận đều liên hệ và chuyển hóa lẫn nhau, không tách rời riêng biệt.",
+    "source": {
+      "pdfPage": 28,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P1.pdf",
+      "filePage": 7
+    }
+  },
+  {
+    "id": "SL-triethoc-218",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "CNDV cổ đại",
+    "difficulty": "easy",
+    "question": "Nhà triết học nào cho nước là thực thể đầu tiên của thế giới và quan điểm đó thuộc lập trường triết học nào?",
+    "options": [
+      "Điđrô - Chủ nghĩa duy vật biện chứng",
+      "Béc-cơ-li - chủ nghĩa duy tâm chủ quan",
+      "Pla-tôn - chủ nghĩa duy tâm khách quan",
+      "Talét - chủ nghĩa duy vật tự phát"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Talét thuộc phái duy vật tự phát cổ đại, coi nước là thực thể đầu tiên của thế giới.",
+    "source": {
+      "pdfPage": 24,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P1.pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-triethoc-219",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "CNDV cổ đại",
+    "difficulty": "easy",
+    "question": "Nhà triết học nào coi lửa là thực thể đầu tiên của thế giới và đó là lập trường triết học nào?",
+    "options": [
+      "Ana-ximen - chủ nghĩa duy vật tự phát",
+      "Hê-ra-clít - chủ nghĩa duy tâm khách quan",
+      "Hê-ra-clít - chủ nghĩa duy vật tự phát",
+      "Đê-mô-crít - chủ nghĩa duy vật tự phát"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Hê-ra-clít thuộc chủ nghĩa duy vật tự phát cổ đại, coi lửa là thực thể đầu tiên của thế giới.",
+    "source": {
+      "pdfPage": 24,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P1.pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-triethoc-220",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Quan niệm về vật chất",
+    "difficulty": "medium",
+    "question": "Đồng nhất vật chất nói chung với một vật thể hữu hình cảm tính đang tồn tại trong thế giới bên ngoài là quan điểm của trường phái triết học nào?",
+    "options": [
+      "Chủ nghĩa duy vật siêu hình thế kỷ XVII – XVIII",
+      "Chủ nghĩa duy vật biện chứng",
+      "Chủ nghĩa duy vật tự phát",
+      "Chủ nghĩa duy tâm"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Chủ nghĩa duy vật tự phát cổ đại thường đồng nhất vật chất nói chung với một dạng vật thể hữu hình cảm tính cụ thể.",
+    "source": {
+      "pdfPage": 25,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P1.pdf",
+      "filePage": 4
+    }
+  },
+  {
+    "id": "SL-triethoc-221",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Vật chất và khối lượng",
+    "difficulty": "medium",
+    "question": "Đồng nhất vật chất với khối lượng đó là quan niệm về vật chất của ai và ở thời nào?",
+    "options": [
+      "Các nhà khoa học tự nhiên thế kỷ XVII – XVIII",
+      "Các nhà triết học thời kỳ Phục hưng",
+      "Các nhà triết học duy vật thời kỳ cổ đại",
+      "Các nhà triết học duy vật biện chứng thời kỳ cổ đại"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Các nhà khoa học tự nhiên thế kỷ XVII–XVIII đồng nhất vật chất với khối lượng, quan niệm này sau đó bị thí nghiệm năm 1901 của Kaufman bác bỏ.",
+    "source": {
+      "pdfPage": 26,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P1.pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-triethoc-222",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Định nghĩa vật chất",
+    "difficulty": "easy",
+    "question": "Định nghĩa về vật chất của Lênin được nêu trong tác phẩm nào?",
+    "options": [
+      "Biện chứng của tự nhiên",
+      "Bút ký triết học",
+      "Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán",
+      "Nhà nước và cách mạng"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Định nghĩa kinh điển về vật chất của V.I. Lênin được nêu trong tác phẩm Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán.",
+    "source": {
+      "pdfPage": 27,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P1.pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-triethoc-223",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Chủ nghĩa duy tâm",
+    "difficulty": "medium",
+    "question": "Quan điểm sau đây thuộc trường phái triết học nào: Cái gì cảm giác được là vật chất?",
+    "options": [
+      "Chủ nghĩa duy tâm khách quan",
+      "Chủ nghĩa duy vật siêu hình",
+      "Chủ nghĩa duy tâm chủ quan",
+      "Chủ nghĩa duy vật biện chứng"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Đồng nhất vật chất với cái cảm giác được (lệ thuộc vào cảm giác chủ quan) là lập trường của chủ nghĩa duy tâm chủ quan.",
+    "source": {
+      "pdfPage": 27,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P1.pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-triethoc-224",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Định nghĩa vật chất",
+    "difficulty": "medium",
+    "question": "Về định nghĩa vật chất của V.I. Lênin, khẳng định nào sau đây là đúng?",
+    "options": [
+      "Tất cả đều đúng",
+      "Định nghĩa về vật chất của Lênin đồng nhất vật chất nói chung với một dạng cụ thể của vật chất",
+      "Định nghĩa về vật chất của Lênin thừa nhận vật chất tồn tại khách quan ngoài ý thức con người, thông qua các dạng cụ thể",
+      "Định nghĩa về vật chất của Lênin thừa nhận vật chất nói chung tồn tại vĩnh viễn, tách rời các dạng cụ thể của vật chất"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Slide nhấn mạnh vật chất tồn tại khách quan ngoài ý thức con người và biểu hiện thông qua các dạng vật thể cụ thể.",
+    "source": {
+      "pdfPage": 28,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P1.pdf",
+      "filePage": 7
+    }
+  },
+  {
+    "id": "SL-triethoc-225",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Quan niệm về ý thức",
+    "difficulty": "hard",
+    "question": "Đồng nhất ý thức với phản ánh vật lý, đó là quan điểm của trường phái triết học nào?",
+    "options": [
+      "Chủ nghĩa duy tâm khách quan",
+      "Chủ nghĩa duy vật biện chứng",
+      "Chủ nghĩa duy tâm chủ quan",
+      "Chủ nghĩa duy vật siêu hình trước Mác"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Chủ nghĩa duy vật siêu hình trước Mác đồng nhất ý thức với phản ánh vật lý giản đơn.",
+    "source": {
+      "pdfPage": 35,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P1.pdf",
+      "filePage": 14
+    }
+  },
+  {
+    "id": "SL-triethoc-226",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Nguồn gốc tự nhiên của ý thức",
+    "difficulty": "hard",
+    "question": "Đâu là quan niệm của chủ nghĩa duy vật biện chứng về nguồn gốc tự nhiên của ý thức?",
+    "options": [
+      "Ý thức không đồng nhất với quá trình sinh lý của não người",
+      "Ý thức tồn tại trên cơ sở quá trình sinh lý của não người",
+      "Ý thức tồn tại trên cơ sở quá trình sinh lý của não người và không đồng nhất với quá trình đó",
+      "Ý thức đồng nhất với quá trình sinh lý của não người"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ý thức tồn tại trên cơ sở hoạt động sinh lý thần kinh của bộ não người nhưng không đồng nhất với quá trình sinh lý đó.",
+    "source": {
+      "pdfPage": 37,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P1.pdf",
+      "filePage": 16
+    }
+  },
+  {
+    "id": "SL-triethoc-227",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Nguồn gốc ý thức",
+    "difficulty": "medium",
+    "question": "Điều khẳng định nào sau đây là sai?",
+    "options": [
+      "Chủ nghĩa duy vật biện chứng cho rằng động vật bậc cao cũng có ý thức",
+      "Chủ nghĩa duy vật biện chứng cho rằng chỉ có con người mới có ý thức",
+      "Chủ nghĩa duy vật đều cho ý thức là sự phản ánh hiện thực khách quan vào óc con người",
+      "Chủ nghĩa duy vật biện chứng cho rằng động vật bậc cao chưa có ý thức"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Chủ nghĩa duy vật biện chứng khẳng định chỉ con người mới có ý thức; động vật bậc cao mới đạt tới phản ánh tâm lý động vật.",
+    "source": {
+      "pdfPage": 37,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P1.pdf",
+      "filePage": 16
+    }
+  },
+  {
+    "id": "SL-triethoc-228",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Các hình thức phản ánh",
+    "difficulty": "medium",
+    "question": "Hình thức phản ánh đặc trưng của thế giới thực vật và động vật chưa có hệ thần kinh là gì?",
+    "options": [
+      "Tính kích thích",
+      "Tính cảm ứng",
+      "Phản ánh vật lý, hoá học",
+      "Tâm lý động vật"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Ở thực vật và động vật chưa có hệ thần kinh, hình thức phản ánh sinh học đặc trưng là tính kích thích.",
+    "source": {
+      "pdfPage": 35,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P1.pdf",
+      "filePage": 14
+    }
+  },
+  {
+    "id": "SL-triethoc-229",
+    "subject": "triethoc",
+    "chapter": 2,
+    "topic": "Các hình thức phản ánh",
+    "difficulty": "medium",
+    "question": "Hình thức phản ánh đặc trưng của động vật có hệ thần kinh là gì?",
+    "options": [
+      "Tính cảm ứng",
+      "Các phản xạ",
+      "Tính kích thích",
+      "Tâm lý động vật"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ở động vật đã có hệ thần kinh, hình thức phản ánh đặc trưng là các phản xạ.",
+    "source": {
+      "pdfPage": 35,
+      "printedPage": null,
+      "file": "TRIET - CHUONG 2_P1.pdf",
+      "filePage": 14
+    }
   }
 ]

@@ -4398,5 +4398,1237 @@
       "file": "Chuong I.pdf",
       "filePage": 7
     }
+  },
+  {
+    "id": "SL-ktct-201",
+    "subject": "ktct",
+    "chapter": 1,
+    "topic": "Lịch sử học thuyết",
+    "difficulty": "easy",
+    "question": "Kinh tế chính trị Mác - Lênin đã kế thừa và phát triển trực tiếp những thành tựu của:",
+    "options": [
+      "Chủ nghĩa trọng nông",
+      "Kinh tế chính trị cổ điển Anh",
+      "Kinh tế chính trị tầm thường",
+      "Chủ nghĩa trọng thương"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Slide chương I nêu KTCT Mác – Lênin kế thừa và phát triển trực tiếp những thành tựu khoa học của KTCT cổ điển Anh.",
+    "source": {
+      "pdfPage": 3,
+      "printedPage": null,
+      "file": "Chuong I.pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-ktct-202",
+    "subject": "ktct",
+    "chapter": 1,
+    "topic": "Đối tượng nghiên cứu",
+    "difficulty": "medium",
+    "question": "Đối tượng nghiên cứu của kinh tế chính trị Mác - Lênin là gì?",
+    "options": [
+      "Sản xuất của cải vật chất",
+      "Quan hệ sản xuất trong mối quan hệ tác động qua lại với lực lượng sản xuất và kiến trúc thượng tầng tương ứng",
+      "Quan hệ xã hội giữa người với người",
+      "Quá trình sản xuất, phân phối, trao đổi và tiêu dùng"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Slide chương I xác định đối tượng nghiên cứu là các quan hệ xã hội của sản xuất và trao đổi đặt trong mối liên hệ với LLSX và KTTT tương ứng.",
+    "source": {
+      "pdfPage": 7,
+      "printedPage": null,
+      "file": "Chuong I.pdf",
+      "filePage": 7
+    }
+  },
+  {
+    "id": "SL-ktct-203",
+    "subject": "ktct",
+    "chapter": 1,
+    "topic": "KTCT cổ điển Anh",
+    "difficulty": "medium",
+    "question": "Ai là người được coi là nhà kinh tế thời kỳ công trường thủ công?",
+    "options": [
+      "D. Ricardo",
+      "W. Petty",
+      "A. Smith",
+      "R.T.Mathus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A. Smith là nhà kinh tế tiêu biểu của thời kỳ công trường thủ công thuộc dòng KTCT cổ điển Anh.",
+    "source": {
+      "pdfPage": 3,
+      "printedPage": null,
+      "file": "Chuong I.pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-ktct-204",
+    "subject": "ktct",
+    "chapter": 1,
+    "topic": "KTCT cổ điển Anh",
+    "difficulty": "medium",
+    "question": "Ai là người được coi là sáng lập ra kinh tế chính trị tư sản cổ điển?",
+    "options": [
+      "D. Ricardo",
+      "Smith",
+      "R.T.Mathus",
+      "W. Petty"
+    ],
+    "correctAnswer": 3,
+    "explanation": "W. Petty được C. Mác đánh giá là người sáng lập ra kinh tế chính trị tư sản cổ điển Anh.",
+    "source": {
+      "pdfPage": 3,
+      "printedPage": null,
+      "file": "Chuong I.pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-ktct-205",
+    "subject": "ktct",
+    "chapter": 1,
+    "topic": "Học thuyết giá trị thặng dư",
+    "difficulty": "easy",
+    "question": "Học thuyết kinh tế nào của C. Mác được coi là hòn đá tảng trong toàn bộ hệ thống lý luận kinh tế chính trị Mác - Lênin?",
+    "options": [
+      "Học thuyết giá trị",
+      "Học thuyết tái sản xuất tư bản xã hội",
+      "Học thuyết giá trị thặng dư",
+      "Học thuyết tích lũy tư sản"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Học thuyết giá trị thặng dư được coi là hòn đá tảng trong toàn bộ hệ thống lý luận KTCT Mác – Lênin.",
+    "source": {
+      "pdfPage": 4,
+      "printedPage": null,
+      "file": "Chuong I.pdf",
+      "filePage": 4
+    }
+  },
+  {
+    "id": "SL-ktct-206",
+    "subject": "ktct",
+    "chapter": 1,
+    "topic": "Sản xuất vật chất",
+    "difficulty": "easy",
+    "question": "Hoạt động nào của con người được coi là cơ bản nhất và là cơ sở của đời sống xã hội?",
+    "options": [
+      "Hoạt động khoa học",
+      "Hoạt động giáo dục, đào tạo",
+      "Hoạt động sản xuất của cải vật chất",
+      "Hoạt động chính trị - xã hội"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Sản xuất của cải vật chất là hoạt động cơ bản nhất, tạo cơ sở cho sự tồn tại và phát triển của đời sống xã hội.",
+    "source": {
+      "pdfPage": 6,
+      "printedPage": null,
+      "file": "Chuong I.pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-ktct-207",
+    "subject": "ktct",
+    "chapter": 1,
+    "topic": "Phương thức sản xuất",
+    "difficulty": "easy",
+    "question": "Phương thức sản xuất là sự thống nhất của:",
+    "options": [
+      "Cơ cấu kinh tế và kết cấu giai cấp xã hội",
+      "Tồn tại xã hội và ý thức xã hội",
+      "Cơ sở hạ tầng và kiến trúc thượng tầng",
+      "Lực lượng sản xuất và quan hệ sản xuất"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Phương thức sản xuất là sự thống nhất biện chứng giữa lực lượng sản xuất và quan hệ sản xuất.",
+    "source": {
+      "pdfPage": 7,
+      "printedPage": null,
+      "file": "Chuong I.pdf",
+      "filePage": 7
+    }
+  },
+  {
+    "id": "SL-ktct-208",
+    "subject": "ktct",
+    "chapter": 1,
+    "topic": "Quan hệ sản xuất",
+    "difficulty": "easy",
+    "question": "Quan hệ nào giữ vai trò quyết định trong quan hệ sản xuất?",
+    "options": [
+      "Quan hệ phân phối sản phẩm",
+      "Quan hệ sở hữu về tư liệu sản xuất",
+      "Quan hệ tổ chức quản lý",
+      "Không quan hệ nào quyết định"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Trong ba mặt của quan hệ sản xuất, quan hệ sở hữu về tư liệu sản xuất giữ vai trò quyết định.",
+    "source": {
+      "pdfPage": 7,
+      "printedPage": null,
+      "file": "Chuong I.pdf",
+      "filePage": 7
+    }
+  },
+  {
+    "id": "SL-ktct-209",
+    "subject": "ktct",
+    "chapter": 1,
+    "topic": "Lực lượng sản xuất",
+    "difficulty": "easy",
+    "question": "Trong thời đại ngày nay, lực lượng sản xuất bao gồm các yếu tố nào?",
+    "options": [
+      "Người lao động",
+      "Tư liệu sản xuất",
+      "Tất cả đều đúng",
+      "Khoa học công nghệ"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Trong thời đại ngày nay, lực lượng sản xuất gồm người lao động, tư liệu sản xuất và khoa học công nghệ trở thành lực lượng sản xuất trực tiếp.",
+    "source": {
+      "pdfPage": 7,
+      "printedPage": null,
+      "file": "Chuong I.pdf",
+      "filePage": 7
+    }
+  },
+  {
+    "id": "SL-ktct-210",
+    "subject": "ktct",
+    "chapter": 2,
+    "topic": "Thuộc tính hàng hóa",
+    "difficulty": "medium",
+    "question": "Vì sao hàng hóa có hai thuộc tính là giá trị và giá trị sử dụng?",
+    "options": [
+      "Vì hàng hóa là sản phẩm lao động của con người",
+      "Vì có hai loại lao động là lao động trừu tượng và lao động cụ thể",
+      "Vì hàng hóa được trao đổi trên thị trường",
+      "Vì lao động sản xuất hàng hóa có tính chất hai mặt"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Slide chương II chỉ rõ hàng hóa có hai thuộc tính giá trị sử dụng và giá trị là do lao động sản xuất hàng hóa có tính hai mặt.",
+    "source": {
+      "pdfPage": 17,
+      "printedPage": null,
+      "file": "Chuong II.pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-ktct-211",
+    "subject": "ktct",
+    "chapter": 2,
+    "topic": "Quy luật giá trị",
+    "difficulty": "medium",
+    "question": "Chọn câu trả lời đúng. Qui luật giá trị có nội dung gì?",
+    "options": [
+      "Lưu thông hàng hóa phải dựa trên cung – cầu và dựa trên nguyên tắc ngang giá",
+      "Lưu thông hàng hóa phải dựa trên nguyên tắc ngang giá",
+      "Sản xuất và lưu thông hàng hóa phải dựa trên cơ sở hao phí lao động xã hội cần thiết, lưu thông hàng hóa phải dựa trên nguyên tắc ngang giá",
+      "Sản xuất và lưu thông hàng hóa phải dựa trên cơ sở hao phí lao động xã hội cần thiết"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Quy luật giá trị yêu cầu sản xuất và lưu thông hàng hóa dựa trên hao phí lao động xã hội cần thiết, trao đổi theo nguyên tắc ngang giá.",
+    "source": {
+      "pdfPage": 31,
+      "printedPage": null,
+      "file": "Chuong II.pdf",
+      "filePage": 20
+    }
+  },
+  {
+    "id": "SL-ktct-212",
+    "subject": "ktct",
+    "chapter": 2,
+    "topic": "Năng suất lao động",
+    "difficulty": "easy",
+    "question": "Khi năng suất lao động tăng lên, giá trị một đơn vị sản phẩm sẽ:",
+    "options": [
+      "Giảm",
+      "Tăng",
+      "Tất cả đều đúng",
+      "Không đổi"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Lượng giá trị một đơn vị hàng hóa tỷ lệ nghịch với năng suất lao động nên năng suất tăng làm giá trị một đơn vị sản phẩm giảm.",
+    "source": {
+      "pdfPage": 16,
+      "printedPage": null,
+      "file": "Chuong II.pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-ktct-213",
+    "subject": "ktct",
+    "chapter": 3,
+    "topic": "Tỷ suất giá trị thặng dư",
+    "difficulty": "easy",
+    "question": "Tỷ suất giá trị thặng dư phản ánh điều gì?",
+    "options": [
+      "Hiệu quả kinh tế",
+      "Chỉ cho nhà tư bản biết nơi đầu tư có lợi",
+      "Hiệu quả của tư bản",
+      "Trình độ bóc lột của nhà tư bản đối với công nhân làm thuê"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Tỷ suất giá trị thặng dư (m′ = m/v × 100%) phản ánh trình độ bóc lột của nhà tư bản đối với công nhân làm thuê.",
+    "source": {
+      "pdfPage": 51,
+      "printedPage": null,
+      "file": "Chuong III.pdf",
+      "filePage": 13
+    }
+  },
+  {
+    "id": "SL-ktct-214",
+    "subject": "ktct",
+    "chapter": 3,
+    "topic": "Phương pháp sản xuất m",
+    "difficulty": "medium",
+    "question": "Cơ sở chung của giá trị thặng dư tương đối và giá trị thặng dư siêu ngạch:",
+    "options": [
+      "Giảm giá trị sức lao động",
+      "Tăng năng suất lao động xã hội",
+      "Tăng năng suất lao động cá biệt",
+      "Tăng năng suất lao động"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Cả giá trị thặng dư tương đối và giá trị thặng dư siêu ngạch đều dựa trên cơ sở chung là tăng năng suất lao động.",
+    "source": {
+      "pdfPage": 55,
+      "printedPage": null,
+      "file": "Chuong III.pdf",
+      "filePage": 17
+    }
+  },
+  {
+    "id": "SL-ktct-215",
+    "subject": "ktct",
+    "chapter": 3,
+    "topic": "Tỷ suất lợi nhuận",
+    "difficulty": "medium",
+    "question": "Nhân tố nào dưới đây không ảnh hưởng đến tỷ suất lợi nhuận?",
+    "options": [
+      "Tỷ suất giá trị thặng dư",
+      "Cấu tạo hữu cơ của tư bản",
+      "Cạnh tranh",
+      "Tốc độ chu chuyển của tư bản"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Slide liệt kê 4 nhân tố ảnh hưởng đến tỷ suất lợi nhuận là m′, cấu tạo hữu cơ c/v, tốc độ chu chuyển và tiết kiệm tư bản bất biến (không gồm cạnh tranh).",
+    "source": {
+      "pdfPage": 63,
+      "printedPage": null,
+      "file": "Chuong III.pdf",
+      "filePage": 25
+    }
+  },
+  {
+    "id": "SL-ktct-216",
+    "subject": "ktct",
+    "chapter": 3,
+    "topic": "Cạnh tranh nội bộ ngành",
+    "difficulty": "medium",
+    "question": "Kết quả cạnh tranh trong nội bộ ngành:",
+    "options": [
+      "Hình thành giá cả sản xuất",
+      "Hình thành giá trị thị trường",
+      "Hình thành lợi nhuận bình quân",
+      "Hình thành tỷ suất lợi nhuận bình quân"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cạnh tranh trong nội bộ ngành hình thành giá trị thị trường, còn cạnh tranh giữa các ngành hình thành tỷ suất lợi nhuận bình quân.",
+    "source": {
+      "pdfPage": 64,
+      "printedPage": null,
+      "file": "Chuong III.pdf",
+      "filePage": 26
+    }
+  },
+  {
+    "id": "SL-ktct-217",
+    "subject": "ktct",
+    "chapter": 3,
+    "topic": "Lợi nhuận thương nghiệp",
+    "difficulty": "medium",
+    "question": "Sự phân chia giá trị thặng dư giữa tư bản công nghiệp và tư bản thương nghiệp dựa vào đâu?",
+    "options": [
+      "Khối lượng giá trị thặng dư",
+      "Tỷ suất lợi nhuận",
+      "Tỷ suất giá trị thặng dư",
+      "Tỷ suất lợi nhuận bình quân"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Sự phân chia giá trị thặng dư giữa tư bản công nghiệp và tư bản thương nghiệp được thực hiện dựa trên tỷ suất lợi nhuận bình quân.",
+    "source": {
+      "pdfPage": 67,
+      "printedPage": null,
+      "file": "Chuong III.pdf",
+      "filePage": 29
+    }
+  },
+  {
+    "id": "SL-ktct-218",
+    "subject": "ktct",
+    "chapter": 3,
+    "topic": "Khối lượng giá trị thặng dư",
+    "difficulty": "easy",
+    "question": "Khối lượng giá trị thặng dư phản ánh điều gì?",
+    "options": [
+      "Quy mô bóc lột của tư bản đối với lao động làm thuê",
+      "Chỉ cho nhà tư bản biết nơi đầu tư có lợi",
+      "Hiệu quả của tư bản",
+      "Trình độ bóc lột của nhà tư bản đối với công nhân làm thuê"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Khối lượng giá trị thặng dư (M = m′ × V) phản ánh quy mô bóc lột của tư bản đối với lao động làm thuê.",
+    "source": {
+      "pdfPage": 53,
+      "printedPage": null,
+      "file": "Chuong III.pdf",
+      "filePage": 15
+    }
+  },
+  {
+    "id": "SL-ktct-219",
+    "subject": "ktct",
+    "chapter": 3,
+    "topic": "Giá trị thặng dư siêu ngạch",
+    "difficulty": "medium",
+    "question": "Hãy cho biết biện pháp cơ bản để có giá trị thặng dư siêu ngạch?",
+    "options": [
+      "Tăng cường độ lao động.",
+      "Tăng năng suất lao động cá biệt cao hơn năng suất lao động xã hội.",
+      "Vừa kéo dài ngày lao động vừa tăng năng suất lao động cá biệt.",
+      "Tăng năng suất lao động xã hội."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Giá trị thặng dư siêu ngạch thu được nhờ tăng năng suất lao động cá biệt cao hơn năng suất lao động xã hội.",
+    "source": {
+      "pdfPage": 55,
+      "printedPage": null,
+      "file": "Chuong III.pdf",
+      "filePage": 17
+    }
+  },
+  {
+    "id": "SL-ktct-220",
+    "subject": "ktct",
+    "chapter": 3,
+    "topic": "Mâu thuẫn cơ bản CNTB",
+    "difficulty": "medium",
+    "question": "Biểu hiện về mặt xã hội của mâu thuẫn giữa tính chất xã hội hóa của lực lượng sản xuất với quan hệ chiếm hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất trong xã hội tư bản là gì?",
+    "options": [
+      "Mâu thuẫn giữa giai cấp công nhân và giai cấp tư sản",
+      "Mâu thuẫn giữa các nhà nước tư bản với nhau",
+      "Mâu thuẫn giữa các nhà tư bản độc quyền",
+      "Mâu thuẫn giữa giai cấp tư sản với giai cấp nông dân"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Mâu thuẫn giữa LLSX xã hội hóa cao và chiếm hữu tư nhân TBCN biểu hiện về mặt xã hội là mâu thuẫn giữa giai cấp công nhân và giai cấp tư sản.",
+    "source": {
+      "pdfPage": 58,
+      "printedPage": null,
+      "file": "Chuong III.pdf",
+      "filePage": 20
+    }
+  },
+  {
+    "id": "SL-ktct-221",
+    "subject": "ktct",
+    "chapter": 4,
+    "topic": "CNTB độc quyền",
+    "difficulty": "easy",
+    "question": "CNTB độc quyền là?",
+    "options": [
+      "Một giai đoạn phát triển của PTSX TBCN",
+      "Một hình thức kinh tế xã hội",
+      "Một phương thức sản xuất mới",
+      "Một nấc thang phát triển của LLSX"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Chủ nghĩa tư bản độc quyền là một giai đoạn phát triển mới của phương thức sản xuất tư bản chủ nghĩa.",
+    "source": {
+      "pdfPage": 71,
+      "printedPage": null,
+      "file": "Chuong IV.pdf",
+      "filePage": 1
+    }
+  },
+  {
+    "id": "SL-ktct-222",
+    "subject": "ktct",
+    "chapter": 4,
+    "topic": "Xuất khẩu tư bản",
+    "difficulty": "medium",
+    "question": "Xuất khẩu tư bản là:",
+    "options": [
+      "Đầu tư trực tiếp ra nước ngoài và cho nước ngoài vay",
+      "Đầu tư trực tiếp ra nước ngoài",
+      "Cho nước ngoài vay",
+      "Mang hàng hóa ra nước ngoài để thực hiện giá trị"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Slide chương IV nêu xuất khẩu tư bản gồm hai hình thức chủ yếu là đầu tư trực tiếp và đầu tư gián tiếp (cho vay).",
+    "source": {
+      "pdfPage": 75,
+      "printedPage": null,
+      "file": "Chuong IV.pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-ktct-223",
+    "subject": "ktct",
+    "chapter": 4,
+    "topic": "Giai đoạn phát triển CNTB",
+    "difficulty": "easy",
+    "question": "Chủ nghĩa tư bản phát triển qua các giai đoạn nào?",
+    "options": [
+      "Chủ nghĩa đế quốc và chủ nghĩa kinh nghiệm",
+      "Chủ nghĩa tự do cạnh tranh và chủ nghĩa tư bản độc quyền",
+      "Chủ nghĩa tư bản độc quyền và chủ nghĩa đế quốc",
+      "Chủ nghĩa tư bản bất biến và chủ nghĩa tư bản khả biến"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Chủ nghĩa tư bản phát triển qua hai giai đoạn: chủ nghĩa tư bản tự do cạnh tranh và chủ nghĩa tư bản độc quyền.",
+    "source": {
+      "pdfPage": 71,
+      "printedPage": null,
+      "file": "Chuong IV.pdf",
+      "filePage": 1
+    }
+  },
+  {
+    "id": "SL-ktct-224",
+    "subject": "ktct",
+    "chapter": 4,
+    "topic": "CNTB độc quyền nhà nước",
+    "difficulty": "medium",
+    "question": "Cơ chế kinh tế của CNTB độc quyền nhà nước gồm:",
+    "options": [
+      "Cơ chế thị trường, độc quyền tư nhân và sự can thiệp của nhà nước",
+      "Cơ chế thị trường và sự điều tiết của nhà nước",
+      "Cơ chế thị trường và độc quyền tư nhân",
+      "Độc quyền tư nhân và sự điều tiết của nhà nước"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Cơ chế kinh tế của CNTB độc quyền nhà nước kết hợp cơ chế thị trường, độc quyền tư nhân và sự điều tiết của nhà nước tư sản.",
+    "source": {
+      "pdfPage": 80,
+      "printedPage": null,
+      "file": "Chuong IV.pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-ktct-225",
+    "subject": "ktct",
+    "chapter": 4,
+    "topic": "Quy luật thời tự do cạnh tranh",
+    "difficulty": "hard",
+    "question": "Trong giai đoạn CNTB tự do cạnh tranh quy luật giá trị thặng dư biểu hiện thành:",
+    "options": [
+      "Qui luật tỷ suất lợi nhuận bình quân",
+      "Qui luật giá cả sản xuất",
+      "Qui luật tỷ suất lợi nhuận độc quyền cao",
+      "Qui luật tích lũy tư bản"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Trong giai đoạn tự do cạnh tranh, quy luật giá trị thặng dư biểu hiện thành quy luật tỷ suất lợi nhuận bình quân.",
+    "source": {
+      "pdfPage": 73,
+      "printedPage": null,
+      "file": "Chuong IV.pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-ktct-226",
+    "subject": "ktct",
+    "chapter": 4,
+    "topic": "Quy luật thời độc quyền",
+    "difficulty": "medium",
+    "question": "Trong CNTB độc quyền, qui luật giá trị có hình thức biểu hiện là gì?",
+    "options": [
+      "Qui luật lợi nhuận độc quyền",
+      "Qui luật giá cả sản xuất",
+      "Qui luật lợi nhuận bình quân",
+      "Qui luật giá cả độc quyền"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Slide chương IV nêu trong CNTB độc quyền, quy luật giá trị biểu hiện thành quy luật giá cả độc quyền do tổ chức độc quyền áp đặt.",
+    "source": {
+      "pdfPage": 73,
+      "printedPage": null,
+      "file": "Chuong IV.pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-ktct-227",
+    "subject": "ktct",
+    "chapter": 4,
+    "topic": "Lịch sử CNTB độc quyền",
+    "difficulty": "easy",
+    "question": "CNTB độc quyền xuất hiện vào thời kỳ lịch sử nào?",
+    "options": [
+      "Cuối thế kỷ XIX đầu thế kỷ XX",
+      "Cuối thế kỷ XVII đến đầu thế kỷ XIX",
+      "Cuối thế kỷ XVIII đến đầu XIX",
+      "Từ sau chiến tranh thế giới thứ hai"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Chủ nghĩa tư bản độc quyền hình thành và phát triển vào cuối thế kỷ XIX, đầu thế kỷ XX.",
+    "source": {
+      "pdfPage": 71,
+      "printedPage": null,
+      "file": "Chuong IV.pdf",
+      "filePage": 1
+    }
+  },
+  {
+    "id": "SL-ktct-228",
+    "subject": "ktct",
+    "chapter": 5,
+    "topic": "Điều tiết vĩ mô",
+    "difficulty": "medium",
+    "question": "Hiện nay ở Việt Nam, nhà nước sử dụng các công cụ gì để điều tiết vĩ mô kinh tế thị trường?",
+    "options": [
+      "Hệ thống pháp luật",
+      "Lực lượng kinh tế của nhà nước, chính sách tài chính, tiền tệ, các công cụ điều tiết kinh tế đối ngoại",
+      "Kế hoạch hóa",
+      "Tất cả đều đúng"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Nhà nước điều tiết vĩ mô KTTT bằng hệ thống pháp luật, kế hoạch hóa, lực lượng kinh tế nhà nước và các chính sách tài chính, tiền tệ, đối ngoại.",
+    "source": {
+      "pdfPage": 86,
+      "printedPage": null,
+      "file": "Chuong V.pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-ktct-229",
+    "subject": "ktct",
+    "chapter": 5,
+    "topic": "Kinh tế đối ngoại",
+    "difficulty": "medium",
+    "question": "Các công cụ để nhà nước điều tiết hoạt động kinh tế đối ngoại là:",
+    "options": [
+      "Tỷ giá hối đoái, hạn ngạch",
+      "Đảm bảo tín dụng xuất khẩu, trợ cấp xuất khẩu",
+      "Tất cả đều đúng",
+      "Thuế xuất nhập khẩu"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Thuế xuất nhập khẩu, tín dụng và trợ cấp xuất khẩu, tỷ giá hối đoái và hạn ngạch đều là công cụ điều tiết kinh tế đối ngoại.",
+    "source": {
+      "pdfPage": 86,
+      "printedPage": null,
+      "file": "Chuong V.pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-ktct-230",
+    "subject": "ktct",
+    "chapter": 5,
+    "topic": "Quan hệ lợi ích kinh tế",
+    "difficulty": "medium",
+    "question": "Cơ cấu lợi ích trong thành phần kinh tế có vốn đầu tư nước ngoài là:",
+    "options": [
+      "Lợi ích của chủ đầu tư nước ngoài, lợi ích nhà nước, lợi ích người lao động",
+      "Lợi ích tập thể, lợi ích xã hội, lợi ích cá nhân",
+      "Lợi ích nhà nước, lợi ích tập thể, lợi ích cá nhân",
+      "Lợi ích doanh nghiệp, lợi ích xã hội, lợi ích cá nhân"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Trong thành phần kinh tế có vốn đầu tư nước ngoài tồn tại cơ cấu lợi ích gồm chủ đầu tư nước ngoài, nhà nước và người lao động.",
+    "source": {
+      "pdfPage": 93,
+      "printedPage": null,
+      "file": "Chuong V.pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-ktct-231",
+    "subject": "ktct",
+    "chapter": 5,
+    "topic": "Quan hệ phân phối",
+    "difficulty": "easy",
+    "question": "Quan hệ nào có vai trò quyết định đến phân phối?",
+    "options": [
+      "Quan hệ tổ chức quản lý",
+      "Tất cả đều đúng",
+      "Quan hệ sở hữu TLSX",
+      "Quan hệ xã hội, đạo đức"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Quan hệ sở hữu về tư liệu sản xuất giữ vai trò quyết định đối với quan hệ phân phối.",
+    "source": {
+      "pdfPage": 86,
+      "printedPage": null,
+      "file": "Chuong V.pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-ktct-232",
+    "subject": "ktct",
+    "chapter": 5,
+    "topic": "Nguyên tắc phân phối",
+    "difficulty": "medium",
+    "question": "Trong thời kỳ quá độ ở nước ta tồn tại nhiều nguyên tắc phân phối. Vì trong thời kỳ quá độ còn:",
+    "options": [
+      "Nhiều hình thức kinh doanh",
+      "Nhiều thành phần kinh tế",
+      "Tất cả đều đúng",
+      "Nhiều hình thức sở hữu TLSX"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Do tồn tại nhiều hình thức sở hữu, nhiều thành phần kinh tế và hình thức kinh doanh nên thời kỳ quá độ có nhiều nguyên tắc phân phối.",
+    "source": {
+      "pdfPage": 87,
+      "printedPage": null,
+      "file": "Chuong V.pdf",
+      "filePage": 4
+    }
+  },
+  {
+    "id": "SL-ktct-233",
+    "subject": "ktct",
+    "chapter": 5,
+    "topic": "Phân phối theo lao động",
+    "difficulty": "medium",
+    "question": "Phân phối theo lao động căn cứ vào số lượng, chất lượng lao động làm cơ sở. Chất lượng lao động biểu hiện ở đâu?",
+    "options": [
+      "Tất cả đều đúng",
+      "Cường độ lao động",
+      "Năng suất lao động",
+      "Thời gian lao động"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Trong phân phối theo lao động, chất lượng lao động được biểu hiện tập trung ở năng suất lao động.",
+    "source": {
+      "pdfPage": 87,
+      "printedPage": null,
+      "file": "Chuong V.pdf",
+      "filePage": 4
+    }
+  },
+  {
+    "id": "SL-ktct-234",
+    "subject": "ktct",
+    "chapter": 5,
+    "topic": "Mô hình kinh tế Việt Nam",
+    "difficulty": "easy",
+    "question": "Mô hình kinh tế trong thời kỳ quá độ ở nước ta là:",
+    "options": [
+      "Kinh tế nhiều thành phần có sự quản lý của nhà nước",
+      "Kinh tế nhiều thành phần theo định hướng XHCN",
+      "Kinh tế thị trường định hướng XHCN",
+      "Kinh tế thị trường có sự quản lý của nhà nước"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Slide chương V xác định mô hình kinh tế tổng quát trong thời kỳ quá độ ở Việt Nam là kinh tế thị trường định hướng XHCN.",
+    "source": {
+      "pdfPage": 84,
+      "printedPage": null,
+      "file": "Chuong V.pdf",
+      "filePage": 1
+    }
+  },
+  {
+    "id": "SL-ktct-235",
+    "subject": "ktct",
+    "chapter": 5,
+    "topic": "Phân phối theo lao động",
+    "difficulty": "hard",
+    "question": "Phân phối theo lao động là nguyên tắc cơ bản, áp dụng cho:",
+    "options": [
+      "Cho tất cả các thành phần kinh tế trong thời kỳ quá độ",
+      "Thành phần kinh tế nhà nước",
+      "Thành phần kinh tế nhà nước, kinh tế tập thể và kinh tế tư bản nhà nước",
+      "Chỉ áp dụng cho thành phần kinh tế dựa trên sở hữu công về TLSX"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Phân phối theo lao động là nguyên tắc cơ bản gắn với các thành phần kinh tế dựa trên chế độ sở hữu công về tư liệu sản xuất.",
+    "source": {
+      "pdfPage": 87,
+      "printedPage": null,
+      "file": "Chuong V.pdf",
+      "filePage": 4
+    }
+  },
+  {
+    "id": "SL-ktct-236",
+    "subject": "ktct",
+    "chapter": 6,
+    "topic": "Cách mạng công nghiệp 1.0",
+    "difficulty": "easy",
+    "question": "Cách mạng công nghiệp ở Anh bắt đầu từ khi nào?",
+    "options": [
+      "Từ những năm 60 của thế kỉ XVIII",
+      "Từ những năm 70 của thế kỉ XVIII",
+      "Từ đầu thế kỉ XVII",
+      "Từ giữa thế kỉ XVII"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Cách mạng công nghiệp lần thứ nhất khởi phát ở nước Anh từ giữa thế kỷ XVIII (những năm 60 của thế kỷ XVIII).",
+    "source": {
+      "pdfPage": 94,
+      "printedPage": null,
+      "file": "Chuong VI.pdf",
+      "filePage": 1
+    }
+  },
+  {
+    "id": "SL-ktct-237",
+    "subject": "ktct",
+    "chapter": 6,
+    "topic": "Cách mạng công nghiệp 1.0",
+    "difficulty": "easy",
+    "question": "Năm 1784, Giêm Oát đã:",
+    "options": [
+      "Chế tạo thành công đầu máy xe lửa",
+      "Phát minh ra máy hơi nước",
+      "Xây dựng đoạn đường sắt đầu tiên",
+      "Sáng chế ra máy kéo sợi Gienni"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Năm 1784, Giêm Oát phát minh ra máy hơi nước, mở đầu cho cơ khí hóa sản xuất bằng năng lượng hơi nước.",
+    "source": {
+      "pdfPage": 96,
+      "printedPage": null,
+      "file": "Chuong VI.pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-ktct-238",
+    "subject": "ktct",
+    "chapter": 6,
+    "topic": "Hội nhập kinh tế quốc tế",
+    "difficulty": "medium",
+    "question": "Đại hội nào của Đảng đề ra chủ trương \"chủ động và tích cực hội nhập kinh tế quốc tế\"?",
+    "options": [
+      "Đại hội IX",
+      "Đại hội VII",
+      "Đại hội VIII",
+      "Đại hội X"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Đại hội X của Đảng đề ra chủ trương chủ động và tích cực hội nhập kinh tế quốc tế.",
+    "source": {
+      "pdfPage": 106,
+      "printedPage": null,
+      "file": "Chuong VI.pdf",
+      "filePage": 13
+    }
+  },
+  {
+    "id": "SL-ktct-239",
+    "subject": "ktct",
+    "chapter": 6,
+    "topic": "Hội nhập kinh tế quốc tế",
+    "difficulty": "easy",
+    "question": "Việt Nam được kết nạp làm thành viên thứ 150 của Tổ chức Thương mại Thế giới (WTO) vào năm nào?",
+    "options": [
+      "Năm 2005",
+      "Năm 2007",
+      "Năm 2006",
+      "Năm 2008"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Việt Nam chính thức trở thành thành viên thứ 150 của Tổ chức Thương mại Thế giới (WTO) vào năm 2007.",
+    "source": {
+      "pdfPage": 106,
+      "printedPage": null,
+      "file": "Chuong VI.pdf",
+      "filePage": 13
+    }
+  },
+  {
+    "id": "SL-ktct-240",
+    "subject": "ktct",
+    "chapter": 6,
+    "topic": "Hội nhập kinh tế quốc tế",
+    "difficulty": "easy",
+    "question": "Việt Nam bình thường hóa quan hệ với Hoa Kỳ vào năm nào?",
+    "options": [
+      "Năm 1995",
+      "Năm 1992",
+      "Năm 1993",
+      "Năm 1994"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Việt Nam và Hoa Kỳ chính thức bình thường hóa quan hệ ngoại giao vào năm 1995.",
+    "source": {
+      "pdfPage": 106,
+      "printedPage": null,
+      "file": "Chuong VI.pdf",
+      "filePage": 13
+    }
+  },
+  {
+    "id": "SL-ktct-241",
+    "subject": "ktct",
+    "chapter": 6,
+    "topic": "Hội nhập quốc tế",
+    "difficulty": "medium",
+    "question": "Đại hội nào của Đảng đề ra chủ trương \"chủ động và tích cực hội nhập quốc tế\"?",
+    "options": [
+      "Đại hội XI",
+      "Đại hội X",
+      "Đại hội IX",
+      "Đại hội VIII"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Đại hội XI của Đảng mở rộng từ hội nhập kinh tế quốc tế sang chủ trương chủ động và tích cực hội nhập quốc tế toàn diện.",
+    "source": {
+      "pdfPage": 106,
+      "printedPage": null,
+      "file": "Chuong VI.pdf",
+      "filePage": 13
+    }
+  },
+  {
+    "id": "SL-ktct-242",
+    "subject": "ktct",
+    "chapter": 6,
+    "topic": "Cách mạng công nghiệp 4.0",
+    "difficulty": "medium",
+    "question": "Nội dung cơ bản của cuộc cách mạng công nghiệp lần thứ 4 được xác định là:",
+    "options": [
+      "Về vật lý với công nghệ nổi bật in 3D",
+      "Tất cả đều đúng",
+      "Về công nghệ sinh học với công nghệ nổi bật là gen và tế bào",
+      "Về công nghệ số với những công nghệ nổi bật là Internet kết nối vạn vật, dữ liệu lớn, trí thông minh nhân tạo"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cách mạng công nghiệp lần thứ tư kết hợp các đột phá về vật lý (in 3D), công nghệ số (IoT, Big Data, AI) và công nghệ sinh học.",
+    "source": {
+      "pdfPage": 96,
+      "printedPage": null,
+      "file": "Chuong VI.pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-ktct-243",
+    "subject": "ktct",
+    "chapter": 6,
+    "topic": "Vai trò cách mạng công nghiệp",
+    "difficulty": "easy",
+    "question": "Vai trò cơ bản của các cuộc cách mạng công nghiệp trong lịch sử:",
+    "options": [
+      "Thúc đẩy đổi mới phương thức quản trị phát triển",
+      "Thúc đẩy sự phát triển của lực lượng sản xuất",
+      "Tất cả đều đúng",
+      "Thúc đẩy hoàn thiện quan hệ sản xuất"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Slide chương VI nêu 3 vai trò của cách mạng công nghiệp: phát triển LLSX, hoàn thiện QHSX và đổi mới phương thức quản trị phát triển.",
+    "source": {
+      "pdfPage": 97,
+      "printedPage": null,
+      "file": "Chuong VI.pdf",
+      "filePage": 4
+    }
+  },
+  {
+    "id": "SL-ktct-244",
+    "subject": "ktct",
+    "chapter": 3,
+    "topic": "Hàng hóa sức lao động",
+    "difficulty": "medium",
+    "question": "Chọn câu trả lời đúng. Điều kiện tất yếu để sức lao động trở thành hàng hóa là:",
+    "options": [
+      "Người lao động hoàn toàn không có TLSX và của cải gì",
+      "Người lao động được tự do về thân thể",
+      "Người lao động tự nguyện đi làm thuê",
+      "Người lao động tự do về thân thể và hoàn toàn không có tư liệu sản xuất, của cải gì"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Slide chương III nêu 2 điều kiện để sức lao động thành hàng hóa: người lao động tự do về thân thể và không có tư liệu sản xuất, của cải.",
+    "source": {
+      "pdfPage": 41,
+      "printedPage": null,
+      "file": "Chuong III.pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-ktct-245",
+    "subject": "ktct",
+    "chapter": 2,
+    "topic": "Giá cả và giá trị",
+    "difficulty": "medium",
+    "question": "Quan hệ giữa giá cả và giá trị. Chọn câu đúng:",
+    "options": [
+      "Giá cả thị trường còn chịu ảnh hưởng của cung-cầu, giá trị của tiền",
+      "Tất cả đều đúng",
+      "Giá cả là hình thức biểu hiện bằng tiền của giá trị",
+      "Giá trị là cơ sở của giá cả, là yếu tố quyết định giá cả"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Giá trị là cơ sở quyết định giá cả, giá cả là biểu hiện bằng tiền của giá trị và còn chịu tác động của cung – cầu, giá trị tiền tệ.",
+    "source": {
+      "pdfPage": 32,
+      "printedPage": null,
+      "file": "Chuong II.pdf",
+      "filePage": 21
+    }
+  },
+  {
+    "id": "SL-ktct-246",
+    "subject": "ktct",
+    "chapter": 3,
+    "topic": "Tư bản bất biến",
+    "difficulty": "medium",
+    "question": "Tư bản bất biến (c) là:",
+    "options": [
+      "Giá trị của nó không thay đổi và được chuyển ngay sang sản phẩm sau một chu kỳ sản xuất",
+      "Giá trị của nó chuyển dần vào sản phẩm qua khấu hao",
+      "Giá trị của nó lớn lên trong quá trình sản xuất",
+      "Giá trị của nó không thay đổi về lượng và được chuyển nguyên vẹn vào sản phẩm"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Slide chương III định nghĩa tư bản bất biến (c) là bộ phận tư bản không thay đổi về lượng giá trị và được chuyển nguyên vẹn vào sản phẩm.",
+    "source": {
+      "pdfPage": 45,
+      "printedPage": null,
+      "file": "Chuong III.pdf",
+      "filePage": 7
+    }
+  },
+  {
+    "id": "SL-ktct-247",
+    "subject": "ktct",
+    "chapter": 3,
+    "topic": "Vai trò của c và v",
+    "difficulty": "medium",
+    "question": "Tư bản bất biến (c) và tư bản khả biến (v) có vai trò thế nào trong quá trình sản xuất giá trị thặng dư?",
+    "options": [
+      "Cả c và v có vai trò như nhau trong quá trình tạo ra giá trị thặng dư",
+      "Tư bản bất biến là điều kiện và tư bản khả biến là nguồn gốc của giá trị thặng dư",
+      "Tư bản bất biến (c) là điều kiện để sản xuất giá trị thặng dư",
+      "Tư bản khả biến là nguồn gốc của giá trị thặng dư"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Trong quá trình sản xuất giá trị thặng dư, tư bản bất biến (c) là điều kiện cần thiết còn tư bản khả biến (v) là nguồn gốc trực tiếp tạo ra m.",
+    "source": {
+      "pdfPage": 46,
+      "printedPage": null,
+      "file": "Chuong III.pdf",
+      "filePage": 8
+    }
+  },
+  {
+    "id": "SL-ktct-248",
+    "subject": "ktct",
+    "chapter": 4,
+    "topic": "Nguyên nhân độc quyền",
+    "difficulty": "easy",
+    "question": "Nguyên nhân ra đời của CNTB độc quyền là?",
+    "options": [
+      "Do khủng hoảng kinh tế",
+      "Tất cả đều đúng",
+      "Do cạnh tranh",
+      "Do tác động của cuộc cách mạng khoa học công nghệ"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Slide chương IV chỉ ra độc quyền ra đời do tiến bộ khoa học công nghệ, cạnh tranh gay gắt và khủng hoảng kinh tế.",
+    "source": {
+      "pdfPage": 71,
+      "printedPage": null,
+      "file": "Chuong IV.pdf",
+      "filePage": 1
+    }
+  },
+  {
+    "id": "SL-ktct-249",
+    "subject": "ktct",
+    "chapter": 4,
+    "topic": "CNTB độc quyền nhà nước",
+    "difficulty": "medium",
+    "question": "Nguyên nhân ra đời của CNTB độc quyền nhà nước là do:",
+    "options": [
+      "Do mâu thuẫn của CNTB",
+      "Tất cả đều đúng",
+      "Xu hướng quốc tế hóa",
+      "Trình độ xã hội hóa cao của LLSX"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Độc quyền nhà nước hình thành do trình độ xã hội hóa cao của LLSX, mâu thuẫn nội tại của CNTB và xu hướng quốc tế hóa kinh tế.",
+    "source": {
+      "pdfPage": 78,
+      "printedPage": null,
+      "file": "Chuong IV.pdf",
+      "filePage": 8
+    }
+  },
+  {
+    "id": "SL-ktct-250",
+    "subject": "ktct",
+    "chapter": 2,
+    "topic": "Các nhân tố ảnh hưởng giá cả",
+    "difficulty": "easy",
+    "question": "Giá cả hàng hóa chịu ảnh hưởng của các nhân tố nào sau đây?",
+    "options": [
+      "Tất cả đều đúng",
+      "Quan hệ cung-cầu về hàng hóa",
+      "Giá trị của tiền",
+      "Giá trị hàng hóa"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Giá cả hàng hóa chịu ảnh hưởng của ba nhân tố: giá trị hàng hóa, giá trị của tiền và quan hệ cung – cầu trên thị trường.",
+    "source": {
+      "pdfPage": 32,
+      "printedPage": null,
+      "file": "Chuong II.pdf",
+      "filePage": 21
+    }
+  },
+  {
+    "id": "SL-ktct-251",
+    "subject": "ktct",
+    "chapter": 3,
+    "topic": "Hàng hóa sức lao động",
+    "difficulty": "medium",
+    "question": "Ý nghĩa quan trọng nhất của việc nghiên cứu hàng hóa sức lao động?",
+    "options": [
+      "Tất cả đều đúng",
+      "Phát triển kinh tế",
+      "Tìm ra chìa khóa để giải quyết mâu thuẫn của công thức chung của tư bản",
+      "Giải quyết việc làm"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nghiên cứu hàng hóa sức lao động là chìa khóa giải quyết mâu thuẫn trong công thức chung của tư bản T – H – T′.",
+    "source": {
+      "pdfPage": 40,
+      "printedPage": null,
+      "file": "Chuong III.pdf",
+      "filePage": 2
+    }
+  },
+  {
+    "id": "SL-ktct-252",
+    "subject": "ktct",
+    "chapter": 3,
+    "topic": "Công thức chung tư bản",
+    "difficulty": "easy",
+    "question": "Công thức chung của Tư bản là:",
+    "options": [
+      "H – T' – H",
+      "T – H – T'",
+      "T – T – H'",
+      "H – H – T"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Slide chương III nêu công thức chung của tư bản là T – H – T′ với T′ = T + ΔT.",
+    "source": {
+      "pdfPage": 39,
+      "printedPage": null,
+      "file": "Chuong III.pdf",
+      "filePage": 1
+    }
+  },
+  {
+    "id": "SL-ktct-253",
+    "subject": "ktct",
+    "chapter": 5,
+    "topic": "KTTT định hướng XHCN",
+    "difficulty": "medium",
+    "question": "Sự khác biệt căn bản giữa kinh tế thị trường tư bản chủ nghĩa và kinh tế thị trường định hướng xã hội chủ nghĩa là gì?",
+    "options": [
+      "Có nhiều hình thức sở hữu đối với tư liệu sản xuất",
+      "Có nhiều thành phần kinh tế",
+      "Nhấn mạnh vai trò chủ đạo của kinh tế nhà nước",
+      "Có sự điều tiết của nhà nước"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Điểm khác biệt căn bản của KTTT định hướng XHCN ở Việt Nam so với KTTT TBCN là nhấn mạnh vai trò chủ đạo của kinh tế nhà nước.",
+    "source": {
+      "pdfPage": 86,
+      "printedPage": null,
+      "file": "Chuong V.pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-ktct-254",
+    "subject": "ktct",
+    "chapter": 2,
+    "topic": "Điều kiện sản xuất hàng hóa",
+    "difficulty": "easy",
+    "question": "Sản xuất hàng hóa ra đời và tồn tại khi có mấy điều kiện?",
+    "options": [
+      "2",
+      "5",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Slide chương II nêu sản xuất hàng hóa ra đời và tồn tại khi có đủ 2 điều kiện: phân công lao động xã hội và sự tách biệt kinh tế.",
+    "source": {
+      "pdfPage": 13,
+      "printedPage": null,
+      "file": "Chuong II.pdf",
+      "filePage": 2
+    }
+  },
+  {
+    "id": "SL-ktct-255",
+    "subject": "ktct",
+    "chapter": 3,
+    "topic": "Tích lũy tư bản",
+    "difficulty": "easy",
+    "question": "Thực chất của quá trình tích lũy tư bản là gì?",
+    "options": [
+      "Là quá trình mở rộng sản xuất của nhà tư bản",
+      "Là quá trình tăng năng suất lao động",
+      "Là quá trình nâng cao trình độ bóc lột sức lao động",
+      "Là quá trình tư bản hóa giá trị thặng dư"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Slide chương III khẳng định bản chất của tích lũy tư bản là quá trình tư bản hóa giá trị thặng dư.",
+    "source": {
+      "pdfPage": 56,
+      "printedPage": null,
+      "file": "Chuong III.pdf",
+      "filePage": 18
+    }
+  },
+  {
+    "id": "SL-ktct-256",
+    "subject": "ktct",
+    "chapter": 2,
+    "topic": "Quy luật cung – cầu",
+    "difficulty": "easy",
+    "question": "Giá cả lớn hơn giá trị khi:",
+    "options": [
+      "Tất cả đều sai",
+      "Cung lớn hơn cầu",
+      "Cung bằng cầu",
+      "Cung nhỏ hơn cầu"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Theo quy luật cung – cầu trên slide chương II, khi cung nhỏ hơn cầu thì giá cả thị trường cao hơn giá trị.",
+    "source": {
+      "pdfPage": 32,
+      "printedPage": null,
+      "file": "Chuong II.pdf",
+      "filePage": 21
+    }
   }
 ]

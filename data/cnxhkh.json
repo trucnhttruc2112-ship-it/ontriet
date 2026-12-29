@@ -4398,5 +4398,1567 @@
       "file": "Chuong VI (1).pdf",
       "filePage": 9
     }
+  },
+  {
+    "id": "SL-cnxhkh-201",
+    "subject": "cnxhkh",
+    "chapter": 1,
+    "topic": "Tiền đề tư tưởng lý luận",
+    "difficulty": "easy",
+    "question": "Trong khoa học xã hội những thành tựu nào đã làm tiền đề lý luận cho sự ra đời của Chủ nghĩa duy vật biện chứng và Chủ nghĩa duy vật lịch sử?",
+    "options": [
+      "Chủ nghĩa không tưởng phê phán Anh, Pháp",
+      "Tất cả đều đúng",
+      "Triết học cổ điển Đức",
+      "Kinh tế chính trị học cổ điển Anh"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ba tiền đề tư tưởng lý luận gồm triết học cổ điển Đức, KTCT cổ điển Anh và CNXH không tưởng phê phán Anh – Pháp.",
+    "source": {
+      "pdfPage": 5,
+      "printedPage": null,
+      "file": "Chuong I (1).pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-cnxhkh-202",
+    "subject": "cnxhkh",
+    "chapter": 1,
+    "topic": "Ba phát kiến vĩ đại",
+    "difficulty": "medium",
+    "question": "Phát kiến vĩ đại của C. Mác và Ph. Ăngghen – “Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân” là sự khẳng định về điều gì?",
+    "options": [
+      "Về phương diện triết học, sự sụp đổ của chủ nghĩa tư bản và sự thắng lợi của chủ nghĩa xã hội đều tất yếu như nhau",
+      "Về phương diện kinh tế, sự diệt vong không tránh khỏi của chủ nghĩa tư bản và sự ra đời tất yếu của chủ nghĩa xã hội",
+      "Về phương diện chính trị – xã hội, sự diệt vong không tránh khỏi của chủ nghĩa tư bản và sự ra đời tất yếu của chủ nghĩa xã hội",
+      "Tất cả đều đúng"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Slide chương I nêu học thuyết sứ mệnh lịch sử của GCCN khẳng định về phương diện chính trị – xã hội sự diệt vong của CNTB và thắng lợi tất yếu của CNXH.",
+    "source": {
+      "pdfPage": 12,
+      "printedPage": null,
+      "file": "Chuong I (1).pdf",
+      "filePage": 12
+    }
+  },
+  {
+    "id": "SL-cnxhkh-203",
+    "subject": "cnxhkh",
+    "chapter": 1,
+    "topic": "Phương pháp nghiên cứu",
+    "difficulty": "hard",
+    "question": "Phương pháp nghiên cứu nào được xem là phương pháp có tính đặc thù của chủ nghĩa xã hội khoa học?",
+    "options": [
+      "Phương pháp kết hợp lôgic dựa trên các điều kiện kinh tế – xã hội cụ thể",
+      "Phương pháp luận chung nhất là chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử",
+      "Phương pháp lịch sử dựa trên các điều kiện kinh tế – xã hội cụ thể",
+      "Phương pháp khảo sát và phân tích về mặt chính trị – xã hội dựa trên các điều kiện kinh tế – xã hội cụ thể"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Phương pháp đặc thù của CNXHKH là khảo sát và phân tích về mặt chính trị – xã hội dựa trên các điều kiện kinh tế – xã hội cụ thể.",
+    "source": {
+      "pdfPage": 21,
+      "printedPage": null,
+      "file": "Chuong I (1).pdf",
+      "filePage": 21
+    }
+  },
+  {
+    "id": "SL-cnxhkh-204",
+    "subject": "cnxhkh",
+    "chapter": 2,
+    "topic": "Giai cấp công nhân",
+    "difficulty": "medium",
+    "question": "Theo Ph. Ăngghen: “Phương thức sản xuất tư bản chủ nghĩa tạo ra một lực lượng bị buộc phải hoàn thành cuộc cách mạng ấy, nếu không thì sẽ bị diệt vong”. Lực lượng đó là lực lượng nào?",
+    "options": [
+      "Giai cấp nông dân",
+      "Giai cấp vô sản hiện đại",
+      "Giai cấp tư sản",
+      "Quần chúng nhân dân"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ph. Ăngghen khẳng định phương thức sản xuất TBCN tạo ra giai cấp vô sản hiện đại là lực lượng buộc phải hoàn thành cuộc cách mạng xã hội chủ nghĩa.",
+    "source": {
+      "pdfPage": 24,
+      "printedPage": null,
+      "file": "Chuong II (1).pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-cnxhkh-205",
+    "subject": "cnxhkh",
+    "chapter": 2,
+    "topic": "Điều kiện khách quan",
+    "difficulty": "easy",
+    "question": "Sứ mệnh lịch sử của giai cấp công nhân do những điều kiện khách quan nào quy định?",
+    "options": [
+      "Là sản phẩm của nền đại công nghiệp và có bản chất quốc tế",
+      "Có lợi ích thống nhất với đại đa số nhân dân lao động",
+      "Địa vị kinh tế và địa vị chính trị – xã hội của GCCN quy định",
+      "Do sự phát triển của lực lượng sản xuất hiện đại"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Slide chương II chỉ ra hai điều kiện khách quan quy định SMLS của GCCN là địa vị kinh tế và địa vị chính trị – xã hội của giai cấp công nhân.",
+    "source": {
+      "pdfPage": 30,
+      "printedPage": null,
+      "file": "Chuong II (1).pdf",
+      "filePage": 9
+    }
+  },
+  {
+    "id": "SL-cnxhkh-206",
+    "subject": "cnxhkh",
+    "chapter": 3,
+    "topic": "Cách mạng XHCN",
+    "difficulty": "easy",
+    "question": "Sự thay thế hình thái kinh tế – xã hội tư bản chủ nghĩa bằng hình thái kinh tế – xã hội cộng sản chủ nghĩa được thực hiện thông qua:",
+    "options": [
+      "Cách mạng xã hội chủ nghĩa",
+      "Cách mạng dân tộc dân chủ nhân dân",
+      "Cách mạng xã hội",
+      "Cách mạng dân tộc"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Sự thay thế hình thái kinh tế – xã hội TBCN bằng hình thái CSCN được thực hiện thông qua cách mạng xã hội chủ nghĩa.",
+    "source": {
+      "pdfPage": 44,
+      "printedPage": null,
+      "file": "Chuong III (1).pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-cnxhkh-207",
+    "subject": "cnxhkh",
+    "chapter": 3,
+    "topic": "Hai giai đoạn CSCN",
+    "difficulty": "easy",
+    "question": "Theo quan điểm của C. Mác và Ph. Ăngghen hình thái kinh tế – xã hội cộng sản chủ nghĩa trải qua các giai đoạn:",
+    "options": [
+      "Chủ nghĩa xã hội và chủ nghĩa cộng sản",
+      "Thời kỳ quá độ, chủ nghĩa xã hội và chủ nghĩa cộng sản",
+      "Giai đoạn thấp và giai đoạn cao",
+      "Giai đoạn đầu và chủ nghĩa xã hội"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Theo C. Mác và Ph. Ăngghen, hình thái kinh tế – xã hội CSCN phát triển qua hai giai đoạn: giai đoạn thấp và giai đoạn cao.",
+    "source": {
+      "pdfPage": 44,
+      "printedPage": null,
+      "file": "Chuong III (1).pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-cnxhkh-208",
+    "subject": "cnxhkh",
+    "chapter": 3,
+    "topic": "Hình thức quá độ",
+    "difficulty": "easy",
+    "question": "Quá độ từ chủ nghĩa tư bản lên chủ nghĩa cộng sản trải qua những hình thức nào?",
+    "options": [
+      "Tiệm tiến và gián tiếp",
+      "Trực tiếp và gián tiếp",
+      "Trực tiếp và đột biến",
+      "Tiệm tiến và đột biến"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Slide chương III phân biệt hai hình thức quá độ từ CNTB lên CNCS là quá độ trực tiếp và quá độ gián tiếp.",
+    "source": {
+      "pdfPage": 49,
+      "printedPage": null,
+      "file": "Chuong III (1).pdf",
+      "filePage": 8
+    }
+  },
+  {
+    "id": "SL-cnxhkh-209",
+    "subject": "cnxhkh",
+    "chapter": 3,
+    "topic": "Đặc điểm chính trị TKQĐ",
+    "difficulty": "medium",
+    "question": "Đặc điểm thời kỳ quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội về phương diện chính trị, là việc thiết lập, tăng cường chuyên chính vô sản mà thực chất của nó là:",
+    "options": [
+      "Cuộc đấu tranh giai cấp giữa giai cấp vô sản với giai cấp tư sản giành chính quyền",
+      "Giai cấp công nhân nắm và sử dụng quyền lực nhà nước trấn áp giai cấp tư sản, tiến hành xây dựng một xã hội không giai cấp",
+      "Tổ chức xây dựng và phát triển kinh tế, chuyên chính với các giai cấp tầng lớp khác trong xã hội",
+      "Sự thống trị về chính trị của giai cấp công nhân với chức năng thực hiện bạo lực cách mạng với giai cấp tư sản"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Về chính trị, chuyên chính vô sản trong TKQĐ có thực chất là GCCN nắm quyền lực nhà nước trấn áp giai cấp tư sản và xây dựng xã hội không giai cấp.",
+    "source": {
+      "pdfPage": 50,
+      "printedPage": null,
+      "file": "Chuong III (1).pdf",
+      "filePage": 9
+    }
+  },
+  {
+    "id": "SL-cnxhkh-210",
+    "subject": "cnxhkh",
+    "chapter": 3,
+    "topic": "Quá độ bỏ qua TBCN",
+    "difficulty": "medium",
+    "question": "Đại hội IX của Đảng Cộng sản Việt Nam xác định, quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa ở Việt Nam là bỏ qua những yếu tố nào?",
+    "options": [
+      "Bỏ qua sự thống trị về mặt kinh tế và chính trị của chủ nghĩa tư bản",
+      "Bỏ qua giai đoạn phát triển cao của chủ nghĩa tư bản",
+      "Bỏ qua sự áp bức bóc lột và những thành tựu khoa học kỹ thuật của chủ nghĩa tư bản",
+      "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Đại hội IX xác định bỏ qua chế độ TBCN là bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa.",
+    "source": {
+      "pdfPage": 53,
+      "printedPage": null,
+      "file": "Chuong III (1).pdf",
+      "filePage": 12
+    }
+  },
+  {
+    "id": "SL-cnxhkh-211",
+    "subject": "cnxhkh",
+    "chapter": 3,
+    "topic": "Đặc trưng CNXH",
+    "difficulty": "medium",
+    "question": "Đặc trưng nào thể hiện thuộc tính bản chất của chủ nghĩa xã hội?",
+    "options": [
+      "Chủ nghĩa xã hội có nền văn hóa phát triển cao, kế thừa và phát huy những giá trị của văn hóa dân tộc và tinh hoa văn hóa nhân loại",
+      "Giải phóng giai cấp, giải phóng dân tộc, giải phóng xã hội, giải phóng con người, tạo điều kiện để con người phát triển toàn diện",
+      "Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu",
+      "Do nhân dân lao động làm chủ"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Đặc trưng do nhân dân lao động làm chủ thể hiện thuộc tính bản chất của chủ nghĩa xã hội.",
+    "source": {
+      "pdfPage": 47,
+      "printedPage": null,
+      "file": "Chuong III (1).pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-cnxhkh-212",
+    "subject": "cnxhkh",
+    "chapter": 3,
+    "topic": "Điều kiện ra đời CNXH",
+    "difficulty": "medium",
+    "question": "Đâu là tiền đề kinh tế – xã hội dẫn tới sự sụp đổ không tránh khỏi của chủ nghĩa tư bản?",
+    "options": [
+      "Sự phát triển về lực lượng sản xuất và sự trưởng thành của giai cấp công nhân, nông dân",
+      "Sự phát triển về lực lượng sản xuất và sự trưởng thành của giai cấp công nhân",
+      "Sự phát triển về lực lượng sản xuất và sự trưởng thành của tầng lớp trí thức",
+      "Sự phát triển về lực lượng sản xuất và sự trưởng thành của giai cấp nông dân"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tiền đề kinh tế – xã hội dẫn tới sự sụp đổ không tránh khỏi của CNTB là sự phát triển của lực lượng sản xuất và sự trưởng thành của giai cấp công nhân.",
+    "source": {
+      "pdfPage": 46,
+      "printedPage": null,
+      "file": "Chuong III (1).pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-cnxhkh-213",
+    "subject": "cnxhkh",
+    "chapter": 3,
+    "topic": "Đặc trưng kinh tế CNXH",
+    "difficulty": "hard",
+    "question": "Trong giai đoạn đầu của chủ nghĩa cộng sản cùng với việc từng bước xác lập chế độ công hữu về tư liệu sản xuất, để nâng cao năng suất lao động cần phải làm gì?",
+    "options": [
+      "Cải tiến máy móc và thường xuyên đào tạo nâng cao trình độ cho người lao động",
+      "Trình độ tay nghề của người lao động cao, trang thiết bị hiện đại",
+      "Tổ chức chặt chẽ, kỷ luật lao động nghiêm, trang thiết bị hiện đại",
+      "Tổ chức lao động theo một trình độ cao hơn, tổ chức chặt chẽ và kỷ luật lao động nghiêm"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Để nâng cao năng suất lao động trong giai đoạn đầu CNCS, cần tổ chức lao động theo trình độ cao hơn, chặt chẽ và kỷ luật lao động nghiêm.",
+    "source": {
+      "pdfPage": 47,
+      "printedPage": null,
+      "file": "Chuong III (1).pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-cnxhkh-214",
+    "subject": "cnxhkh",
+    "chapter": 3,
+    "topic": "Mục tiêu cao nhất của CNXH",
+    "difficulty": "medium",
+    "question": "Đặc trưng của chủ nghĩa xã hội xét về phương diện kinh tế, mục tiêu cao nhất của chủ nghĩa xã hội là gì?",
+    "options": [
+      "Giải phóng con người, giải phóng xã hội tiến tới xây dựng nền kinh tế phát triển, nâng cao thu nhập cho người dân",
+      "Có nền kinh tế phát triển cao, với lực lượng sản xuất hiện đại, quan hệ sản xuất dựa trên chế độ công hữu về tư liệu sản xuất",
+      "Giải phóng con người trên cơ sở điều kiện kinh tế – xã hội phát triển, mà xét đến cùng là trình độ phát triển cao của lực lượng sản xuất",
+      "Có nền kinh tế được tổ chức quản lý có hiệu quả, năng suất lao động cao và phân phối chủ yếu theo lao động"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Về phương diện kinh tế, mục tiêu cao nhất của CNXH là giải phóng con người trên cơ sở kinh tế – xã hội phát triển, xét đến cùng là trình độ cao của LLSX.",
+    "source": {
+      "pdfPage": 47,
+      "printedPage": null,
+      "file": "Chuong III (1).pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-cnxhkh-215",
+    "subject": "cnxhkh",
+    "chapter": 4,
+    "topic": "Bản chất dân chủ XHCN",
+    "difficulty": "medium",
+    "question": "Dưới góc độ nào dân chủ được xem là một thành tựu văn hoá, một quá trình sáng tạo văn hoá, thể hiện khát vọng tự do được sáng tạo và phát triển của con người?",
+    "options": [
+      "Bản chất chính trị",
+      "Tất cả đều đúng",
+      "Bản chất tư tưởng – văn hóa – xã hội",
+      "Bản chất kinh tế"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Xét bản chất tư tưởng – văn hóa – xã hội, dân chủ là một thành tựu văn hóa, quá trình sáng tạo văn hóa thể hiện khát vọng tự do phát triển của con người.",
+    "source": {
+      "pdfPage": 62,
+      "printedPage": null,
+      "file": "Chuong IV (1).pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-cnxhkh-216",
+    "subject": "cnxhkh",
+    "chapter": 4,
+    "topic": "Bản chất chính trị dân chủ",
+    "difficulty": "easy",
+    "question": "Xét về bản chất chính trị, đâu là nền dân chủ vừa có bản chất giai cấp công nhân, vừa có tính nhân dân rộng rãi, tính dân tộc sâu sắc?",
+    "options": [
+      "Dân chủ xã hội chủ nghĩa",
+      "Cả 3 nền dân chủ",
+      "Dân chủ chủ nô",
+      "Dân chủ tư sản"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Dân chủ xã hội chủ nghĩa vừa mang bản chất giai cấp công nhân, vừa có tính nhân dân rộng rãi và tính dân tộc sâu sắc.",
+    "source": {
+      "pdfPage": 62,
+      "printedPage": null,
+      "file": "Chuong IV (1).pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-cnxhkh-217",
+    "subject": "cnxhkh",
+    "chapter": 4,
+    "topic": "Bản chất kinh tế dân chủ",
+    "difficulty": "easy",
+    "question": "Thực hiện chế độ công hữu về tư liệu sản xuất chủ yếu và thực hiện chế độ phân phối lợi ích theo kết quả lao động là chủ yếu. Đây là bản chất kinh tế của nền dân chủ nào?",
+    "options": [
+      "Dân chủ xã hội chủ nghĩa",
+      "Dân chủ nguyên thủy",
+      "Dân chủ chủ nô",
+      "Dân chủ tư sản"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Bản chất kinh tế của dân chủ XHCN là chế độ công hữu về tư liệu sản xuất chủ yếu và phân phối lợi ích chủ yếu theo kết quả lao động.",
+    "source": {
+      "pdfPage": 62,
+      "printedPage": null,
+      "file": "Chuong IV (1).pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-cnxhkh-218",
+    "subject": "cnxhkh",
+    "chapter": 4,
+    "topic": "Mục đích Nhà nước XHCN",
+    "difficulty": "medium",
+    "question": "Nội dung chủ yếu và mục đích cuối cùng của nhà nước xã hội chủ nghĩa là gì?",
+    "options": [
+      "Cải tạo xã hội cũ, xây dựng thành công xã hội mới",
+      "Thể chế hóa và tổ chức thực hiện những yêu cầu dân chủ chân chính của nhân dân",
+      "Trấn áp phần tử chống đối bảo vệ nhà nước xã hội chủ nghĩa",
+      "Bảo đảm cho việc thực thi quyền làm chủ của người dân"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Nội dung chủ yếu và mục đích cuối cùng của nhà nước XHCN là cải tạo xã hội cũ, xây dựng thành công xã hội mới.",
+    "source": {
+      "pdfPage": 66,
+      "printedPage": null,
+      "file": "Chuong IV (1).pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-cnxhkh-219",
+    "subject": "cnxhkh",
+    "chapter": 4,
+    "topic": "Quan niệm về dân chủ",
+    "difficulty": "hard",
+    "question": "Câu nói “Chế độ dân chủ là một hình thức nhà nước, một trong những hình thái của nhà nước. Cho nên cũng như mọi nhà nước, chế độ dân chủ là việc thi hành có tổ chức, có hệ thống sự cưỡng bức đối với người ta” là của ai?",
+    "options": [
+      "Ph. Ăngghen",
+      "V.I. Lênin",
+      "C. Mác",
+      "Hồ Chí Minh"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Luận điểm coi chế độ dân chủ là một hình thức nhà nước, thực thi sự cưỡng bức có tổ chức là của V.I. Lênin.",
+    "source": {
+      "pdfPage": 58,
+      "printedPage": null,
+      "file": "Chuong IV (1).pdf",
+      "filePage": 2
+    }
+  },
+  {
+    "id": "SL-cnxhkh-220",
+    "subject": "cnxhkh",
+    "chapter": 4,
+    "topic": "Bản chất Nhà nước XHCN",
+    "difficulty": "medium",
+    "question": "Khác biệt về chất giữa sự thống trị của giai cấp vô sản và sự thống trị của các giai cấp bóc lột trước đây là:",
+    "options": [
+      "Sự thống trị của thiểu số đối với tất cả các giai cấp, tầng lớp nhân dân lao động trong xã hội nhằm bảo vệ và duy trì địa vị của mình",
+      "Sự thống trị của đa số đối với thiểu số giai cấp bóc lột nhằm giải phóng giai cấp mình và giải phóng tất cả các tầng lớp nhân dân lao động khác trong xã hội",
+      "Sự thống trị của thiểu số đối với đa số giai cấp bóc lột nhằm giải phóng giai cấp mình và giải phóng tất cả các tầng lớp nhân dân lao động khác trong xã hội",
+      "Sự thống trị của đa số đối với tất cả các giai cấp, tầng lớp nhân dân lao động trong xã hội nhằm bảo vệ và duy trì địa vị của mình"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Sự thống trị của giai cấp vô sản là sự thống trị của đa số đối với thiểu số giai cấp bóc lột nhằm giải phóng toàn thể nhân dân lao động.",
+    "source": {
+      "pdfPage": 65,
+      "printedPage": null,
+      "file": "Chuong IV (1).pdf",
+      "filePage": 9
+    }
+  },
+  {
+    "id": "SL-cnxhkh-221",
+    "subject": "cnxhkh",
+    "chapter": 4,
+    "topic": "Dân chủ XHCN",
+    "difficulty": "medium",
+    "question": "Nền dân chủ xã hội chủ nghĩa là nền dân chủ cao hơn về chất so với nền dân chủ tư sản ở điểm nào?",
+    "options": [
+      "Tất cả đều đúng",
+      "Dân chủ và pháp luật nằm trong sự thống nhất biện chứng",
+      "Mọi quyền lực thuộc về nhân dân, dân là chủ và dân làm chủ",
+      "Được thực hiện bằng nhà nước pháp quyền xã hội chủ nghĩa đặt dưới sự lãnh đạo của Đảng Cộng sản"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Dân chủ XHCN cao hơn về chất so với dân chủ tư sản ở quyền lực thuộc về nhân dân, thống nhất biện chứng với pháp luật và do Đảng Cộng sản lãnh đạo.",
+    "source": {
+      "pdfPage": 62,
+      "printedPage": null,
+      "file": "Chuong IV (1).pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-cnxhkh-222",
+    "subject": "cnxhkh",
+    "chapter": 4,
+    "topic": "Nhà nước pháp quyền VN",
+    "difficulty": "medium",
+    "question": "Sự khác biệt của nhà nước pháp quyền xã hội chủ nghĩa ở Việt Nam so với các nhà nước pháp quyền khác là gì?",
+    "options": [
+      "Mang bản chất giai cấp nông dân, phục vụ lợi ích cho nhân dân",
+      "Mang bản chất giai cấp công nhân, phục vụ lợi ích cho nhân dân; Nhà nước là công cụ chủ yếu để Đảng Cộng sản Việt Nam định hướng đi lên chủ nghĩa xã hội",
+      "Nhà nước là công cụ chủ yếu để Đảng Cộng sản Việt Nam định hướng đi lên chủ nghĩa xã hội",
+      "Mang bản chất giai cấp công nhân, phục vụ lợi ích cho nhân dân"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Nhà nước pháp quyền XHCN Việt Nam khác biệt ở chỗ mang bản chất giai cấp công nhân, phục vụ nhân dân và là công cụ để Đảng định hướng lên CNXH.",
+    "source": {
+      "pdfPage": 65,
+      "printedPage": null,
+      "file": "Chuong IV (1).pdf",
+      "filePage": 9
+    }
+  },
+  {
+    "id": "SL-cnxhkh-223",
+    "subject": "cnxhkh",
+    "chapter": 4,
+    "topic": "Bản chất Nhà nước XHCN",
+    "difficulty": "medium",
+    "question": "Nhà nước xã hội chủ nghĩa là kiểu nhà nước mới, có bản chất khác với bản chất của các kiểu nhà nước bóc lột trong lịch sử. Tính ưu việt về mặt bản chất của nhà nước xã hội chủ nghĩa được thể hiện như thế nào?",
+    "options": [
+      "Nhà nước xã hội chủ nghĩa được xây dựng trên nền tảng tinh thần là lý luận của chủ nghĩa Mác – Lênin và những giá trị văn hóa tiên tiến, tiến bộ của nhân loại, đồng thời mang những bản sắc riêng của dân tộc",
+      "Tất cả đều đúng",
+      "Nhà nước xã hội chủ nghĩa mang bản chất của giai cấp công nhân, giai cấp có lợi ích phù hợp với lợi ích chung của quần chúng nhân dân lao động",
+      "Bản chất của nhà nước xã hội chủ nghĩa chịu sự quy định của cơ sở kinh tế của xã hội xã hội chủ nghĩa, đó là chế độ sở hữu xã hội về tư liệu sản xuất chủ yếu"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Slide chương IV trình bày tính ưu việt về bản chất Nhà nước XHCN trên cả ba phương diện chính trị, kinh tế và văn hóa – xã hội.",
+    "source": {
+      "pdfPage": 65,
+      "printedPage": null,
+      "file": "Chuong IV (1).pdf",
+      "filePage": 9
+    }
+  },
+  {
+    "id": "SL-cnxhkh-224",
+    "subject": "cnxhkh",
+    "chapter": 4,
+    "topic": "Chức năng Nhà nước XHCN",
+    "difficulty": "medium",
+    "question": "Nhà nước xã hội chủ nghĩa thực hiện chức năng trấn áp đối với giai cấp và đối tượng nào?",
+    "options": [
+      "Các giai cấp, tầng lớp để bảo vệ thành quả cách mạng, giữ vững an ninh chính trị, tạo điều kiện thuận lợi cho sự phát triển kinh tế – xã hội",
+      "Những phần tử chống đối để bảo vệ thành quả cách mạng, giữ vững an ninh chính trị, tạo điều kiện thuận lợi cho sự phát triển kinh tế – xã hội",
+      "Nhân dân và những phần tử chống đối để bảo vệ thành quả cách mạng, giữ vững an ninh chính trị, tạo điều kiện thuận lợi cho sự phát triển kinh tế – xã hội",
+      "Giai cấp bóc lột đã bị lật đổ và những phần tử chống đối để bảo vệ thành quả cách mạng, giữ vững an ninh chính trị, tạo điều kiện thuận lợi cho sự phát triển kinh tế – xã hội"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Nhà nước XHCN thực hiện chức năng trấn áp đối với giai cấp bóc lột đã bị lật đổ và những phần tử chống đối để bảo vệ thành quả cách mạng.",
+    "source": {
+      "pdfPage": 66,
+      "printedPage": null,
+      "file": "Chuong IV (1).pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-cnxhkh-225",
+    "subject": "cnxhkh",
+    "chapter": 4,
+    "topic": "Dân chủ XHCN ở Việt Nam",
+    "difficulty": "easy",
+    "question": "Thêm cụm từ thích hợp vào chỗ trống của câu sau để được luận điểm đúng: “Dân chủ vừa là …(1)…, vừa là …(2)… của công cuộc xây dựng chủ nghĩa xã hội”.",
+    "options": [
+      "(1) Nền tảng, (2) Động lực",
+      "(1) Mục tiêu, (2) Động lực",
+      "(1) Mục tiêu, (2) Hiệu quả",
+      "(1) Quyền lực, (2) Công cụ"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Dân chủ vừa là mục tiêu, vừa là động lực của công cuộc xây dựng chủ nghĩa xã hội.",
+    "source": {
+      "pdfPage": 67,
+      "printedPage": null,
+      "file": "Chuong IV (1).pdf",
+      "filePage": 11
+    }
+  },
+  {
+    "id": "SL-cnxhkh-226",
+    "subject": "cnxhkh",
+    "chapter": 4,
+    "topic": "Nguồn gốc dân chủ",
+    "difficulty": "easy",
+    "question": "Phạm trù dân chủ xuất hiện khi nào?",
+    "options": [
+      "Ngay từ khi có xã hội loài người",
+      "Học thuyết Mác ra đời",
+      "Khi có nhà nước vô sản",
+      "Khi có nhà nước"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Với tư cách là một hình thái nhà nước, phạm trù dân chủ xuất hiện khi xã hội có nhà nước.",
+    "source": {
+      "pdfPage": 58,
+      "printedPage": null,
+      "file": "Chuong IV (1).pdf",
+      "filePage": 2
+    }
+  },
+  {
+    "id": "SL-cnxhkh-227",
+    "subject": "cnxhkh",
+    "chapter": 4,
+    "topic": "Tư tưởng Hồ Chí Minh về dân chủ",
+    "difficulty": "medium",
+    "question": "Trên cơ sở của chủ nghĩa Mác – Lênin và điều kiện cụ thể của Việt Nam, Chủ tịch Hồ Chí Minh đã phát triển dân chủ theo hướng: Dân chủ trước hết là một giá trị nhân loại chung. Và, khi coi dân chủ là một thể chế chính trị, một chế độ xã hội, Người khẳng định:",
+    "options": [
+      "Tất cả đều đúng",
+      "Dân làm chủ thì chủ tịch, bộ trưởng, thứ trưởng, ủy viên này khác… làm đầy tớ. Làm đầy tớ cho nhân dân, chứ không phải là quan cách mạng",
+      "Chế độ ta là chế độ dân chủ, tức là nhân dân là người chủ, mà Chính phủ là người đầy tớ trung thành của nhân dân",
+      "Chính quyền dân chủ có nghĩa là chính quyền do người dân làm chủ"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Hồ Chí Minh khẳng định chính quyền dân chủ do dân làm chủ, nhân dân là người chủ còn Chính phủ và cán bộ là người đầy tớ trung thành của nhân dân.",
+    "source": {
+      "pdfPage": 59,
+      "printedPage": null,
+      "file": "Chuong IV (1).pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-cnxhkh-228",
+    "subject": "cnxhkh",
+    "chapter": 4,
+    "topic": "Bản chất giai cấp dân chủ",
+    "difficulty": "easy",
+    "question": "Mỗi chế độ dân chủ gắn với nhà nước đều mang bản chất của:",
+    "options": [
+      "Giai cấp thống trị",
+      "Giai cấp công nhân",
+      "Giai cấp tư sản",
+      "Giai cấp bị trị"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Mỗi chế độ dân chủ gắn với một kiểu nhà nước nhất định đều mang bản chất của giai cấp thống trị xã hội đó.",
+    "source": {
+      "pdfPage": 60,
+      "printedPage": null,
+      "file": "Chuong IV (1).pdf",
+      "filePage": 4
+    }
+  },
+  {
+    "id": "SL-cnxhkh-229",
+    "subject": "cnxhkh",
+    "chapter": 5,
+    "topic": "Khái niệm cơ cấu xã hội",
+    "difficulty": "easy",
+    "question": "Thêm cụm từ thích hợp vào chỗ trống của câu sau để được câu đúng: “Cơ cấu xã hội là những … cùng toàn bộ những mối quan hệ xã hội do sự tác động lẫn nhau của các cộng đồng ấy tạo nên”.",
+    "options": [
+      "Cộng đồng dân tộc",
+      "Cộng đồng người",
+      "Cộng đồng nghề nghiệp",
+      "Cộng đồng dân cư"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cơ cấu xã hội là những cộng đồng người cùng toàn bộ những mối quan hệ xã hội do sự tác động lẫn nhau của các cộng đồng ấy tạo nên.",
+    "source": {
+      "pdfPage": 70,
+      "printedPage": null,
+      "file": "Chuong V (1).pdf",
+      "filePage": 2
+    }
+  },
+  {
+    "id": "SL-cnxhkh-230",
+    "subject": "cnxhkh",
+    "chapter": 5,
+    "topic": "Liên minh công – nông",
+    "difficulty": "medium",
+    "question": "Theo C. Mác và Ph. Ăngghen, nhiều cuộc đấu tranh của giai cấp công nhân ở châu Âu, nhất là ở nước Anh và Pháp từ giữa thế kỷ XIX thất bại là do:",
+    "options": [
+      "Không tổ chức liên minh với tầng lớp tiểu chủ",
+      "Không tổ chức liên minh với tầng lớp trí thức",
+      "Không tổ chức liên minh với giai cấp nông dân",
+      "Không tổ chức liên minh với giai cấp tư sản"
+    ],
+    "correctAnswer": 2,
+    "explanation": "C. Mác và Ph. Ăngghen chỉ ra nhiều cuộc đấu tranh của công nhân châu Âu giữa thế kỷ XIX thất bại do không liên minh được với giai cấp nông dân.",
+    "source": {
+      "pdfPage": 73,
+      "printedPage": null,
+      "file": "Chuong V (1).pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-cnxhkh-231",
+    "subject": "cnxhkh",
+    "chapter": 5,
+    "topic": "Liên minh giai cấp, tầng lớp",
+    "difficulty": "easy",
+    "question": "Trong cách mạng xã hội chủ nghĩa, dưới sự lãnh đạo của Đảng Cộng sản, giai cấp công nhân phải liên minh với giai cấp, tầng lớp nào?",
+    "options": [
+      "Tầng lớp trí thức và tầng lớp tiểu chủ",
+      "Giai cấp nông dân và giai cấp tư sản",
+      "Tầng lớp trí thức và tầng lớp doanh nhân",
+      "Giai cấp nông dân và các tầng lớp nhân dân lao động"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Slide chương V nêu rõ GCCN phải liên minh với giai cấp nông dân và các tầng lớp nhân dân lao động để tạo sức mạnh tổng hợp.",
+    "source": {
+      "pdfPage": 73,
+      "printedPage": null,
+      "file": "Chuong V (1).pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-cnxhkh-232",
+    "subject": "cnxhkh",
+    "chapter": 5,
+    "topic": "Vai trò liên minh công – nông",
+    "difficulty": "easy",
+    "question": "Chọn cụm từ thích hợp vào chỗ trống (1) để được luận điểm đúng. Theo V.I. Lênin: “Nếu không liên minh với …(1)… thì không thể có được chính quyền của giai cấp vô sản, không thể nghĩ được đến việc duy trì chính quyền đó… Nguyên tắc cao nhất của chuyên chính là duy trì khối liên minh giữa giai cấp vô sản và nông dân để giai cấp vô sản có thể giữ được vai trò lãnh đạo và chính quyền nhà nước”",
+    "options": [
+      "Tư sản",
+      "Tiểu thương",
+      "Nông dân",
+      "Trí thức"
+    ],
+    "correctAnswer": 2,
+    "explanation": "V.I. Lênin nhấn mạnh nếu không liên minh với nông dân thì giai cấp vô sản không thể giành và duy trì chính quyền nhà nước.",
+    "source": {
+      "pdfPage": 73,
+      "printedPage": null,
+      "file": "Chuong V (1).pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-cnxhkh-233",
+    "subject": "cnxhkh",
+    "chapter": 5,
+    "topic": "Nội dung chính trị liên minh",
+    "difficulty": "easy",
+    "question": "Nội dung chính trị của liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam thể hiện việc giữ vững lập trường chính trị – tư tưởng của giai cấp nào?",
+    "options": [
+      "Giai cấp tư sản",
+      "Giai cấp nông dân",
+      "Giai cấp công nhân",
+      "Tất cả đều đúng"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nội dung chính trị của liên minh ở Việt Nam thể hiện ở việc giữ vững lập trường chính trị – tư tưởng của giai cấp công nhân.",
+    "source": {
+      "pdfPage": 78,
+      "printedPage": null,
+      "file": "Chuong V (1).pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-cnxhkh-234",
+    "subject": "cnxhkh",
+    "chapter": 5,
+    "topic": "Giai cấp công nhân Việt Nam",
+    "difficulty": "easy",
+    "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam, nhiệm vụ trung tâm là phát triển kinh tế, tiến hành công nghiệp hóa, hiện đại hóa. Vậy giai cấp nào là lực lượng đi đầu thực hiện quá trình này?",
+    "options": [
+      "Đội ngũ doanh nhân",
+      "Đội ngũ trí thức",
+      "Giai cấp nông dân",
+      "Giai cấp công nhân"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Trong thời kỳ quá độ ở Việt Nam, giai cấp công nhân là lực lượng đi đầu trong sự nghiệp công nghiệp hóa, hiện đại hóa.",
+    "source": {
+      "pdfPage": 75,
+      "printedPage": null,
+      "file": "Chuong V (1).pdf",
+      "filePage": 7
+    }
+  },
+  {
+    "id": "SL-cnxhkh-235",
+    "subject": "cnxhkh",
+    "chapter": 5,
+    "topic": "Biến đổi cơ cấu XH–GC",
+    "difficulty": "medium",
+    "question": "Theo quan điểm của chủ nghĩa Mác – Lênin, Cơ cấu xã hội – giai cấp biến đổi phức tạp, đa dạng, làm xuất hiện các tầng lớp xã hội mới nào?",
+    "options": [
+      "Tầng lớp doanh nhân, tiểu chủ, tầng lớp những người giàu có và trung lưu trong xã hội",
+      "Giai cấp nông dân, tầng lớp doanh nhân, tiểu chủ, tầng lớp những người giàu có và trung lưu trong xã hội",
+      "Giai cấp công nhân, giai cấp nông dân, giai cấp tư sản và tầng lớp trí thức",
+      "Tất cả đều đúng"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Cơ cấu xã hội – giai cấp biến đổi đa dạng, làm xuất hiện các tầng lớp xã hội mới như doanh nhân, tiểu chủ, tầng lớp trung lưu và người giàu có.",
+    "source": {
+      "pdfPage": 72,
+      "printedPage": null,
+      "file": "Chuong V (1).pdf",
+      "filePage": 4
+    }
+  },
+  {
+    "id": "SL-cnxhkh-236",
+    "subject": "cnxhkh",
+    "chapter": 5,
+    "topic": "Đội ngũ trí thức",
+    "difficulty": "easy",
+    "question": "Đội ngũ nào là lực lượng lao động sáng tạo đặc biệt quan trọng trong tiến trình đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước và hội nhập quốc tế, xây dựng kinh tế tri thức, phát triển nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc?",
+    "options": [
+      "Trí thức",
+      "Công nhân",
+      "Nông dân",
+      "Thanh niên"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Đội ngũ trí thức là lực lượng lao động sáng tạo đặc biệt quan trọng trong CNH, HĐH, hội nhập quốc tế và xây dựng kinh tế tri thức.",
+    "source": {
+      "pdfPage": 75,
+      "printedPage": null,
+      "file": "Chuong V (1).pdf",
+      "filePage": 7
+    }
+  },
+  {
+    "id": "SL-cnxhkh-237",
+    "subject": "cnxhkh",
+    "chapter": 5,
+    "topic": "Quan hệ hợp tác TKQĐ",
+    "difficulty": "medium",
+    "question": "Yếu tố nào quyết định mối quan hệ hợp tác và gắn bó chặt chẽ với nhau giữa các giai cấp, tầng lớp, các nhóm xã hội trong thời kỳ quá độ lên chủ nghĩa xã hội?",
+    "options": [
+      "Họ chung sức hợp tác phát triển kinh tế, xóa đói giảm nghèo, tăng cường đồng thuận xã hội",
+      "Họ có cùng mục tiêu phát triển kinh tế, xây dựng chủ nghĩa xã hội, chủ nghĩa cộng sản",
+      "Họ chung sức cải tạo và xây dựng xã hội mới trên lĩnh vực kinh tế của đời sống xã hội",
+      "Họ chung sức cải tạo xã hội cũ và xây dựng xã hội mới trên mọi lĩnh vực của đời sống xã hội"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Các giai cấp, tầng lớp hợp tác gắn bó vì cùng chung sức cải tạo xã hội cũ và xây dựng xã hội mới trên mọi lĩnh vực đời sống.",
+    "source": {
+      "pdfPage": 72,
+      "printedPage": null,
+      "file": "Chuong V (1).pdf",
+      "filePage": 4
+    }
+  },
+  {
+    "id": "SL-cnxhkh-238",
+    "subject": "cnxhkh",
+    "chapter": 5,
+    "topic": "Tính tất yếu liên minh",
+    "difficulty": "medium",
+    "question": "Xét dưới góc độ chính trị, trong một chế độ xã hội nhất định, để tập hợp lực lượng trong cuộc đấu tranh giai cấp của các giai cấp có lợi ích đối lập nhau, đặt ra yêu cầu tất yếu khách quan mỗi giai cấp đứng ở vị trí trung tâm đều phải:",
+    "options": [
+      "Liên minh với các giai cấp, tầng lớp xã hội khác có những lợi ích đối lập với mình",
+      "Liên minh với các giai cấp, tầng lớp xã hội khác có những lợi ích phù hợp với mình để thực hiện nhu cầu và lợi ích chung của mình",
+      "Liên minh với các giai cấp, tầng lớp xã hội khác mang lại lợi ích cho mình",
+      "Liên minh với các giai cấp, tầng lớp xã hội khác luôn ủng hộ những hoạt động của mình"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Xét về chính trị, giai cấp ở vị trí trung tâm phải liên minh với các giai cấp, tầng lớp có lợi ích phù hợp để thực hiện lợi ích chung.",
+    "source": {
+      "pdfPage": 73,
+      "printedPage": null,
+      "file": "Chuong V (1).pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-cnxhkh-239",
+    "subject": "cnxhkh",
+    "chapter": 5,
+    "topic": "Quy luật xích lại gần nhau",
+    "difficulty": "medium",
+    "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, mức độ liên minh, xích lại gần nhau giữa các giai cấp, tầng lớp trong xã hội tùy thuộc vào các điều kiện nào?",
+    "options": [
+      "Chính trị – xã hội của đất nước trong từng giai đoạn của thời kỳ quá độ",
+      "Kinh tế – xã hội của đất nước trong từng giai đoạn của thời kỳ quá độ",
+      "Tất cả đều đúng",
+      "Văn hóa – xã hội của đất nước trong từng giai đoạn của thời kỳ quá độ"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Mức độ liên minh, xích lại gần nhau giữa các giai cấp, tầng lớp tùy thuộc vào điều kiện kinh tế – xã hội trong từng giai đoạn TKQĐ.",
+    "source": {
+      "pdfPage": 72,
+      "printedPage": null,
+      "file": "Chuong V (1).pdf",
+      "filePage": 4
+    }
+  },
+  {
+    "id": "SL-cnxhkh-240",
+    "subject": "cnxhkh",
+    "chapter": 5,
+    "topic": "Cơ sở kinh tế liên minh",
+    "difficulty": "medium",
+    "question": "Xét đến cùng, khối liên minh giai cấp công nhân với giai cấp nông dân và tầng lớp trí thức trong thời kỳ quá độ lên chủ nghĩa xã hội được hình thành xuất phát từ:",
+    "options": [
+      "Nhu cầu và lợi ích chính trị",
+      "Nhu cầu và lợi ích kinh tế",
+      "Nhu cầu và lợi ích xã hội",
+      "Nhu cầu và lợi ích văn hóa"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Xét đến cùng, khối liên minh công – nông – trí thức trong TKQĐ được hình thành xuất phát từ nhu cầu và lợi ích kinh tế.",
+    "source": {
+      "pdfPage": 77,
+      "printedPage": null,
+      "file": "Chuong V (1).pdf",
+      "filePage": 9
+    }
+  },
+  {
+    "id": "SL-cnxhkh-241",
+    "subject": "cnxhkh",
+    "chapter": 5,
+    "topic": "Đội ngũ doanh nhân",
+    "difficulty": "easy",
+    "question": "Hiện nay ở Việt Nam, tầng lớp xã hội đặc biệt được Đảng ta chủ trương xây dựng thành một đội ngũ vững mạnh là:",
+    "options": [
+      "Công nhân",
+      "Trí thức",
+      "Doanh nhân",
+      "Thanh niên"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Đảng ta chủ trương xây dựng tầng lớp doanh nhân thành một đội ngũ vững mạnh, đóng góp quan trọng vào phát triển kinh tế.",
+    "source": {
+      "pdfPage": 75,
+      "printedPage": null,
+      "file": "Chuong V (1).pdf",
+      "filePage": 7
+    }
+  },
+  {
+    "id": "SL-cnxhkh-242",
+    "subject": "cnxhkh",
+    "chapter": 6,
+    "topic": "Biến đổi cộng đồng dân tộc",
+    "difficulty": "medium",
+    "question": "Theo quan điểm của chủ nghĩa Mác – Lênin đâu chính là nguyên nhân quyết định sự biến đổi của cộng đồng dân tộc?",
+    "options": [
+      "Sự biến đổi của QHSX",
+      "Sự biến đổi của LLSX",
+      "Sự biến đổi của phương thức sản xuất",
+      "Sự biến đổi của khoa học kỹ thuật"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Theo chủ nghĩa Mác – Lênin, sự biến đổi của phương thức sản xuất là nguyên nhân quyết định sự biến đổi của cộng đồng dân tộc.",
+    "source": {
+      "pdfPage": 82,
+      "printedPage": null,
+      "file": "Chuong VI (1).pdf",
+      "filePage": 2
+    }
+  },
+  {
+    "id": "SL-cnxhkh-243",
+    "subject": "cnxhkh",
+    "chapter": 6,
+    "topic": "Xuất hiện dân tộc phương Tây",
+    "difficulty": "easy",
+    "question": "Ở phương Tây, dân tộc xuất hiện khi nào?",
+    "options": [
+      "Khi PTSX phong kiến được xác lập thay thế PTSX công xã nguyên thủy",
+      "Khi PTSX cộng sản được xác lập thay thế PTSX XHCN",
+      "Khi PTSX XHCN được xác lập thay thế PTSX TBCN",
+      "Khi PTSX TBCN được xác lập thay thế PTSX phong kiến"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Ở phương Tây, dân tộc xuất hiện khi phương thức sản xuất tư bản chủ nghĩa được xác lập thay thế phương thức sản xuất phong kiến.",
+    "source": {
+      "pdfPage": 82,
+      "printedPage": null,
+      "file": "Chuong VI (1).pdf",
+      "filePage": 2
+    }
+  },
+  {
+    "id": "SL-cnxhkh-244",
+    "subject": "cnxhkh",
+    "chapter": 6,
+    "topic": "Đặc trưng dân tộc – quốc gia",
+    "difficulty": "medium",
+    "question": "Hiểu theo nghĩa Dân tộc (nation) là cộng đồng chính trị – xã hội thì đặc trưng cơ bản nào được xem là đặc trưng quan trọng nhất của dân tộc và là cơ sở liên kết các bộ phận, các thành viên của dân tộc, tạo nên nền tảng vững chắc của dân tộc?",
+    "options": [
+      "Có sự quản lý của một nhà nước",
+      "Có lãnh thổ chung ổn định không bị chia cắt",
+      "Có ngôn ngữ chung của quốc gia",
+      "Có chung phương thức sinh hoạt kinh tế"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Trong 5 đặc trưng của dân tộc – quốc gia (nation), có chung phương thức sinh hoạt kinh tế là đặc trưng quan trọng nhất, tạo nền tảng liên kết vững chắc.",
+    "source": {
+      "pdfPage": 82,
+      "printedPage": null,
+      "file": "Chuong VI (1).pdf",
+      "filePage": 2
+    }
+  },
+  {
+    "id": "SL-cnxhkh-245",
+    "subject": "cnxhkh",
+    "chapter": 6,
+    "topic": "Tiêu chí tộc người",
+    "difficulty": "medium",
+    "question": "Theo nghĩa dân tộc (ethnies) là cộng đồng người được hình thành lâu dài trong lịch sử thì tiêu chí nào được xem là tiêu chí quan trọng nhất để phân định một tộc người và có vị trí quyết định đối với sự tồn tại và phát triển của mỗi tộc người?",
+    "options": [
+      "Ý thức tự giác tộc người",
+      "Cộng đồng về văn hóa",
+      "Cộng đồng về ngôn ngữ",
+      "Cộng đồng về kinh tế"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Trong 3 tiêu chí của tộc người (ethnies), ý thức tự giác tộc người là tiêu chí quan trọng nhất để phân định và quyết định sự tồn tại của tộc người.",
+    "source": {
+      "pdfPage": 83,
+      "printedPage": null,
+      "file": "Chuong VI (1).pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-cnxhkh-246",
+    "subject": "cnxhkh",
+    "chapter": 6,
+    "topic": "Cương lĩnh dân tộc",
+    "difficulty": "medium",
+    "question": "Dựa trên quan điểm của chủ nghĩa Mác – Lênin về cương lĩnh dân tộc, nội dung nào được xem là cơ sở để thực hiện quyền dân tộc tự quyết và xây dựng mối quan hệ hữu nghị, hợp tác giữa các dân tộc?",
+    "options": [
+      "Các dân tộc được quyền tự quyết",
+      "Liên hiệp công nhân tất cả các dân tộc",
+      "Các dân tộc hoàn toàn bình đẳng",
+      "Các dân tộc hoàn toàn bình đẳng và tự quyết"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Các dân tộc hoàn toàn bình đẳng là cơ sở để thực hiện quyền dân tộc tự quyết và xây dựng quan hệ hữu nghị, hợp tác giữa các dân tộc.",
+    "source": {
+      "pdfPage": 85,
+      "printedPage": null,
+      "file": "Chuong VI (1).pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-cnxhkh-247",
+    "subject": "cnxhkh",
+    "chapter": 6,
+    "topic": "Đặc điểm dân tộc Việt Nam",
+    "difficulty": "medium",
+    "question": "Việt Nam là một quốc gia đa tộc người với 6 đặc điểm nổi bật. Vậy, đặc điểm nào tạo điều kiện thuận lợi để các dân tộc tăng cường hiểu biết lẫn nhau, mở rộng giao lưu, giúp đỡ nhau cùng phát triển và tạo nên một nền văn hóa thống nhất trong đa dạng?",
+    "options": [
+      "Các dân tộc thiểu số ở Việt Nam phân bố chủ yếu ở địa bàn có vị trí chiến lược quan trọng",
+      "Các dân tộc Việt Nam có truyền thống đoàn kết gắn bó lâu đời trong cộng đồng dân tộc – quốc gia thống nhất",
+      "Có sự chênh lệch về số dân giữa các tộc người",
+      "Các dân tộc cư trú xen kẽ nhau"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Đặc điểm các dân tộc cư trú xen kẽ nhau tạo điều kiện tăng cường hiểu biết, giao lưu và hình thành nền văn hóa thống nhất trong đa dạng.",
+    "source": {
+      "pdfPage": 86,
+      "printedPage": null,
+      "file": "Chuong VI (1).pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-cnxhkh-248",
+    "subject": "cnxhkh",
+    "chapter": 6,
+    "topic": "Đặc điểm dân tộc Việt Nam",
+    "difficulty": "medium",
+    "question": "Việt Nam là một quốc gia đa tộc người với 6 đặc điểm nổi bật. Vậy, đặc điểm nào thể hiện dễ bị các thế lực phản động lợi dụng vấn đề dân tộc để chống phá cách mạng Việt Nam?",
+    "options": [
+      "Các dân tộc cư trú xen kẽ nhau",
+      "Các dân tộc Việt Nam có truyền thống đoàn kết gắn bó lâu đời trong cộng đồng dân tộc – quốc gia thống nhất",
+      "Có sự chênh lệch về số dân giữa các tộc người",
+      "Các dân tộc thiểu số ở Việt Nam phân bố chủ yếu ở địa bàn có vị trí chiến lược quan trọng"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Các dân tộc thiểu số cư trú chủ yếu ở địa bàn có vị trí chiến lược quan trọng nên dễ bị các thế lực phản động lợi dụng chống phá.",
+    "source": {
+      "pdfPage": 86,
+      "printedPage": null,
+      "file": "Chuong VI (1).pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-cnxhkh-249",
+    "subject": "cnxhkh",
+    "chapter": 6,
+    "topic": "Cương lĩnh dân tộc",
+    "difficulty": "easy",
+    "question": "Trong vấn đề dân tộc, cương lĩnh của chủ nghĩa Mác – Lênin gồm mấy nội dung chủ yếu?",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Cương lĩnh dân tộc của chủ nghĩa Mác – Lênin gồm 3 nội dung chủ yếu: bình đẳng, tự quyết và liên hiệp công nhân tất cả các dân tộc.",
+    "source": {
+      "pdfPage": 85,
+      "printedPage": null,
+      "file": "Chuong VI (1).pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-cnxhkh-250",
+    "subject": "cnxhkh",
+    "chapter": 6,
+    "topic": "Mục tiêu nghiên cứu chương VI",
+    "difficulty": "medium",
+    "question": "Đâu là mục tiêu về tư tưởng khi học tập và nghiên cứu về vấn đề dân tộc và tôn giáo trong thời kỳ quá độ lên CNXH?",
+    "options": [
+      "Tất cả câu trả lời đều đúng",
+      "Thấy rõ tính khoa học trong quan điểm và cách thức giải quyết vấn đề dân tộc, tôn giáo của chủ nghĩa Mác – Lênin, của ĐCS Việt Nam. Từ đó xác định trách nhiệm của bản thân góp phần tuyên truyền và thực hiện chủ trương, chính sách, pháp luật về dân tộc, tôn giáo của Đảng và Nhà nước",
+      "Rèn luyện tư duy và năng lực vận dụng những nội dung đã học để phân tích, giải thích những vấn đề trong thực tiễn một cách khách quan, có cơ sở khoa học",
+      "Nắm được quan điểm cơ bản của chủ nghĩa Mác – Lênin về vấn đề dân tộc, tôn giáo, mối quan hệ dân tộc và tôn giáo, nội dung chính sách dân tộc, tôn giáo của Đảng và Nhà nước Việt Nam, tầm quan trọng của nó đối với sự nghiệp cách mạng toàn dân dưới sự lãnh đạo của ĐCS Việt Nam"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Mục tiêu về tư tưởng là thấy rõ tính khoa học trong quan điểm, chính sách dân tộc, tôn giáo và xác định trách nhiệm tuyên truyền, thực hiện.",
+    "source": {
+      "pdfPage": 81,
+      "printedPage": null,
+      "file": "Chuong VI (1).pdf",
+      "filePage": 1
+    }
+  },
+  {
+    "id": "SL-cnxhkh-251",
+    "subject": "cnxhkh",
+    "chapter": 6,
+    "topic": "Mục tiêu nghiên cứu chương VI",
+    "difficulty": "medium",
+    "question": "Đâu là mục tiêu về kiến thức khi học tập và nghiên cứu về vấn đề dân tộc và tôn giáo trong thời kỳ quá độ lên CNXH?",
+    "options": [
+      "Nắm được quan điểm cơ bản của chủ nghĩa Mác – Lênin về vấn đề dân tộc, tôn giáo, mối quan hệ dân tộc và tôn giáo, nội dung chính sách dân tộc, tôn giáo của Đảng và Nhà nước Việt Nam, tầm quan trọng của nó đối với sự nghiệp cách mạng toàn dân dưới sự lãnh đạo của ĐCS Việt Nam",
+      "Rèn luyện tư duy và năng lực vận dụng những nội dung đã học để phân tích, giải thích những vấn đề trong thực tiễn một cách khách quan, có cơ sở khoa học",
+      "Tất cả câu trả lời đều đúng",
+      "Thấy rõ tính khoa học trong quan điểm và cách thức giải quyết vấn đề dân tộc, tôn giáo của chủ nghĩa Mác – Lênin, của ĐCS Việt Nam. Từ đó xác định trách nhiệm của bản thân góp phần tuyên truyền và thực hiện chủ trương, chính sách, pháp luật về dân tộc, tôn giáo của Đảng và Nhà nước"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Mục tiêu về kiến thức là nắm vững quan điểm cơ bản của chủ nghĩa Mác – Lênin và nội dung chính sách dân tộc, tôn giáo của Đảng và Nhà nước.",
+    "source": {
+      "pdfPage": 81,
+      "printedPage": null,
+      "file": "Chuong VI (1).pdf",
+      "filePage": 1
+    }
+  },
+  {
+    "id": "SL-cnxhkh-252",
+    "subject": "cnxhkh",
+    "chapter": 6,
+    "topic": "Quyền dân tộc tự quyết",
+    "difficulty": "hard",
+    "question": "Nội dung cao nhất của quyền dân tộc tự quyết ở Việt Nam là gì?",
+    "options": [
+      "Giữ gìn sự thống nhất Tổ quốc xây dựng xã hội mới – xã hội xã hội chủ nghĩa, để các dân tộc đều được phát triển tự do, đầy đủ và được hạnh phúc ấm no",
+      "Các dân tộc đoàn kết đấu tranh, giành và giữ vững nền độc lập của Tổ quốc, xây dựng xã hội mới – xã hội xã hội chủ nghĩa, để các dân tộc đều được phát triển tự do, đầy đủ và được hạnh phúc ấm no",
+      "Các dân tộc đoàn kết đấu tranh, giành và giữ vững nền độc lập của Tổ quốc, cùng nhau giữ gìn sự thống nhất Tổ quốc, xây dựng xã hội mới – xã hội xã hội chủ nghĩa, để các dân tộc đều được phát triển tự do, đầy đủ và được hạnh phúc ấm no",
+      "Xây dựng xã hội mới – xã hội xã hội chủ nghĩa để các dân tộc đều được phát triển tự do, đầy đủ và được hạnh phúc ấm no"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nội dung cao nhất của quyền dân tộc tự quyết ở Việt Nam là đoàn kết giành, giữ độc lập, thống nhất Tổ quốc và xây dựng CNXH ấm no, hạnh phúc.",
+    "source": {
+      "pdfPage": 85,
+      "printedPage": null,
+      "file": "Chuong VI (1).pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-cnxhkh-253",
+    "subject": "cnxhkh",
+    "chapter": 7,
+    "topic": "Giáo dục gia đình hiện nay",
+    "difficulty": "medium",
+    "question": "Nội dung giáo dục của gia đình Việt Nam hiện nay không chỉ nặng về giáo dục đạo đức, ứng xử trong gia đình, dòng họ, làng xã, mà hướng đến giáo dục:",
+    "options": [
+      "Kiến thức khoa học hiện đại, trang bị công cụ để con cái hòa nhập với thế giới",
+      "Kiến thức quản lý tài chính, trang bị công cụ để con cái hòa nhập với thế giới",
+      "Kiến thức khoa học xã hội, trang bị công cụ để con cái hòa nhập với thế giới",
+      "Kiến thức quản lý thời gian, trang bị công cụ để con cái hòa nhập với thế giới"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Giáo dục gia đình Việt Nam hiện nay không chỉ chú trọng đạo đức, ứng xử mà còn hướng đến kiến thức khoa học hiện đại để con cái hội nhập.",
+    "source": {
+      "pdfPage": 115,
+      "printedPage": null,
+      "file": "Chuong VII (1).pdf",
+      "filePage": 11
+    }
+  },
+  {
+    "id": "SL-cnxhkh-254",
+    "subject": "cnxhkh",
+    "chapter": 7,
+    "topic": "Quan hệ huyết thống",
+    "difficulty": "easy",
+    "question": "Quan hệ nào là mối quan hệ tự nhiên, là yếu tố mạnh mẽ nhất gắn kết các thành viên trong gia đình với nhau?",
+    "options": [
+      "Quan hệ huyết thống",
+      "Quan hệ hôn nhân",
+      "Quan hệ nuôi dưỡng",
+      "Quan hệ dòng tộc"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Quan hệ huyết thống là mối quan hệ tự nhiên, yếu tố mạnh mẽ nhất gắn kết các thành viên trong gia đình.",
+    "source": {
+      "pdfPage": 106,
+      "printedPage": null,
+      "file": "Chuong VII (1).pdf",
+      "filePage": 2
+    }
+  },
+  {
+    "id": "SL-cnxhkh-255",
+    "subject": "cnxhkh",
+    "chapter": 7,
+    "topic": "Thủ tục pháp lý hôn nhân",
+    "difficulty": "easy",
+    "question": "Vì sao phải thực hiện thủ tục pháp lý trong hôn nhân?",
+    "options": [
+      "Vì đây là biện pháp ngăn chặn những cá nhân lợi dụng quyền tự do kết hôn, tự do ly hôn để thỏa mãn những nhu cầu không chính đáng",
+      "Vì nó thể hiện sự tôn trọng trong tình yêu, trách nhiệm giữa nam và nữ, trách nhiệm của cá nhân đối với gia đình, xã hội và ngược lại",
+      "Tất cả đều đúng",
+      "Vì nó là cơ sở để bảo vệ hạnh phúc cá nhân và gia đình"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Thủ tục pháp lý trong hôn nhân thể hiện trách nhiệm của cá nhân với gia đình, xã hội, ngăn chặn lợi dụng tự do kết hôn và bảo vệ hạnh phúc.",
+    "source": {
+      "pdfPage": 112,
+      "printedPage": null,
+      "file": "Chuong VII (1).pdf",
+      "filePage": 8
+    }
+  },
+  {
+    "id": "SL-cnxhkh-256",
+    "subject": "cnxhkh",
+    "chapter": 7,
+    "topic": "Biến đổi gia đình Việt Nam",
+    "difficulty": "easy",
+    "question": "Sự biến đổi của gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội thể hiện như thế nào?",
+    "options": [
+      "Biến đổi quy mô, kết cấu của gia đình",
+      "Tất cả đều đúng",
+      "Biến đổi trong thực hiện các chức năng của gia đình",
+      "Biến đổi trong các mối quan hệ gia đình"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Sự biến đổi gia đình Việt Nam trong TKQĐ diễn ra trên cả ba mặt: quy mô – kết cấu, thực hiện chức năng và các mối quan hệ gia đình.",
+    "source": {
+      "pdfPage": 114,
+      "printedPage": null,
+      "file": "Chuong VII (1).pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-cnxhkh-257",
+    "subject": "cnxhkh",
+    "chapter": 7,
+    "topic": "Cơ sở xây dựng gia đình",
+    "difficulty": "easy",
+    "question": "Chế độ xã hội nào để củng cố, duy trì chế độ bóc lột, với quan hệ gia trưởng, độc đoán, chuyên quyền đã có những quy định khắt khe đối với phụ nữ?",
+    "options": [
+      "Xã hội xã hội chủ nghĩa",
+      "Xã hội phong kiến",
+      "Xã hội chiếm hữu nô lệ",
+      "Xã hội tư bản chủ nghĩa"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Xã hội phong kiến với quan hệ gia trưởng, độc đoán đã đặt ra nhiều quy định khắt khe đối với phụ nữ nhằm củng cố chế độ bóc lột.",
+    "source": {
+      "pdfPage": 111,
+      "printedPage": null,
+      "file": "Chuong VII (1).pdf",
+      "filePage": 7
+    }
+  },
+  {
+    "id": "SL-cnxhkh-258",
+    "subject": "cnxhkh",
+    "chapter": 7,
+    "topic": "Gia đình văn hóa",
+    "difficulty": "easy",
+    "question": "Gia đình văn hóa là một mô hình gia đình tiến bộ mà nhiều gia đình Việt Nam hướng đến, đó là:",
+    "options": [
+      "Gia đình ấm no, hòa thuận, tiến bộ, khỏe mạnh và hạnh phúc; thực hiện tốt nghĩa vụ công dân",
+      "Đoàn kết tương trợ trong cộng đồng dân cư",
+      "Tất cả đều đúng",
+      "Thực hiện kế hoạch hóa gia đình"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Mô hình gia đình văn hóa hướng đến ấm no, hòa thuận, tiến bộ, hạnh phúc, thực hiện tốt nghĩa vụ công dân, kế hoạch hóa gia đình và đoàn kết cộng đồng.",
+    "source": {
+      "pdfPage": 115,
+      "printedPage": null,
+      "file": "Chuong VII (1).pdf",
+      "filePage": 11
+    }
+  },
+  {
+    "id": "SL-cnxhkh-259",
+    "subject": "cnxhkh",
+    "chapter": 7,
+    "topic": "Vị trí gia đình",
+    "difficulty": "easy",
+    "question": "Quan điểm sau đây của ai: “Nhiều gia đình cộng lại mới thành xã hội, xã hội tốt thì gia đình càng tốt, gia đình tốt thì xã hội mới tốt. Hạt nhân của xã hội chính là gia đình”?",
+    "options": [
+      "Hồ Chí Minh",
+      "C. Mác",
+      "V.I. Lênin",
+      "Ph. Ăngghen"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Chủ tịch Hồ Chí Minh khẳng định gia đình là hạt nhân của xã hội: gia đình tốt thì xã hội mới tốt, xã hội tốt thì gia đình càng tốt.",
+    "source": {
+      "pdfPage": 107,
+      "printedPage": null,
+      "file": "Chuong VII (1).pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-cnxhkh-260",
+    "subject": "cnxhkh",
+    "chapter": 7,
+    "topic": "Giải phóng phụ nữ",
+    "difficulty": "easy",
+    "question": "Quan điểm sau đây của ai: “Không giải phóng phụ nữ là xây dựng chủ nghĩa xã hội chỉ một nửa”?",
+    "options": [
+      "V.I. Lênin",
+      "Ph. Ăngghen",
+      "C. Mác",
+      "Hồ Chí Minh"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Câu nói không giải phóng phụ nữ là xây dựng chủ nghĩa xã hội chỉ một nửa là của Chủ tịch Hồ Chí Minh.",
+    "source": {
+      "pdfPage": 109,
+      "printedPage": null,
+      "file": "Chuong VII (1).pdf",
+      "filePage": 5
+    }
+  },
+  {
+    "id": "SL-cnxhkh-261",
+    "subject": "cnxhkh",
+    "chapter": 7,
+    "topic": "Hôn nhân tiến bộ",
+    "difficulty": "hard",
+    "question": "Quan điểm sau đây của ai: “Nếu nghĩa vụ của vợ và chồng là phải yêu thương nhau thì nghĩa vụ của những kẻ yêu nhau há chẳng phải là kết hôn với nhau và không được kết hôn với người khác”?",
+    "options": [
+      "Ph. Ăngghen",
+      "C. Mác",
+      "C. Mác và Ph. Ăngghen",
+      "V.I. Lênin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Luận điểm về nghĩa vụ yêu thương và kết hôn một vợ một chồng trên cơ sở tình yêu là của Ph. Ăngghen.",
+    "source": {
+      "pdfPage": 112,
+      "printedPage": null,
+      "file": "Chuong VII (1).pdf",
+      "filePage": 8
+    }
+  },
+  {
+    "id": "SL-cnxhkh-262",
+    "subject": "cnxhkh",
+    "chapter": 7,
+    "topic": "Cơ sở chính trị – xã hội",
+    "difficulty": "medium",
+    "question": "Quan điểm sau đây của ai: “Chính quyền Xô Viết, một chính quyền của nhân dân lao động, chính quyền đầu tiên và duy nhất trên thế giới đã hủy bỏ tất cả những đặc quyền gắn liền với chế độ tư hữu, những đặc quyền của người đàn ông trong gia đình”?",
+    "options": [
+      "V.I. Lênin",
+      "Ph. Ăngghen",
+      "Hồ Chí Minh",
+      "I.V. Xtalin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "V.I. Lênin khẳng định chính quyền Xô Viết là chính quyền đầu tiên hủy bỏ mọi đặc quyền của đàn ông gắn với chế độ tư hữu trong gia đình.",
+    "source": {
+      "pdfPage": 110,
+      "printedPage": null,
+      "file": "Chuong VII (1).pdf",
+      "filePage": 6
+    }
+  },
+  {
+    "id": "SL-cnxhkh-263",
+    "subject": "cnxhkh",
+    "chapter": 7,
+    "topic": "Hôn nhân tự nguyện",
+    "difficulty": "medium",
+    "question": "Quan điểm sau đây của ai: “Nếu chỉ riêng hôn nhân dựa trên cơ sở tình yêu mới hợp đạo đức thì cũng chỉ riêng hôn nhân trong đó tình yêu được duy trì, mới là hợp đạo đức mà thôi… và nếu tình yêu đã hoàn toàn phai nhạt hoặc bị một tình yêu say đắm mới át đi, thì ly hôn sẽ là điều hay cho đôi bên cũng như cho xã hội”?",
+    "options": [
+      "V.I. Lênin",
+      "C. Mác và Ph. Ăngghen",
+      "Ph. Ăngghen",
+      "C. Mác"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ph. Ăngghen nhấn mạnh hôn nhân hợp đạo đức phải dựa trên tình yêu được duy trì, gắn với quyền tự do ly hôn khi tình yêu không còn.",
+    "source": {
+      "pdfPage": 112,
+      "printedPage": null,
+      "file": "Chuong VII (1).pdf",
+      "filePage": 8
+    }
+  },
+  {
+    "id": "SL-cnxhkh-264",
+    "subject": "cnxhkh",
+    "chapter": 7,
+    "topic": "Chức năng tái sản xuất",
+    "difficulty": "medium",
+    "question": "Quan điểm sau đây của ai: “…một mặt là sản xuất ra tư liệu sinh hoạt: thực phẩm, quần áo, nhà ở và những công cụ cần thiết để sản xuất ra những thứ đó; mặt khác là sự sản xuất ra bản thân con người, là sự truyền nòi giống…”?",
+    "options": [
+      "C. Mác",
+      "V.I. Lênin",
+      "C. Mác và Ph. Ăngghen",
+      "Ph. Ăngghen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Ph. Ăngghen chỉ ra hai mặt của sản xuất xã hội: sản xuất tư liệu sinh hoạt và sản xuất ra bản thân con người (truyền nòi giống).",
+    "source": {
+      "pdfPage": 108,
+      "printedPage": null,
+      "file": "Chuong VII (1).pdf",
+      "filePage": 4
+    }
+  },
+  {
+    "id": "SL-cnxhkh-265",
+    "subject": "cnxhkh",
+    "chapter": 7,
+    "topic": "Biến đổi chức năng gia đình",
+    "difficulty": "medium",
+    "question": "Trong gia đình Việt Nam hiện nay, nhu cầu thỏa mãn tâm lý – tình cảm đang tăng lên, là do:",
+    "options": [
+      "Chuyển từ gia đình truyền thống sang gia đình hạt nhân",
+      "Đời sống vật chất của gia đình được nâng cao",
+      "Gia đình có xu hướng chuyển đổi từ chủ yếu là đơn vị kinh tế sang chủ yếu là đơn vị tình cảm",
+      "Nhận thức được tầm quan trọng của yếu tố tâm lý – tình cảm trong gia đình"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nhu cầu tâm lý – tình cảm tăng lên do gia đình Việt Nam hiện nay chuyển dần từ chủ yếu là đơn vị kinh tế sang chủ yếu là đơn vị tình cảm.",
+    "source": {
+      "pdfPage": 115,
+      "printedPage": null,
+      "file": "Chuong VII (1).pdf",
+      "filePage": 11
+    }
+  },
+  {
+    "id": "SL-cnxhkh-266",
+    "subject": "cnxhkh",
+    "chapter": 7,
+    "topic": "Độ bền vững gia đình",
+    "difficulty": "medium",
+    "question": "Trong xã hội hiện đại, độ bền vững của gia đình Việt Nam phụ thuộc vào những yếu tố nào?",
+    "options": [
+      "Sự ràng buộc của các mối quan hệ về trách nhiệm, nghĩa vụ giữa vợ và chồng: cha mẹ và con cái",
+      "Sự hy sinh lợi ích cá nhân cho lợi ích gia đình, các mối quan hệ hòa hợp tình cảm giữa chồng và vợ; cha mẹ và con cái",
+      "Sự đảm bảo hạnh phúc cá nhân, sinh hoạt tự do, chính đáng của mỗi thành viên gia đình trong cuộc sống chung",
+      "Tất cả đều đúng"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Độ bền vững của gia đình hiện đại phụ thuộc vào trách nhiệm – nghĩa vụ, hòa hợp tình cảm và bảo đảm hạnh phúc, tự do chính đáng của mỗi thành viên.",
+    "source": {
+      "pdfPage": 114,
+      "printedPage": null,
+      "file": "Chuong VII (1).pdf",
+      "filePage": 10
+    }
+  },
+  {
+    "id": "SL-cnxhkh-267",
+    "subject": "cnxhkh",
+    "chapter": 7,
+    "topic": "Khái niệm gia đình",
+    "difficulty": "easy",
+    "question": "Gia đình là một cộng đồng người đặc biệt, được hình thành, duy trì và củng cố chủ yếu dựa trên cơ sở nào?",
+    "options": [
+      "Tất cả đều đúng",
+      "Quan hệ huyết thống",
+      "Quan hệ nuôi dưỡng, cùng với những quy định về quyền và nghĩa vụ của các thành viên trong gia đình",
+      "Quan hệ hôn nhân"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Gia đình được hình thành, duy trì và củng cố chủ yếu dựa trên quan hệ hôn nhân, huyết thống và quan hệ nuôi dưỡng gắn với quyền, nghĩa vụ.",
+    "source": {
+      "pdfPage": 106,
+      "printedPage": null,
+      "file": "Chuong VII (1).pdf",
+      "filePage": 2
+    }
+  },
+  {
+    "id": "SL-cnxhkh-268",
+    "subject": "cnxhkh",
+    "chapter": 7,
+    "topic": "Hôn nhân một vợ một chồng",
+    "difficulty": "easy",
+    "question": "Thực hiện hôn nhân một vợ một chồng là điều kiện đảm bảo hạnh phúc gia đình, đồng thời cũng phù hợp với gì?",
+    "options": [
+      "Phù hợp với đạo đức",
+      "Phù hợp với quy luật tự nhiên",
+      "Cả ba phương án",
+      "Phù hợp với tâm lý, tình cảm"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Hôn nhân một vợ một chồng vừa đảm bảo hạnh phúc gia đình, vừa phù hợp với quy luật tự nhiên, tâm lý – tình cảm và đạo đức.",
+    "source": {
+      "pdfPage": 112,
+      "printedPage": null,
+      "file": "Chuong VII (1).pdf",
+      "filePage": 8
+    }
+  },
+  {
+    "id": "SL-cnxhkh-269",
+    "subject": "cnxhkh",
+    "chapter": 7,
+    "topic": "Vị trí của gia đình",
+    "difficulty": "easy",
+    "question": "Vị trí của gia đình trong xã hội thể hiện như thế nào?",
+    "options": [
+      "Gia đình là tổ ấm, mang lại các giá trị hạnh phúc, sự hài hòa trong đời sống cá nhân của mỗi thành viên",
+      "Gia đình là cầu nối giữa cá nhân với xã hội",
+      "Gia đình là tế bào của xã hội",
+      "Cả ba phương án"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Slide chương VII nêu 3 vị trí của gia đình trong xã hội: tế bào của xã hội, tổ ấm mang lại hạnh phúc và cầu nối giữa cá nhân với xã hội.",
+    "source": {
+      "pdfPage": 107,
+      "printedPage": null,
+      "file": "Chuong VII (1).pdf",
+      "filePage": 3
+    }
+  },
+  {
+    "id": "SL-cnxhkh-270",
+    "subject": "cnxhkh",
+    "chapter": 7,
+    "topic": "Phương hướng xây dựng gia đình",
+    "difficulty": "easy",
+    "question": "Có mấy phương hướng cơ bản để xây dựng và phát triển gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội?",
+    "options": [
+      "6",
+      "4",
+      "5",
+      "3"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Có 4 phương hướng cơ bản để xây dựng và phát triển gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội.",
+    "source": {
+      "pdfPage": 115,
+      "printedPage": null,
+      "file": "Chuong VII (1).pdf",
+      "filePage": 11
+    }
+  },
+  {
+    "id": "SL-cnxhkh-271",
+    "subject": "cnxhkh",
+    "chapter": 7,
+    "topic": "Chức năng gia đình",
+    "difficulty": "easy",
+    "question": "Chức năng nào được coi là chức năng cơ bản và riêng có của gia đình?",
+    "options": [
+      "Thỏa mãn nhu cầu tâm, sinh lý",
+      "Tổ chức đời sống gia đình",
+      "Tái sản xuất ra con người",
+      "Giáo dục"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Tái sản xuất ra con người là chức năng cơ bản và riêng có của gia đình, không thiết chế xã hội nào thay thế được.",
+    "source": {
+      "pdfPage": 108,
+      "printedPage": null,
+      "file": "Chuong VII (1).pdf",
+      "filePage": 4
+    }
   }
 ]
